@@ -1,7 +1,7 @@
 if getgenv().c6r6Arsenal and getgenv().c6r6Arsenal.Unload then
 	pcall(getgenv().c6r6Arsenal.Unload)
 end
--- j'ai deobfusquer mon propre script mdrrr
+
 if not game:IsLoaded() then
 	game.Loaded:Wait()
 end
