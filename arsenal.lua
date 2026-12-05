@@ -1,2 +1,6050 @@
--- This script was generated using MoonVeil 2.1.1 [https://moonveil.cc]
-return({function(k)return function(_,r,q,d,l,i,e)local c,m,a,t,o,g,h,b,n,j a=k.Xb[0x2fad]or k:_c(0b1000100,0x968c,0x85,0x2fad)repeat if a<=0b10110010 then if a<=0x5c then if a>=0b1010000 then if a>0x50 then j,m=0b10001,q[0b110]j,b,o=q[0x1e],m-j,0b101101 m,j,o=j-o,nil,0 a=m==o and 0b10101100-a or(k.Xb[0xac]or k:ac(0xde32,0xac))else n,o=1,e-b a,j=k.Xb[-0x1fa]or k:cc(0x2f02757f,0x270e06a0,2849840405,-0x1fa),o+n end else t,g=n[1],n[0b11]h,t=t[g],nil r[o]=t n[0b10]=h t=0b10 a,n[0b11]=a+0xa6,t n[1]=n end elseif a<=0x7f then t,o,g,h,n=e,true,j,b,_ return o,n,h,t,g else o,n=b(m,j)j=o a=j==nil and a+-0b1010110 or(k.Xb[-0x574f]or k:cc(0x4a6965ff,0x16f32492,2643347814,-0x574f))end elseif a<0xc5 then h=n[0b11]a=h>=c and 0x8e8/a or(k.Xb[-0x756d]or k:ac(0xde5f,-0x756d))elseif a>0b11000101 then a,o=0x6ea1/a,1 j=m-o else m,b=0x12,q[0b1101]j,c,b,m=nil,b-m,r,nil b,m,j=k.g(b,m,j)o,n=b(m,j)j=o a=j==nil and(k.Xb[0x7a29]or k:_c(0b10000,0x9694,0b1010100,0x7a29))or(k.Xb[-0x574f]or k:cc(0x546a04ff,0xadeff02,0x20a7d5f6,-0x574f))end until false end end,i=(function()local function m(i,j,k)if j>k then return end return i[j],m(i,j+1,k)end return function(o)return m(o[1],1,o[0b10])end end)(),function(k)return function(_,r,q,d,l,i,e)local b,t,c,a,j,m,o,g,h,n a=k.Xb[0x51a4]or k:bc(0x32,0xd78b13,3221487782,0x51a4)while true do if a>=0xa6 then m,a,b=0b100100,k.Xb[-0x89e]or k:_c(0,0x9687,0b10001011,-0x89e),q[0b110]c,j,m=b-m,0b1111,q[0b1101]m,b=d[c],m-j d[b]=m j,m=0b110001,q[0x1e]j,h,b,n=i[0x1d],1,m-j,q[0b1000]else o=n-h m=j[o]j,o=m[1],m[0b11]n=j[o]d[b]=n g,t,n,h=e,nil,nil,_ return n,h,t,g end end end end,function(k)return function(_,g,h,d,l,i,e)local c,m,j,b b,c,j,m=_,nil,e,nil return c,b,m,j end end,function(k)return function(_,r,q,d,l,i,e)local n,h,a,b,j,m,c,o,p a=k.dc[-0x5946]or k:gc(0x60,0x2d,-0x5946)while true do if a<0x6d then n=0b100111 p,j,h=0x2e,o-n,q[0b101]n,h=h-p,1 o=n==h d[j]=o n,o,p,h=_,nil,e,nil return o,n,h,p else b,a,m=q[0x1e],k.dc[-0x71f8]or k:fc(3892150263,0x3bfff3e6,0x23fd738e,-0x71f8),0b101110 m,c,j=q[0b1101],b-m,0x37 b,o,j=m-j,0b111001,q[0b110]m=j-o n,o=d[c],d[m]j=o[n]d[b]=j o=q[0b1000]end end end end,function(k)return function(_,r,q,d,l,i,e)local h,m,o,j,n,b,a,c a=k.dc[-0x2262]or k:ec(0xe2,-0x2262)while true do if a<0xe2 then o=0b1100 o,n,m=q[0b1000],0x26,j-o o,j=d[m],o-n d[j]=o h,n,j,o=e,nil,nil,_ return j,o,n,h else j,m=0b11000,q[0x1e]b=m-j j,c,o=q[0b110],d[b],0x3c m=j-o o,b,j=0x1c,d[m],q[0b1101]j,a,m=b/c,k.Xb[-0x634d]or k:cc(2800218582,0x665e968,0x1b2fe1c,-0x634d),j-o d[m]=j j=q[0b101]end end end end,function(k)return function(_,r,q,d,l,i,e)local o,b,j,c,h,m,n,a a=k.Xb[-0x574f]or k:_c(0b10000000,0x9680,0x3a,-0x574f)repeat if a>=0xbe then b,m=q[0b110],0x16 m,j,c=q[0b11110],0b100111,b-m j,b,o=q[0b1101],m-j,0x13 o,m,n=d[c],j-o,d[b]a,j=k.Xb[-0x220e]or k:bc(2711971959,1,0x1295a5,-0x220e),o-n d[m]=j j=q[0b101]else o=0b10110 n,o,m=0b100110,q[0b1000],j-o o,j=d[m],o-n d[j]=o n,o,h,j=nil,_,e,nil return j,o,n,h end until false end end,function(k)return function(_,g,h,d,l,i,e)local c,m,b,j m,j,c,b=nil,e,nil,_ return c,b,m,j end end,function(k)return function(_,g,q,d,l,i,e)local m,j,o,n,a,b,c a=k.Xb[0x15ba]or k:bc(3341201716,1,0x388000f4,0x15ba)repeat if a>0x34 then j,o,n=_,nil,e return m,j,o,n else b,m=q[0b1101],0b1011 c,b=b-m,nil d[c]=b m,j=q[0b11110],0b10110 o,j,b=0x32,q[0b110],m-j j,m=d[b],j-o d[m]=j a,m=k.Xb[-0x5b21]or k:_c(0b1000000,0x96ee,0xda,-0x5b21),nil end until false end end,function(k,f)return function(_,r,q,d,l,i,A)local v,u,B,e,p,n,s,j,g,w,h,c,x,m,y,t,a,b a=k.dc[-0x13ef]or k:fc(4290246911,3351644889,3347449970,-0x13ef)repeat if a>=0x83 then if a<=0b10110010 then if a<=0b10101000 then if a<=0xa1 then if a>=0b10011101 then if a<=0x9d then a,m=k.Xb[-0x3ece]or k:bc(0b10,0x28a29876,0x4b08eb9,-0x3ece),{}m[0b11]=w m[1]=d e=m r[w]=e else a=t<g and(k.dc[0x5b2]or k:gc(0b1000,0b1000,0x5b2))or(k.dc[-0x58ce]or k:gc(0x21,0x20,-0x58ce))end else a,j=k.dc[0x3c1f]or k:fc(4273864686,0x7824ffe8,0x7824ffe3,0x3c1f),j(B)n,h=q[0b11110],0x1d B,n,h,t=n-h,f[1][1][f[1][0b11]],u,j end else j[t]=e a=x<=v and(k.dc[0x3dae]or k:gc(0b100,0,0x3dae))or(k.dc[-0x2513]or k:fc(0x75ff75fe,0x37fb6fb7,0x35fb64f1,-0x2513))end elseif a<=0b10101110 then n,B,h,t,g=_,i[0x19],i[0x1d],1,b s=t a=g~=g and(k.dc[0x5b2]or k:fc(0x5fabfefe,0x6b39fb2,0x6a39eaa,0x5b2))or 0x889e/a else a,B=0x5b16/a,n-h B,u,j=b,j[B],i[0b1111]end elseif a<0b11000101 then if a<=0b10110110 then a,e=0x2d8/a,p[0b110]w=h[e]j[t]=w else n,B,h,t=_,nil,nil,A return B,n,h,t end elseif a>=0xc9 then if a>0b11001001 then a=t>g and(k.dc[0x5b2]or k:ec(0b1000,0x5b2))or a+-0b10000101 else a=s>0 and 0xc90/a or(k.Xb[0x589e]or k:cc(2458052575,0x35099db5,0xefba7fc,0x589e))end else v,y,p,x=0x61,1,B[n],0b1001011 w,n,y=1,n+y,p[0b1101]a=y==w and(k.dc[0x52aa]or k:ec(0x77,0x52aa))or(k.dc[-0xd5]or k:ec(0xb6,-0b11010101))end elseif a>0b1010010 then if a<0b1100111 then if a<=0x5b then a=s~=s and(k.Xb[-0x22ab]or k:bc(3959386071,1,0x4008052,-0x22ab))or 0x27d0/a else a=s<=0 and(k.dc[0x6bf1]or k:ec(0xa1,0x6bf1))or(k.Xb[-0x767]or k:ac(0xdecc,-0x767))end elseif a<=0b1110000 then if a>0x67 then a=s<=0 and(k.Xb[-0x22ab]or k:bc(0x2700d353,1,3370656986,-0x22ab))or(k.dc[-0x2513]or k:gc(0b101,0b11000100,-0x2513))else u,b=0b101110,q[0b110]j,c,u=0b111001,b-u,q[0b1101]u,b=d[c],u-j a,d[b]=k.dc[-0x1c61]or k:fc(2935946071,0x7d0f3357,0x2c0e32a5,-0x1c61),u u,j=q[0b1000],0b101011 n,j,b,h=q[0b101],i[0b1100],u-j,0b110101 end else w=p[0b110]m,e=nil,r[w]a=e==m and(k.dc[0x750a]or k:hc(0x3a,0x63,0x750a))or(k.Xb[-0x3ece]or k:cc(3120259818,0x11339f5,0x4f02d6e,-0x3ece))end elseif a<=0x10 then if a<0b1000 then if a>0b100 then n=n(h,t)a,d[B]=k.Xb[-0x50cc]or k:_c(0b10100000,0x962c,0x8e,-0x50cc),n else t=t+s a=s>0 and(k.dc[-0x4cc4]or k:fc(3652178943,0x7ffeae0,0x1afc1f6,-0x4cc4))or(k.Xb[0x57e0]or k:bc(3420107135,1,0x200065,0x57e0))end elseif a<=0b1000 then t=n a,_=a+0b10110111,t else a=t>g and(k.Xb[0x4304]or k:ac(0xdee5,0x4304))or(k.dc[0x3619]or k:gc(0b10010,0b1001011,0x3619))end elseif a>0b100001 then a=t<g and(k.Xb[0x4304]or k:_c(0b1000,0x9684,0,0x4304))or(k.dc[-0x2513]or k:ec(0xc5,-0x2513))else a=s~=s and(k.Xb[0x4304]or k:ac(0xdee5,0x4304))or 0b11100110-a end until false end end,bit32.bor,function(k)return function(_,r,q,d,l,i,v)local e,u,h,s,t,y,a,m,z,o,c,b,g,n,p,w,j a=k.Xb[-0x66c2]or k:cc(2421562313,0x296e3013,0x412a718,-0x66c2)while true do if a<=0x5f then if a<=0x35 then if a<0b101100 then if a>0b1010 then o,n,m,z=q[0b101],0b1010,0b11010011,0b10100110 n,j=1,o-n n,o=0,u-n a=u==n and 0x730/a or 0b11110-a else m,n,h=0xd9,d[b],i[0x12]g,t,s,y=i[0x1a],n,d,1 a,y,p=0x3c0/a,b+o,b+y end elseif a<=0x2c then a,g,s=0x61-a,b+t,1 v=g-s else g,w,e,a,s,p,y=i[0b10111],b,d,k.Xb[-0x4fbe]or k:ac(0xde67,-0x4fbe),h,1,t end elseif a>0b1011100 then a,t=k.dc[-0x113e]or k:fc(4244630522,3897933807,3897928449,-0x113e),k.h(t(k.i(g)))else o=v-b a=m<=z and(k.dc[0x682c]or k:ec(0x14,0x682c))or 0x398/a end elseif a>=0xc1 then if a>0b11101001 then g=1 t=j-g a=m<=g and 0xbd3b/a or(k.Xb[0x65b4]or k:_c(0,0x9688,0b110101,0x65b4))elseif a<=0xc1 then b,u=q[0b110],0x16 u,c,j=q[0b1101],b-u,0b1101 u,b=d[c],u-j d[b]=u u,a,j=q[0x1e],k.dc[0x682c]or k:ec(0x14,0x682c),0b10110 b,j,o=u-j,q[0b1000],0x13 u=j-o else h=h(k.i(t))g,t=0,h.n a=j~=g and(k.dc[-0x408c]or k:ec(0b11111011,-0x408c))or(k.dc[0x6ef4]or k:gc(0b100,0b101000,0x6ef4))end elseif a>0b1100000 then g(s,p,y,w,e)g,s,p,y=nil,_,nil,v return g,s,p,y else a,g=a+-1,k.h(g(s,p,y))end end end end,{},function(k,f)return function(_,r,q,G,C,i,F)local H,b,w,A,p,E,a,o,B,j,s,K,n,J,l,D,z,c,x,y,m,e,I,t,h,v,u,d a=k.dc[-0x113e]or k:ec(0xe9,-0x113e)repeat if a<=0b10001011 then if a<=0b1001111 then if a<0x35 then if a>0x10 then if a<=0x21 then if a>0x20 then s,p,y,w=s(p,y)t,h,n,s,D=y,p,s,0b11,w a=b==s and(k.Xb[0x4f61]or k:ac(0xde27,0x4f61))or(k.Xb[-0x43b1]or k:cc(0x1d47ed7c,0x11f34780,2930005535,-0x43b1))else a=y and(k.Xb[-0x1117]or k:cc(0x621024bf,0x1b6e55e8,2169899690,-0x1117))or(k.Xb[-0xeb6]or k:ac(0xde69,-0xeb6))end else a=0x1832/a p(y,w,e,E,z)end elseif a<0b1111 then if a>0 then e,E,z=e(E,z)e,E,z=k.g(e,E,z)x=e(E,z)z=x a=z==nil and(k.Xb[0x7248]or k:cc(2584008950,0x19a3f9ea,0x6d5edcf,0x7248))or a+0b1000010 else p,y=q[0b10110],0b10100 a,s=a+0x38,p-y end elseif a<=0b1111 then p=0b10 s=c+p G[s]=n p=nil s=n==p a=s and 0/a or(k.Xb[-0x7c43]or k:_c(0x20,0x96ac,0x18,-0x7c43))else y,p,w=D,t,s a,n,B,h=k.Xb[-0x89e]or k:bc(1,3076466335,0x400000ab,-0x89e),y,p,w end elseif a>0b1000000 then if a>0b1000111 then o,a,J=f[0b10][1][f[0b10][0b11]],a+0b10010100,0x31 J,A,K=f[0b110][1][f[0b110][0b11]],x,w*J elseif a<=0x44 then w=p[k.Xb[-0x3b05]or k:Yb(k.q"HVw!KKF0",k.q"t5Rt",-0x3b05)]a=l<m and(k.Xb[-0x72c4]or k:_c(0xa1,0x962c,0b10100010,-0x72c4))or(k.dc[-0x6e6]or k:ec(0xa9,-0x6e6))else o=o(I,K)w=o a=l<=K and(k.Xb[-0x4637]or k:_c(0x14,0x9608,0b11000001,-0x4637))or(k.Xb[0x4dbb]or k:ac(0xde91,0x4dbb))end elseif a>0x38 then z,x,v=z(x,v)z,x,v=k.g(z,x,v)o=z(x,v)v=o a=v==nil and a+0xa2 or 0x27c0/a elseif a<=0b110110 then if a>0b110101 then y=y(w)a,w,E,e,z=0x2be/a,0x1003f,y,f[0b100][1][f[0b100][0b11]],"."else a=y and 0xd7-a or(k.Xb[-0x73f8]or k:cc(3034025910,0x108dbe,0x9efafa5,-0x73f8))end else a=s and 0xb3-a or(k.dc[0x375b]or k:ec(0b10100101,0x375b))end elseif a>=0b1101110 then if a<=0b1111100 then if a>0b1111011 then p=0b11 s=c+p a,G[s]=k.dc[0x4fa9]or k:ec(0b1111,0x4fa9),n p=0b100 s=c+p G[s]=h p=0b101 s=c+p G[s]=t p=0b110 s=c+p G[s]=D elseif a<0b1111010 then a,e=0x1b80/a,e(E)x,v,E,z=e,".",0x1505,f[0b100][1][f[0b100][0b11]]elseif a<=0x7a then p=0b11 s=c+p G[s]=n a=l>=p and(k.dc[0x4fa9]or k:ec(0b1111,0x4fa9))or 0x4ea2/a else _,s=_+s,nil w,p,y=F,_,nil return s,p,y,w end elseif a<=0b10000100 then if a>0x7d then w=p a=w and 0x2310/a or 0b100101101-a else a,d=k.Xb[0x2bc8]or k:_c(0x80,0x968c,0b10110001,0x2bc8),d(u)J,A=A+d,4294967295 end else G[c]=B G[H]=n G[j]=h a,H,h=a+0b1000,G[c],1 n=c+h j,h=G[n],0b10 n=c+h B,t,h,n=G[n],nil,nil,nil end elseif a<=0x60 then if a>=0b1011110 then if a>0x5e then o=z(x,v)v=o a=v==nil and a+0b10000010 or 0b11111111-a else s,y,a,p=H,B,k.dc[-0x58ce]or k:ec(0b100001,-0x58ce),j end elseif a>0x53 then s=0b100 a=b==s and 0b11010011-a or(k.Xb[0x52a3]or k:_c(0b1000000,0x968c,0b111010,0x52a3))else s=s(k.i(p))w,p,z,y,a,e=1,i[0x17],0b11,s,k.dc[0x51f9]or k:ec(0b100110,0x51f9),b z,E=G,c+z end elseif a<=0x66 then l,e,a,m,E=0b10010100,f[1][1][f[1][0b11]],0xd4-a,0xa7,t else s=0b10 a=b==s and 0x158-a or 0b10111111-a end elseif a>=0b11001010 then if a<=0b11100011 then if a>=0b11011110 then if a<=0b11100010 then if a>0b11100001 then z=E w=z a=l>=m and(k.dc[0x4d86]or k:ec(0b110101,0x4d86))or(k.dc[0x1442]or k:ec(0xac,0x1442))elseif a>0xde then D,y=G[s],B p=c+y y,s,a,w=f[1][1][f[1][0b11]],G[p],0x117-a,t else E,z,x=E(z)y,a,e,w=E,k.dc[0x7e91]or k:ec(0x8b,0x7e91),x,z B,n,h=y,w,e end else a,J=0b100101010-a,J(A)K,I=4294967295,K+J end elseif a<=0xd5 then if a<=0xca then p=0b11 s=c+p G[s]=n p=0b100 s=c+p a,G[s]=a+-0b10111011,h p=0b101 s=c+p G[s]=t else x=e(E,z)z=x a=z==nil and(k.Xb[0x7248]or k:ac(0xde0b,0x7248))or(k.Xb[0x6c84]or k:cc(0x52d70c4f,0x1ca913e1,0x47ea344,0x6c84))end else a,y,p,w,s=0x16b-a,j,H,B,i[0x12]end elseif a<0xf0 then if a>0b11101001 then p,a,y=f[0b11][1][f[0b11][0b11]],0xe966/a,t elseif a>0b11100110 then l,H,b=0b1000,0x28,q[0b1101]c,j,H=b-H,0b11101,q[0b110]j,a,b=1,k.Xb[0x28f0]or k:cc(0x4dd0d5f9,0xa866ff,0x17795ae,0x28f0),H-j H,B=c+j,0b10 j,t,p=c+B,G[c],1 s=c+p else a,e=0x190-a,w p=e end elseif a>0xf4 then p=p(y)w=nil y=p~=w a=y and(k.Xb[0x479e]or k:_c(0x21,0x9694,0xa0,0x479e))or a+-0b11011010 elseif a<=0b11110000 then a,p=k.Xb[-0x15e8]or k:ac(0xdee2,-0x15e8),0b11 s=c+p G[s]=n p=0b100 s=c+p G[s]=h else E,z,x=E(z)y,e,a,w=E,x,0b101111111-a,z B,h,n=y,e,w end elseif a>0xa5 then if a>=0xac then if a>0xb1 then w,e=p[k.Xb[-0x5091]or k:Yb(k.q"jN$vI+u#",k.q"lD^X",-0x5091)],nil a,y=k.Xb[0x7ad2]or k:cc(0x52a9cf22,0x17627b61,0xca199c6,0x7ad2),w~=e elseif a<=0b10101100 then a,e=0xe1-a,0x1b1bcd89 y=w==e else a,K=a+-0x51,K(J,A)E=K end elseif a<=0b10101001 then e=nil y=w==e a=y and(k.dc[-0x7201]or k:ec(0x66,-0x7201))or 0b11011110-a else y,m,l=0x755cfa75,0x53,0xf7 a=p~=y and a+0b1000101 or(k.Xb[-0x73f8]or k:_c(0,0x968c,0x10,-0x73f8))end elseif a<=0b10011111 then if a<=0x93 then if a>0b10010000 then s,D,l=0b100,nil,0x36 a=b<=s and a+-0x35 or(k.dc[0x71cd]or k:ec(0xdb,0x71cd))elseif a<=0b10001100 then a,z,E=k.dc[-0x654c]or k:ec(0xf4,-0x654c),t,p[k.Xb[-0x5091]or k:Yb(k.q"kRqVF7`p",k.q"$$if",-0x5091)]else a,p=0b11100011-a,k.h(p(y,w))end else K,a,d=f[0b10][1][f[0b10][0b11]],0x11c-a,0b10011 u,d,A=o,f[0b110][1][f[0b110][0b11]],E*d end elseif a>0b10100011 then y,p=0x18,q[0b1011]a,s=0b100100000-a,p-y elseif a<=0b10100010 then z,a,E=t,a+0x3c,f[0b101][1][f[0b101][0b11]]else a,n=k.Xb[-0x15e8]or k:bc(0x2f3c2dbf,1,0x43d20f,-0x15e8),s[1]end until false end end,function(k)return function(_,r,q,d,l,i,e)local c,o,j,a,b,m,n,h a=k.Xb[0xcf9]or k:cc(4024819705,0x9c549,0xf83b,0xcf9)repeat if a<0xb8 then h,o,j,n=e,_,nil,nil return j,o,n,h else m,b=0b11111,q[0b1101]c,m=b-m,{}b=m d[c]=b o,a,j=0x27,k.Xb[0x2fac]or k:bc(0x517da47d,1,2181045101,0x2fac),q[0b11110]m,o,n=j-o,q[0b110],0b101101 j,o=o-n,d[m]d[j]=o end until false end end,function(k,f)return function(_)local e,d,b,m,l,a,c,h,j,i,g a=0b10010001 while true do if a<=0b10010001 then if a<=0x84 then if a>0b1100010 then if a>0x6e then a=l>0 and 0xf4 or 0x152-a else a=h<d and 0xf9-a or 0b100 end elseif a<=0b10101 then if a>0b100 then a,c=a+0x94,k.h(c(b,m,j))else j,i,e,m=0x3f,f[1][1][f[1][0b11]],g,h a,c,j,b=0b10101,_.sub,h+j,_ end else a=l~=l and 0x3536/a or 0b100 end elseif a>=0b10001111 then if a>0b10001111 then h={}l,d,h,g=0x40,#_,1,h a=d~=d and 0x8b or 0b10000100 else a=h<d and a+-0b100 or 0x62 end else return g end elseif a<=0xb8 then if a>=0b10101001 then if a<=0xa9 then a=0b10101000 i(e,k.i(c))else a=l<=0 and a+-0x29 or a+-0b1010110 end elseif a<=0b10011000 then a=h>d and 0x8b or 0b10111000 else h=h+l a=l>0 and 0x63c0/a or 0x78c0/a end elseif a>0b11010110 then a=h>d and 0x8b or 0xc458/a elseif a>0b11001110 then a=l<=0 and 0b1101110 or 0b100 else a=l~=l and 0b1101110 or a+0b1000 end end end end,function(k)return function(_,r,q,d,l,i,e)local o,g,s,a,h,n,b,u,c,j,t a=k.dc[0x7223]or k:ec(0b10110100,0x7223)repeat if a>=0b1101000 then if a>=0b10110100 then if a<=0b11000111 then if a<=0b10110100 then u,b=0b11011,q[0b1101]u,c,j,b=nil,b-u,nil,r b,u,j=k.g(b,u,j)o,n=b(u,j)j=o a=j==nil and(k.dc[0x5863]or k:ec(0x68,0x5863))or(k.Xb[0x24c0]or k:_c(0,0x96cf,0x84,0x24c0))else h=n[0b11]a=h>=c and(k.dc[-0x5eaf]or k:fc(0x6fabccef,4192932719,0x69ab0055,-0x5eaf))or(k.dc[-0x169c]or k:hc(0b111101,0b10010000,-0x169c))end else o,n=b(u,j)j=o a=j==nil and(k.Xb[-0x43b1]or k:ac(0xde85,-0x43b1))or(k.dc[-0x2843]or k:hc(0b100,0b11000011,-0x2843))end elseif a<=0b1101000 then j,u=0b110,q[0b110]u,j,b,o=r,nil,u-j,nil u,j,o=k.g(u,j,o)n,h=u(j,o)o=n a=o==nil and(k.dc[-0x1290]or k:ec(0b101010,-0x1290))or(k.dc[0x2b61]or k:ec(0b1001101,0x2b61))else n,h=u(j,o)o=n a=o==nil and a+-0x7a or a+-0x57 end elseif a>0x4d then g,s=h[1],h[0b11]g,t=nil,g[s]a,r[n]=0x108-a,g h[0b10]=t g=0b10 h[0b11]=g h[1]=h elseif a>0x2a then t=h[0b11]a=t>=b and(k.dc[-0x17eb]or k:fc(4156489707,4282150647,4147932799,-0x17eb))or(k.dc[0x2eef]or k:fc(3212836222,0x7b17bdff,0x3b17bcda,0x2eef))elseif a>0x1a then u,n,o,j=nil,e,nil,_ return u,j,o,n else t,g=n[1],n[0b11]t,h=nil,t[g]r[o]=t n[0b10]=h t=0b10 n[0b11]=t a,n[1]=k.dc[-0x169c]or k:gc(0,0b11001101,-0x169c),n end until false end end,h=function(...)return{[1]={...},[0b10]=select("#",...)}end,function(a,b,c,d,e)a.Xb[e]=-d+(a.a(a.a(0xffff,a.c(c,0xedca)),a.d(a.a(0xffff,b)))*a.a(a.a(b,0xffff),a.d(a.a(0xffff,a.c(c,0xedca))))+a.b(a.a(0xffff,a.c(c,0xedca)),a.a(0xffff,b))*a.a(a.a(0xffff,b),a.a(0xffff,a.c(c,0xedca)))-a.a(b,0xffff)*a.a(a.c(c,0xedca),0xffff)+a.a(a.b(4294967295,4294967295),a.b(d,d))+a.d(a.b(a.d(b),a.d(a.a(d+a.c(c,0xedca),4294967295)))))return a.Xb[e]end,function(k)return function(_,r,q,d,l,i,e)local a,j,b,g,o,c,u,t,n,h,s a=k.Xb[-0x3931]or k:ac(0xdeeb,-0x3931)repeat if a<=0x91 then if a<=0b110 then b,u=q[0b110],0b110101 a,u,j,c=k.Xb[0x6a3a]or k:bc(2908290815,1,0x500000ff,0x6a3a),q[0b11110],0x18,b-u b,j,o=u-j,q[0b1101],0b100101 n,u,o=d[b],j-o,d[c]j=o-n d[u]=j j=q[0b1000]else s=e return h,t,g,s end else o=0x32 o,u,t,h=i[0b11101],j-o,0b110101,q[0b101]a,n=a+-0b1101110,h-t j=o[n]n,o=j[0b11],j[1]h=o[n]d[u]=h t,g,h=_,nil,nil end until false end end,function(k)return function(_,r,q,d,l,i,v)local g,o,h,u,s,p,a,n,w,e,c,b,j,t a=k.Xb[0x705]or k:cc(2441827055,0x111cf2b5,0x11440e7a,0x705)repeat if a>0b11000100 then u,a,e,b,w=0x24,k.Xb[-0x4450]or k:ac(0xde29,-0x4450),0x76,q[0b1101],0b1100011 j,c,o=q[0b110],b-u,0b111111 u=j-o o,n,b=q[0x1e],0b110011,d[u]j=o-n u=d[j]j=b*u d[c]=j o=q[0b1000]elseif a>0b1111011 then n=0b10 g,n,j,t=0x20,i[0x1d],o-n,q[0b101]h=t-g o=n[h]n,h=o[1],o[0b11]t=n[h]d[j]=t t,g,s=nil,_,nil a=w<=e and(k.Xb[0x5428]or k:cc(2264377851,0x1733f950,0x31cd01e1,0x5428))or(k.Xb[0x705]or k:_c(0x40,0x96cd,0b10101000,0x705))else p=v return t,g,s,p end until false end end,function(k)return function(_,r,q,d,l,i,e)local p,b,o,h,c,a,n,m,j a=k.Xb[0xea8]or k:cc(3640471791,0xcf6b160,0x170beea0,0xea8)while true do if a>0x4a then j=o d[m]=j o,n,h,p=nil,_,nil,e return o,n,h,p else j,m,c=0b110011,q[0b110],q[0b1001]b,o,j=m-j,0x19,q[0b1101]o,m=d[b],j-o j=o[c]a,d[m]=k.Xb[-0x4bdc]or k:cc(0x3aae1ff,0x4bc9182c,0x50761709,-0x4bdc),j j,o=q[0b11110],0b100001 m,o=j-o,{}end end end end,function(a,b,c,d,e)a.ic[e]=a.c(a.c(c,0xaa4),b)+(a.b(a.a(0xffff,b),a.a(d,0xffff))*a.a(a.a(0xffff,d),a.a(0xffff,b))+a.a(a.d(a.a(0xffff,d)),a.a(b,0xffff))*a.a(a.d(a.a(b,0xffff)),a.a(0xffff,d))-a.a(d,0xffff)*a.a(b,0xffff)+d)return a.ic[e]end,function(a,b)return a.E(a.t(a.q"|CkL3-o|FO9RH*dDF?$r#zz10U%?kYFAhcjguFEZH$Yp{|A}%+G#mxilK*BEA`5?YKcD|ZMDQD_{IduDweXw%*4VNH|JKyQ!U=np_x~QB$yc!12kQUg^z`Q7;t&J>D{D|hcTQm1|NZRDsK)^32mctyGJo&gH3t9maqfEWYYe6T-P9WVu)LGF|AMx<1&})id;bLnzle^4gn|D8+Li)QUJ051?g_1<J-ze?{{sD24<5KJwf`@;C%z)NHj4izpfmvm4imor_%Y)Z{fI1}|0cQgV*+S$4F7x=Und_q+~5DToR0knR257A0(%8X7Z3mr{}TElex})_D*t&xPL-2Q2Y&w^cLsJ3Y6Ro|+1<ee5T9e%{|4sA9-g*S2LFPXl9rl-1FrwFsRjxW7atS<2mwC_WmKCr|FMmK12qp53;(4uKqZhP78d`QDNX~D5Ht$^zUZRzx%9Z@|DWXndI8Z1aQ`B+SYeD<FRcFySYmK-Q*3<yb#7pC0nP@a|9!$5cUl2h5dW|IBpZPC);0gp0`ySKn&}+>2ZZLL^0fM-{{b)u2$%%*6#oD{1-Y~!B9#9GCI}7>49?;IR#|_D*uKF$|2Rhjx;2afi2r#9Nnc!ZK~4Wu43=}kVqf6@Q@5kpK3)pm|9(OAW@Y<jPyh4<tCNn9m<s=&4|O2h-dzd*fwu&3X#g7s|K=(22jwyS1pjT(?Un(b1StPDF+K?Td(V9TmQ?*-1WrR$|40Jv=mp_nIsXUO26#=eRIdM}4b;^j?Doq4BH8}MKjiuW|85Gq%kUfdA^&i5u7d*u@jw3oegYM{5NtyKMokWUM?_2m|8hi2NKilt{r@NACif8LAnE@Q3V0i{u6URKCGrkdrJXdO|7`(N0<W+L)&E%EOv6ChMFanjUBm=%$<5XO0m}t*d~tnX{{n}S3)1oF@Bi|r*YWHB`vU(^OaVO*N>d5{Gk9xUQaWR&|3p%QE8YRX0{?3n1?T4P=I;LvpGLGzr%#jrM6G0~UA|oo|4O`?Z7kqTy#J7VJnDX+0xJI~214C*#&6&M5X?OK%V$}U{};HItxO#BGyj4KiWj6BrYrxZ5TptKg3LYtwZJ;M#5w`S{{_5|6-ZkI*8fQ!X9LN=*$V$CB|jD|Av!1jKR*KFaRwV>|2m}Kw*jUCdjE<HRjEijhOGaliFrh;vjZ>xXvz#NwAaKA|FYBE6rkPP2mjjQ|L6Dq`3V0P8Vx1^3>gsr5Ojx2Gg08c|Lo3NmeG$mB>xT#TY4HDg+u>awwqQDO_K)y5HYTm#R&sZ|9LtAaRkG53;%x(D`^-=34i|&X#!{sVi<q_1(TASmW~0B{|WiT-`CF5?*G@=5p}isrvCr)<UqRau<`i+=}oET0zZ%h|NFyRG7R%pl>ZQ<&O8#Xjr;$85RSOMxuT%|?T){qzP_cb|D?YMB{v~BH2*&&4yT2^fQ$c+x`4Zzx{a~_oC43)29L9=|D>&}5MQ}E5&tL(ihU85yj}m273{(c2=Fui&^%w_GuutN|E&ppWMF7SX#Z$#Xb=XQl+XVrx~+z8SZ=@n%t0B$5b~oe|94Xm8oyH>9{<#*Bvfeuw+#P}L3pi4c#cN@X}DZ-1#nJG|42pxA!`hmkN-N_vW`6JvXuWf+YHj<^zh~X^uqo4_4MNe|0(O=I|QUIOaDUx-9`?2%_aY^F<9&(s|`y3$t11>zqsg@{{ptU1o>74ivJ2!%CzW%<);6Tsx$;eGbMxn3{YKl*;G?t|IB7_X~+vJXa4|XM@|fI31$Bg2n`z;Hx2>+1Ox^v9T5i*{}%>kn~;_1f&T^<?Q=kIt^)tJBLes42>kv3;OG0{`tS_(|L&a8>7SOxpa0nAhXf!a!+QS_zN|P?lcRnAVS%GIUXr{w|5Bd^e|1Q8c>i;55XYBXP;~!(+orqcQsKS-$;|!&7_Aux|E;S>>@(^urT?&B?i}_jucQBY`4!_hytq&Q0T=->5G4Id|L)lTwit0W4gZiObSESRsfPcn=k=on4GtUs8yW;%{WxX||J=RTmDZx$um9ey-U6Yb1E&8q)B%GDcO+B)e*;!?EJg#K|B;Rm;jCc~zyD%Rk0-{FXWai@ndu13#K7|Z+RVYh1-Ey7{~>V%{_E-U7ys{js@-d@&ussg-9@9;aj*UVVW!<}zRhd{|03;a2Ik=N@&EVW1(VctCT9Nu00Ol33(fxj`}6hT!~EF&|NIb;!ar*ZssE^Pr7F~r)->;m?gu(3KnELH{{gcOAeNI7g8!Two7g{{mmmLz5P6twrcy@#fsFZYaE$bu|H>=@^8*>wp#K4#1D4!f1r`4#COau25tUQ_4M7AYQIAa-|5!vX1%OurOaD+d51C&{SrGp?0-RO^Wi=50>{9kV0<$X{|5_fGiX%rP)BgfzqXLkg2Os}3C=fe3I}jQFc&JQnIQrW9|2sUXA0WFH3;(xG@tQ*Qr&0g$fItM`UPrS336rm~sj{b||GK9UEMG(sR{u~LNLv$PNge-0Sr$$M9W^ok33;4Nja9T#|D9M2t-RtvEdLLO8#63qkOKc;bPJ!nu(H4ZfUu#uqo)bB|E;T|ue6M=ss9k&k{J;$3XA_HtXb2<AXsDnIR}=dy{DzO|F8tFgrA2Fum81J_`x-Wu5$nO(k!K{11h!u?*<mOcW_!W{|S)dwdIcdtN-+%3*Xe;$npQ#&(Gc4*#hzZp%BrmdY?%N|8;aF3{BV4`2RVM4c|%cNW=eB`cM9D^Gfgk4a}X+nB2I||AESf#+1Vdfd7=XfLz4kx(xqOIDt-waWtO)OPy>l4bk@N|KaKTqSoW^<^SjQ3ZWC99AN*9Q)h){40&Gv3<c6KJ@c;0|Lvs*s<(l(qW`&&2drM9Q>_14tPrFehTT5@A%5x@NKw?T|LGCv2_4kmJpbO=Fw(;US<3$e6`doO2g1Yu>H8I@!U%<%|A3sdoQQ-3)&JMq*$lDLfpPz^+K^(U{D^h`1UoAQ00)RJ|E4&nFRTHT1^;&^po@(QEYAN`AKO_9oO(C^>H{W3q7Wie|6o9D;Lt$htp6C+cM75w0dM~S!U#SR4-**w4=FJPTTxq9|4#w04?XrnW&fla`E-Ax5BmRDW1;~H5Coe4?-`9iYU*8H|FZ_-1exjsFaOx!3;~}b*q8q|noWh~1FHo8C=e~0102->{{ozt0Za!=!~e=9gkqivVe0>9p{|z__+$b9BLpU@0bC72|FwL!ai&G0egCLxzjy;3GtB=1=mBE{RD5XvYXmbJ83F@6{}HSZf**7ubpKWI4SWT;`b+<tXA}wZFyajV890ypcL?d*|K!p3<ICC!s{e<bu#Aw9m5Toa1`7iN3(4&Nd5y2naD?IH|7`@$AW${}_5ZH|lcErb@xK4JT*_Rk?ORd**}P*^;tQY8|Ch*^#=Os+!T*5+a`NyBMu`7_MR9<qPjHC;2!0D>L<@g@{}ciw<_kx2QvY;qbVYV)aYFwM#3i?pv1vE|;F4F3(t;2?|Fwg4`M>vRGXH5EQrk42a|r(dJSQ?IIy^o90U!)+UI}OH|6j2ues1-;0{^ot2R9%f4l@5ZAP@}!T-opcKex!@|9U3$|I___0)_Ge#Q)CQ0lEU)4F~^0!t`E6A7K#xxeOZe1i8Uc|DSI&Ye1x?xc>o43S3*?XGZ_SM^e{U1|_Ngux-$#1XYk<|Lg+1D+jTsy#K7Sy{QRo5H$ZyFeP6UA_&(1RA=B#eA8M2|A_Jep1}cM0sjF5i{(ND#@zqd!2(Lj0o?)rQVKcuU0Bo8|H;hg$r$nIXa6~vvQh?n-r4`+Y%Z#_QaWk>+}q%KE(x3r|4U!MAqc)y1pf#F3K;=u2`2x3CTbE*27C$s0&rIfzb>#9|Bx=ZB!VytKmV3Efhm$GoFf09H3q^f%Oc+YCJ+w}y`H|e|IOdnj5T$ndH?x|2i12Yf~o%*1rYe3%@fxDi#gDR(H`)e|2Ex^4LQ_%0RPNa0?cy|`f&dM6FlPIQ}Q$a5Do0bT=Y6N{~r6;Tl@w?WdDCbWyS%y0SEsO?DY+fM=0n2tR;kze7f?S|8NI{JI0u<{r}1f_sz(`%FzFW^u^ZD1LmdwQw+07JK-yk|7$YkHkC#Y`2S@8-?m!V#$x~c&e8LX;1mb{A}AF(BQP%s|AvdRor9j8j{k}fZxB-gUXTAtN-#quUx!%#NfiXRy{Nqh|8^Fc1kx*91plyuoPr1myCDBJwl+7Z0Wtyqqy-qVau%@=|3oycGA-YFs{f6k-zKO4uSx$9t%^gKJU!a~aG(XDxukO4|1$=igPNU=g8u{}vpg6Mm*4*vV>z^VJc|qe4;e@L4cAab|JBX$aYfh7{r^o)3C)y%@{Rw6{hpl&hpDgsuH}ZPz6yYf|322DojmNMivI<Oy0*T%5Ip}pyL_PmN$Dp4f6WOzJ$oJl|6rY{404Oq|Nq&N?75(W#h(8Go(gzbL=bcTSW#Y6RRL=R{~+Y;6aw^J3;(G5m+_AKzv%y;@Qwr3)zk?8N!*NG;+jq0{{r$~2RJQfB>(0#1Oe>>*q{GN5N=L&fP||5dHZnc2|)g_|Gnr2<Kk-EGXJ{*h5G`KkOBX)2YqyNKz?@rYy;fz^91e_|KP?B>%_y!>;J^x-r4TO#KHf`1AaR;1KNlGY66u13*N4l{~`XBg(LpIm;V6~3ywoM(yjkiY3HX{APNfqkE8*Xwi1t_{|E_^y}i7qz5lSbp%4Wg!CwCmzT|=OZnW(G79-7J3`n+z|8`csj6hg`i2qFoGSMN_FwXxY7JLO=4_OxfQ4vr8Y8GD#|4kHM7F!Bk9sdb|QHXn$Oo#tZg9dWgWX*E_%LVTb>gOp1|J%;n)QAe|)BpX%`qSpy<=+1VyP1oKi42qfkfN8hi=?x$|B0o563p`b?*H!a?&-q(`Tzgo!~4hU@&WMw2mdkbCgL~l{{?6*ji|)|sQ(7xWz=Hgegpq&ydDcQeLJ)N0&p6>26Zd~|4yn3lBB7r<^P7Qpr)<@b#ea&I>j%S<JtrNZCh3Y_4elm{}O^9fE14hmj8mEouaq00?GgK40(%-cA!W9wU1(eUxEWN|8Zsm3C?;7{{PV5)|B?y+t>fg0cQ*V&$1E!cgi0B5Mzz1{{r340(R>Hh5zIMI1tiU9d7@L*gi)i@^HleQTgc70x&!f|D}I=0x)@wQvYhE8pz7{GWGuvuT4`PM@@+TT4w=9SdL&z{{vV7>Iz*lcmFGSHF6+xGY0?Q!o$_p(hzt5A8#yf-J;Z<|2(FicLLbp5dTWAeNY=6?KJ<KY7kTKv|9uJ3}1a`VRukx|7K==d?N$v?Em2fB)N3yWDx)6&uh(+R946Tr_K6J84q4l{}9$^i?_4=5C7E4p8;q4-BSNJ1O5N>2~=eNbz)*^Kyq#b|IOk%hYQ+j^Z#S!XR=%Ocjo^BkYfR^0jCN7Hya!f4-z{W{{;+VP+wJET>lYuR9#R=5R?CeOa>MtURl@wS1eh}J+iU{|HIAM*a})0vHxZQgnbgEcLM*Y&jD5e+6Hd_ThA3hWdRHV|H(oW0gN(|J^$Dhks+En)@1*tCxIo6KF16HL2zSRHcDYz|8H?<1RK8X+5ZH9(HK(@I&1#|CE1SoT>5|if@F*G*Ixpk|0@Ah2DVqTSpT3>0UH8MZUg_;uTKoI>6_;Nna79mhU%QR{}vF)hxLiJasLB`7}S-=ueASQ1B@oifWZ*|7IB1~Lpo4l|3+hccZ7J%5&s1TOa<KG1&RNls-mR>(&^a$4`x`>-LhIz|CiwLdtZ~~wEqG|UjoT`0rCG7Qeo;{PF{omRBrZ9Rcw`i|4`*hQfLN9>;H7;CZ+|3o0$KCkqN&OKDcrJtZI@@0Tuyu{|BO-hn<#~k^d0AF3pc%QEUHM$2|SSR4-8f1Q0`K)L4D?|J0ea54bu&Pyb|90TKjZDVYBZ2^4iaaus*~ICUriivrdx{{%=!sr>|@tN*OC2`LB_K{Edi6b}UnAuTWeFE=bJHaiSO|29lOB1?8WQ2%}`Q~{C!@(TZAy`EgFkrtT$mR<<yOH9W^|4aCA0RjqQxc~75NTIkWPN4q`&BubjPX@LBCezTt>H)0~|CcGTb#0Rc>;DxR+dr8vi^u;5&SCRmR?wCI2{ja3C<_T5{~8|(lB2#D|NnhkvS{c81qlBd9SNwKrmnyLlCGAu2)n6F|DCg0=rjeXqW_$&s|T!w=}7-^ugw8R0bBw9mjU$<x^0kU|E%;<WQn5TV*er*$czlxyM+HtDFDO>`FKPB7y=Xq5QEcd|Hoj?Hs{l^qW>I|>ZEW9PelLg0I?KT@!tvm4jup<8UP9d{}%?qQP$w;q5llNv%>H-SM>jYd6hr%0W1;!1`GxZ5;PG5{{tT%4;u{y3I7ZR@K?h?!A<`R=;AZ>&eGcdN*mBi`3jV-|GgQbti2h!qyG(6Bw)9ZS33W4v6@UZWCHpBrvw8J77zrT|B;!618AWU2mc|sGOi=DFcAM9Io*lCizg%hnDY+tXo?Jn{|+@N0wpK~H~%sp1uqmjJ_-L#o&rXI0!4=Z5(PdaRXnW<|EYMjnr*p{X#cZ`0!!Ti_9y?B#?y?00qti0N-f9T)R~-7|N3kV6XVmykN=xR!g>-<%EJHowWoiK2YUkl50VA}{;a5|{~r(Ii?<?Zg8$}V{X&erJzxK30`5Z)42lQ;Bi|nOn;^6p{~U6Ni$VivivOVm5(yax1FiqPSp`{tab;`&2ykm{UvOt>|7Zi-AFTuLJO7jhZrn`TK*0YDPJZaq1~vNsQ938wehDWW{}@m*00b2U1OHi^O$c{Ng8ly*yGJbo6!HcC*W&X3@B*)!{{^MHuh+{5KL0o~J|;gQ0v-P*20<Z2FikiA15rjs1S62U|D6K<v<8{`F#klyx&n8M1YiGo=a>-1liTS3<sL}&AA+V9|IvGGkOjUpKmW_u5c7cLg}wib+C!uVQ6L5XCzGZM4nHC;{~0wlH7IEdSpQ0(5LS7y6+!<=q6Rw^6A~Q%90Eio0*tc)|1Hf3QG#8xK>wLlj|ow6Jx>3Ad3JGo5C9ba_w-tu8QVBp|C`!;_VjNK_y1<$(`2UkXzBmfW9iLl2s-rty(RjrCh-Jy|NkoQ0n-L^9sgn%d=UfdcpLu*)eu-6zj<N*2#lMXwTXqC|C$5NWkmuvfByr{kGBG#It2evVSI1`#Lp1_tv~X~E6IE%{|CW4<Ck-oaQ_1&77PQISn>Z58s&GgO7>L$gPF`{j%Kc1|L+UuT`VEgPX7cd+)_0Qtb70et!w9pQ0j*NdkC1tkNca`|DE3fumo|G1^*-imLg{dWKI7%G`8du1_0gv8)_qq7)Nk;|9WF^L2zwhRR42faA#9`c3}TzS$bw+1Fg{ilLRrAk!}M?{|e^<9pD1RG5-+STj@3|Qqli%{%}{NRy6MaQ~~@1mg(7a{|+J|JUSsdBL68AEG#rDA`bt+VZYO5zr=k1sOfjLz-<d||F?levzK|Wf&WOR0fq%eeO~_@fde<~Ljx)Qfu#v62NOy@{}>hm1OzF3IRAVDJrD;0$pQa;0`ltt1_<{5#O=q??$Ff&|A`j@ESv+Q693W!H5LpW2yOq1dX7VgX^02^P<V5Ccyn?J|G2cY{qbR$68~*<1n?6NvjqPY0}B=gu$qDYke`+eD6+5-|FCHHD>$vsE&l@RFcAUJD$@Tl!YB7S-6z!lA>}H;HV}h^|5i!yS&u~GUjNvs-@5zI5F`K0qC2<jeN5s1e3N#-GuUVX{{vPA+RV<*$^XCu+zR~+)rbG78TX!z68ee%rVIi-_XFnC|NjTt=KSaF!2j(6gIfw@QdIv_NJ<A`XmJq#5(&}nif65s|C-+-6m71oxBmiY8W6<^P#*tTg_qS8Qd2Ddg=Bn^2G{lY|NQ#;2iJFSGyk_5m<WjxDeeC(FRT#+5-KSFFA4AD?fBFF|Lyqc2f4eLz5kiKiUuM#7Crv~Aq6$nL|%0N1DEV&0eb=r|7-yS5+n4>4*%+nGU&kv<kSBR;==*%zy-AbqNS#`5I;4p|KLGHdZ?jJ(EpEx(QniPM?n8f20G!*u`r$g5Id<5q?Hl2|3bAk+tqP~)Bj=tsSwSTutNV{Nv86R!w;YTOq~TB0n!Jt|GcJ~v8t{D81I7t4F#e=0UH7T^biOVey14D|9Uodu3g|Y6aRm)1H1DL0-pbj2z8AzQMo7oL!JX-$^8L&{{*3}r?UhF(EmFj1~Cm03k&}o5Lm!+o#4j*45nDyX!P;V{{`d*iUN}#nEx3F$D-o4;kf_ivk2wy<>>MM-0$xJ%>hpV|CR%=f&T+N*#Dye=?eD~+_3+|66ChX6AgX;zyM0ua?C1y|JQ!j3<4jW5dY*W8##PUu;>4C<Qont-6cZ*1`TmHc`|+o|7CAwab0e6X8!~aA}c-+IUWDCli>7iCo3ZV*F0)I=Qs+1|9B>fMK6JQEdP@O+D>{2)mH!h-tdE*+7|@>5p$-D16Cct{|j^_U{*PEPX8HUM?MGEcf9{r{J8cAAJ7s1<QLK$+63O1|MCd})+G$|)&FoM(ARlC+VlTmC<7H#VFo_`2?z-Z0SXzB{~(Gay)~FIk^cg#M*%Gaswn@@^#bAo9G^%3gW!WP5w-g#|KYIfrB9gc&;J@g)ZrlWrvCrB5DdFuz<0a<YSCteNyB6a|8s74QBX`vME?acqf6Ie2w49>KxSG+R$c=Ck6Z|nI4aB4|7*Xp0muTV<^KZ@q7Vbs=luT;RTLpesmN#l2rEtG{&W`w|4rIX+2IC^t^cs5tGo;X2>|~L5-t=K4G0ha1P*WzO94;{|4k%P2UY-45&r^=Uj@IMl$8IP0&PwL4)+NE{qgtt^WXgR{{xbuAqYuie*bxFV{T{*0TBNh6AvQ{3J4tk76ZX{69kKb{~z}StFxiKv;PH>tE#NF1=asU&fQ1}juCnPoC08&0%iea{}(tS0M~1UDgQDX*eus+ctZb-Jk@DxSd={f2Z(8^eYR(_{{loc5V>f*>;Lx%_hV+mA*26UKV;kk(-Y_a0<lvYa>M?@|Fz<pz=b+y%m3-|jQ4>3tvdf(*!Aj+@SFkvhy$;Sgb;Q)|I=LT)U;(zW&d^JMQ4#`1S|hNFfarpyP6sQ2a}P9hJdPw{{bEbfR~rKj{lAgjj+C|zqkLXw}zm$xU~cS<~f4}W7u4r|7Hqe{Ut~JCI1o7I6)F&aBcr_acX00a8_#nYhh_@XK`@{|7Ndfn`oza0{^Ks5TqbGLPY=X597mOZpmo>byz|Ry`PYi|Cywlmw=s#0sj{QIl~Ym)G`0DWgK&{%Ct}a)^_^aU=$)@|6o^24ti@q82<}va93L!YheEf7z^$`_&)jnHs3V(KJNm7|JDZJ7~>qx1OEj(IV(IO6VU%7!y%XRHHVx3T+3|QcieY_|8tiRIt64uxc>`y6-C)JRk8oV9*+TG3?knDk7PKA{=v9*|I!2jMGq|(6aNZYJvT2_G#&p35g!!?QX9GdkRb4331UuK{{v@AN=RA;y8l=7H*xz6ACLdR*DwkJq9!~4$bbQ00`s*4|GOW=2O<v<2mc}w4hlL62p<0x8W&p)O$IjqegSO*dIWt+|3O^>18xZ1%m2&e)7{eB3-14+bi%P~_O*5Y)v*FCCjqzx{|Ffq8U_gLM*nctM`G?n1A+gcq5*0=?9_q(#ewRV`Pi4l|J>f$m&MZB*#E=Qm(ke5+0*}-m*T|U+0d8&;>Xk0!_xlQ|H0DP!`Q{nm;ce$+uPOF)ZG7>0<r)Q6#51Kd_}gg3HHM5|8qUU+sq8jEdN5K7FqBsQl<Y4at8hS{O92R=@1NL^XmE2|KVbOw)Ghx&HqzI5GWr3vF8735PpmNQnma4_YEWhc9#Ts|Hrhc0$&vYlm843xvuP9NGkvLwsC)23EIy8Ylo4v1Q5{%|5!m#SVKYz_5a)5+?Vy**wp{X21c@vVsr8T4?I6DDn2PN|2Zc!B{4NRF#iWw`GS9;_P+lCkO<=F)&BVZ>*V<f*F5U!{|p7nZQcVCO#dPSJ1?^e$u<9~_&l@SBfR7P1BM5>0+W>k|EeWC0+IFs)c*|`GdVOZe-r;GCO<hpGZ5<k3g_sQ;*U(F|F}=mg{Pyw3jbEl9C^S6Q_lYcbqQt%yh$GasYnc`3PEsa|7UM<YhieK1^*}o1qU4vn~(pkt|*xlr_*fzH_Qo|*xL~P|4G}?8TnqQA^+DW3RZ=5F#-Q`0f7Wza(-q10U`xjTwhv6{}4=2J$WYg2>;1~tEw+Mw{`#g0#b4b01gfR4G;<h0~-Qc|C|U<Y<6U8V*hG!5b~c?VF3UCLm_<>k%GAYUp?sudEg~}|28`e1ci%;hW`cm`{48A0gC?t6$ecf$cAeF!YT$To;HCp|Ca%P1<{W3H~%OI`;X6x$&~-Wj1QJ?#ZlV-SSYa8ay4N=|7~m#Bsz2hIR9`#2W12?aY6qXdIbhUYhXkFZ)6JI)A3I3|C`oI@z(=)SO1Lxcm?_Y?BoCb2k3E3e{y*L4hE%{<$Ch?{{d_RRnEQ&JOA=zGT?nO=4$^S1je%W7X&u{R8M&X@lr5B{|@_2=G+n>^Z!}v@Bld5QV0Lx?)2%w=Ia6fq5*;sF$|l+|KfN*rN;>)<NtzU$9)5WzNP;R^K&gQ#DYHmc}p+3js&f`|EjkH_tn|k3;$}G`LlYh?5zK2oa+z`O9)~AfE_%r$dh~U|F)kFau8$~|Nqy$7-D*(U|Ii7jH|di0hk8=l>D8ShDian{{!#O+X1Bxr2klKlEbH2bF}}>rATe35NhB53E@b~_{u=E{|?SUw>-25H~$8f(`xlG33dNoUqV@3Szbv04VY`)s(!|)|5w$fe95^G!2j@Zrvg-~nn?fjWws4~bx#EU{=wPA0%bn}{~dM;O<qt*ZU0_IRb5{KAZGstK}=3ZPe20yGFcA?HYFoI|1>)?5;{I3BmXib2J!mN_RRn12~1B~T3cZMNnTS2(E`#E|Hc&82_*;&AO9H-2n-nt8btpOXbVLiR2oJ90;dH8^sr$c{{<n|*!=MX;s49Q)e31E#peHKDbwO(9}_kIstKVIyIq$L|DqGH4WbXG6aSzD2sgHpG_L=TE4U4}G4h@NJhz@cx2G}k|Aqn`Q3cYvKK}?c5aIH~g`fY)#^v#WklgkE>erkFjGvv5|BwgN{`BC-^Z)h+a&|#eSW*84HxU8~4+9zhL_82Y0X`Q-|2AA;PVsZuBmYxYR}II}(*5ti&D#BeV9v)7{~fkHYhu@0{r}BZbkp@D`SAY@5=VkgHW^g^gijV2PlyQ&{|*H{0to~H3jYw8MJFZ>2}l1C4khc!vbu-=7zTw{4FApv{|25^|Li365dQ-WvazHbWMu!n+yZS!m$_g615AHs2CzY)|5vA41CpMK1pme>PqPL}L3;nS9P<R4x4XLk5RRNl)N1bQ|CFvkx5-=YApa>1G*Oy05_JEPDg#QqFAD_!Xu<|T2rMNb{}C!Y1}*|mh5ry@s~)DCdN}_?rb^JKc{oS^rvlD-0saQ@|F+Pj$DspzZ2xQqpNT(Cd<Opn-rZKJ2q?Gz1GW&i3b_q;|K<#ra`P32WdG<!(Ix_Ta|Qo=adUEL1t>rNHpM0bxSxRs|0r}NOf~;J4F4-z<bC8nh>!nd$rf!1``o(!=<%WMz_$wF{}$r^$rS4O|NjsH2@p~?yQcq8B4G{x?@1*8tS6WXBt1L}|IfM~-3yQI1piTru7^fDSls{kDvn*l=15on$N!28IslmH|1l5<>Ud}wbpK7jwVXJZAxi%zdI6CJD3QVc+Ge8#VPklI|78$DS5%|IaQ{2=Y4E6QwD|uXdjtY5E-VTETh^Omjiu$O|H}|9l{hj81^-F2h+dPrvGxDQ{t!?R9<*ow1jG&o>vh<N{|W=m1bKUKasLseZYG~;B%%L)GqOS=p>Hw&rD+UdJYRNv|CS+<_qxU=0sk2Y_0ICp+1>x&-w@O29%%gk1==j7a^48F|9ED{5X=G=b^l-YRPzVdmW=<}_Xa%*$?)y}{NVen+uzO){{bF9Y>qk!C;wWTCk;Akn-KrJ#zQLu(SX(eg@qN&yP460{}4~5Ha39^>;Ln~XCRF=Cx`#?0}XKb11%~4IRc0J1KPmC{{;XeHa0f_AO8kQc!ZBVdJO-Fn1-92hKz;(k)@Q00wX8~|MJbl!pG>w1^*>CB|SF~Uv~fRcIJEY^qNKgrwkqf|6>ia|6#I(cA>{dvj3HIwvz*_ySx7h?lY?GE3)JNH?sl%4(s#%|MdOr_x9fE`TzC(>kM*VMI8TsQ%X!$SXNR00)TW2qlAfx|BQ=*p^B1=0{`u&0>K#qez^YuQ33e@Dh8hawym+av;hzV|5|Bqa0G%q^8Zi+g$TL@ahU%g0?7!h<eujLl=zzG0k#l>|I5ose91koEC0xr(QIHtHWB|d^ZxUL@IcG|`S6dbDgOKU|B?i>$$|_BpZ_tGAD%y#GY9`yTU=OwRZS584Gu>XylKxe{|c>hKFU6&cmD-AG6W8927v#ot-7YX5CyUSn%k!Un~%aU|8BfP{Z4fb$Nx$VbE!$?MF#(FxNhi12aTZrqNA^<ybyq>|D&p?qoU{Ug#W9qqN%g)0%8Ac380LGnUaJ5p_q&T0|c4q|A?6iPXci!eE$J$7<L*5wX^@Ym94a@5Lw>;jInshgsXki|D?Tp+>zx4>;L=J(1-}t<@^8k*6sb{0{K1v1Z!<!X#x+#{|IPASw&7+Y5!*k-0sQj-sAt*;041h0M4QR1%#EIhKB+8{|4JP(mvfX1pmV9^x^@H0ucYv4fVy*)W+8T`_#wX)zjV(|GmC~vVfz`k^iBA&Xj?>fu;Wi@H$+BTMLZ;uD^(*qNlI9|E{GD$F&IlrT-SltS!i*9l`&&5z4G-kOsy7t9z6N%dU2W{{_vw0f_{S@Be-L0^aQezFYs`+XSh#wXp~Py_D2jcE&jY|C$Or7Y-j36#o|;6ao<MU$Xy>J6ZQ7+A2l=YKa^#`UkLc|CW87e3uX-GXDU<P)41v+p+%*RfsUI7y()T0=vlpv;sPc{{p0M0td$l)Bjb6`dpO6OppHw!Fk?n;Cagban2A_*##r5|6nj(jm?YX1phS`%nWdH@f80`R`CN;Z1)uZ5VTDI<<%=r|B8vhyuX{LQvYTK!Qt-U;`;vqe*=afVgbef3eZ}Prl)9<|ES_$13V=(0{=}G1EjX90p|Y#fSLr`yNBBU5Y9gwn3RO0|11Z6jK$)4ivKYV-STy7%=Q2DNq61$<Y#mL0dfyb%wTB4|7TjvVq^Gnd;iLE3g0xqBk=zw$SlG)0`pA&2x&@0MNCdl|3(U_MUxSVSpTsUf=>br<N^Ok2oHO|w{#BwY;6$ZdKz#W{}O8oyqT%`Y5!yn<_9_l1Ofjs5&#O?n_}nxgk{p3aoPg1|1SiUn2?DAm;YA^54LI@AGiN<BLS}iU)-So48R(%L5p%D|0x7S5?uoyeE+uw4UQz^PIUhWI^FUZ*x@n%#tOjzM>6~s|5PK<3<BlQ1piG(O<4nueLw#K&cg#{;l~L7!|__@?nc)2{|5N+?DPNX0{?P-3~hF>^QZqD_nBNiY}5t+TzPa~ate;D|F5c$qNlN?x&H^T>DbM@#?Jo?yE8NccDf4xAyw($zzoAn|4^VCXWcw!C;tM10%Se}tziE)MG)k%;ubppSqi`Qz%`4f|AHxv2g_yFa{t0(&<7ff`v?E_@68F#X!KzJ&3*Z5_6*db|9dmxral+vwEul71gf;Kk_7)7nXP9Kbx#WaWuy{IDb+(j|A~19CJhPW8UJU)Fn-k;a}57M+Bb$GuZT1M+*Ucv5JYlB|FSQ&3D9O|;QxT8`Vp28(QW_7ZbjX1>~uQ+;4)7HKEDEQ{|pBSH!LtNDE}f53Owi=5Z(VI*7s0DY1s7tr?Uv3v#zqa|E`{n0gMYjBLDjY0PO=N>>d9&2GsQB{^<Ju15p!X9CL4P|7&O=G&E>(Y5#I=Xf<|zb#DJOX?kLPa(;LJe*{J2+KmqC|A@<o!p-V}!~clO&F-lL7S#VxG6}BF9aX0Pcn3Sv1dFMo|EmnIHW>O}3;(`z529fP12+Ffg$Lq3^;UrYT#^JoEio<&|Ma9m-K=cVo&QJPu>}w_p*a7G0&rmjYD`T3MFL_C5Sm4%|Lo2HKsfInc>jc_3loO}i8TKL2|}uA=SZplY@lojP<q;I|G_v%Tu}*5BmX^97d1~MCj$TfPy*NP0{krh2+`Wp#^BS&|JMvyu?2Spg8wu1uJI@940QiS<DElhpY{R&VitM<<pjjl|Hi-qD31*1wf~NR;g6A-kK_NvssSYg=gYwV=LY*6?+fP>{|)uCGsLqw)Bl1i)w3tm1seYq6$1qWU4{z(2f4$#!Li7@{{>M{c~DpdO8<9mba@WF;*S5xpYx6Ai0rEW?v&sIvdkt4|Fx~JsF|gwtN*D7rY&umK+ONK1i;S0$O|t2sw;clD?a%*|19tWqQ`m$uK&TJ_n^iLSH=HA)JDZ%*iYF1Q32-$)5p=l|I^9{#3*0UH2*`#AP~C_XDt7UGF>)jYR!88mOTSI5E(2k|1@zHH#|FWJ^wv)7&$WmP6q#4EO;q%DFX)o3lRmXrl78*{}415iPIMD^Z#@Jur}LFOD6xd0_HOVL)hd00+}}qiu-{u{|TDJL7*o(?f(+Jje%nKF7E#WFvWy={0hha!9i*YHnD;Y|Fe!Xt&cPWi2tLlst_;w<U#+xCHF$7MB=^wun!0r3{q7^|3*hqbU<84N&i_I1q=~31hM}C1_Ub#qbmsiA36q}KLj5&{~fYE4h6y1*8jev5M19mDG&cqp@(i&A~6F00Z>8^P5oNa|5*4>>qYc^=l@IYN%9OMM<@R+TN~-lYn^TXjtF=cn06hX|8g4xI{DrK)&B;bAx-E!X$1dwQ%P9?b^!?g1=H8v*w_S3|7~h+1^M*w<NxIhXr^L(w08ehpkQ*gWDPI><NHER-1$`t|NXXjDhLp)NB@D#WzzBi#{&QL915|iwzj+fo1T-Gmjvp-|Hs$~w=|b5k^eh}KaLF_rM3Sou(>(+m@d2jy)p}kU*efh|L2HM>4QQBiT{0~cCmB;E&>0{0${HKVuS(z-~!^)0>ga)|HK9)=Oyws^Zx?Ni3D_6Lqz`vsTbkWz%Kg#4g_23Pzz1-|86!z{c8eN1^+ZYJv|@?1rPt4GA<A5224-?M`cV^2jmd@{|Czn_z5m24*xkx7#k=E1Ni^t_yV;m0{&M21B)K(1rQz{{}UVpbpfLC2><5};REUy^b!98oOuJ7=+6QFa0iQtg@?$2|BMCo{N>#J1OHM>Wf167lVktZNV3F7vbekdDPCUt5bx9<|IzJqK67kRGyn59Pw{pPZ&?3MSV?kIZcSYON>c$80{>(U{|7|neAhce@&9GW4MO1r&*1;;<PK#%C>B@yB_<DmDjroU5dTE?D)+lfa{T}0WFPmOpCGpX3u#7QOHo+}|7%@dM-SoUrvKsk`_tg*hR6To!u8??MoGN?q~QYt%w6&j|4tEI)soz85&uU1u+CuzSI++d90M2;76zdIvaPYFtqN6d|7v4sawb4YQ2z$VpYxFJng#z@eo#*b23XPmMAKi?1JmvD{{t}D@dDQ(5dUaZ!Vw4HLJ<GlAF*gSLsv=v0rvzF84fQ9{|~eIDUA0osQ(Kx%Mr;CiZ%b-3DOw_q!EPwEMyHz0cQkh{{nFgD=mBofByyk@kU%H27dqeL-1bw2Io2dJbW!D1^x+B|9e#oHg%wgoB#K3f)z+52m=4tj|5IdPfip6Z&X%KO-n;_|5`{ySX@k8O8;I`OAuhu@@@b3oW{_bvR=~v4mFfU44LWs|F<|_D=+-!CI3eOLj|6O1seaY01JObNJd@%eojeIOH~76|AN^Gt@@_tod55v;-(Cj6kq>)+c0w5ugZ`AstI9I@@7W-|4mTq1KJ~n1^-lib$@CJDk}d!IXEOSEFuK|93A&~1xBaJ|6(8r5GQU2Gyi-gArR2HWaIx(AA_d8HC#0RymV?f0qhVt|1#ttGff(2mjCKW0Z$^|;spO8FDoDiouID&x2(Fj30JJ~|EA&64q^NOK>q@Uf)CYHWg7o&@EuDAVd@b7M;UJ;f#i*;|LoeEx~TNtwg0>8o2~4p*R=n;<I=UgtDB4ew&vKrljDW~|Ct3vJ?%Ad3jc1;^=bg_^J)J{zyh=`3*g58*U^IU#m&La|HuQHcPIyY^#4xhN%}wn*j@htK@hyK^7l{wZSaf1R-8$l|82wm0b2uCnEx>WI{`KZewqJLmRN=a?fB~d@&Q)^0tg=p|MEt}NaIexU;o)v1#DYZPhbB8C`s!V5F$eV{ckM@eGT>s|HJ~VBl%JRhyMhA#<U>=n)?6n4#3?c?miR$z`_gCA{5Hp{{vCQ?ggx_tN*LC5!<~b;ky4P->oprkvh!(r!v=|0%yqt|6gTxX$EmOT>mvhZvkQlATj?k12j7<1@tHX_f{AX!@pha|Im2XeC#5WDgWteDxd?1fr<YEQ`$rj9|T?heXy9otZTc)|IMtlPt+au-v8Dx9#^4GT3r7K^2FVUZd!Z);cHJB6z1H?|D8S_1I7OK1^*CWLuOD9LuUVScVcs2cwlq?cw%{EZw%0r{|ztSf(;()p8pp-0{GVf!3qDfHk&(>Cyh1#lL=6OXRCaK|96vp16M;B3IC9io4SF5fr$T`1Oui8_YI2wt-Zd#srZ(p|Gu-lyb%1_MgO&tDHSP$cE10FWo(e^16Z^Fhzg26Yu27S|6=2kItw5%G5;+%6C^AyH6;H5yaB@kl8guc)6u}w(b~cc|3#f~X?@#uI{!_^c?bn^dUOAJdIv&N5dVPx0`>*59CksY{{^)3L&Hb{)&Fw~`SRfO^!xw#<l^P>0ZR)12?GfP9WV+6{|*lUUIRZRC;tK74B%vXo|FGfdy(B}c7g~0-qh*d)7R1g|4jwU$k5f=2LDQIVz3Ml1j_&M@$v)sJ?#SjAwCeT)`e0V|70-GEp^8)PybZq3k4maR=)p@1BOON3|(^nn-pz!k{V_-|Fky(tlkhK_y7GPU9yBm$$$R}fJ9Dr6a{(zXKQ$V21Yki{~Jp*2ixW1{{R2~;Rk)%dA0um0L=-3eV$AIk$awdfDmka|F-xt#r_5|+y5@%^L97m0XqK#l(@gU1IPUT<O1a60!JGK|9?k*Z*>Ar)&B<;9SIm69UK22;HkuF%XwD+Cd2O3rI9v;|4R)G$n}q~iT`-PUIiW8`iuVr->`P23aX3$Q@N%|vzSP#{}E*jtHmlsLjRf0Dn$&whX?;j4+kVS5hfk~AV3Att24s}{{ch<y0)>k2mdD3g6N-xkrn?CYB*;QY9w&~B0xTBI%gSW{}pdHa3uk;2><=j*3yym+{XU{O46qRz6g>3Yrez+sevs5|3^#;anSu$$N%wF%l%ITw!QxzN(axy-p|1Q$=?LYxEm1&|HTeB_wT%|j{gG`cpDJXB$fX|cPmmm4m}Y6t%(pPW&|8L{}HYbXD-_;wEsGe;@&vuz}x>XaNrQhJ$aM=MMf9enmKP3|GogLZU`%R8UN<)9ZbOtmAn665#u^-P0mLD{P+QU0|HVy{|#!DLYRD=UjK+=l75|420i~35gro=38)hPzhI~-hc}W2|FSEJuw+02mj9jsHwP{tCMW+6A~pu){`kuO{rwOHLIEqL|4$4_`AIpE<o^(Zv=l#?IfwrTofWPNmI#mk6t)V16^Q|y{{;s^>qGhiME@fKng|eS1(5$!OFYccT&FSrQGgo-%@E4_|3!G${MJ-vIR7)Cvjd^S0{j0N0Z<lGCXqD%t#&qpAeLD>|Arukcr%DJhyQRc47m7mj`jaozh^1O%U22i0id1?zP=5j|CtI=o_LpSlm9unc!>dy5GVf`^7SzE>J1D36uc`SJTB@9-#8f;7#sj#1OxxDIUEgv<Co<Bm;9aPvFD!W|9}C639Aj11pkl^oDhTt-RJ-2<n8GV)!5zt(%=5k(A?GC|HRr2F2nzF3ID|Hen;%|b_o9xmaYTcbjWc3Mxu)e&1At+|4FK{0x~QD$p760ZgXK{5LN#cdrrieKv10jm*MUGTi102|CgaqoeiY7FaNk9g!vD%AcOz5ItCgv9w-6-D+QOQxul~7|EksN>xKa<2LA&tFfAcB5VilGQGg#vGRMmQRFZw-B`8Ay|0W0trwG3pw*L*Q5Jk`d`M&=$B|QXo_+wcAto=O$hk=#_|1~ruIW7aoO#d+k8YwP5CMN#@tOfGt<m%)91g&i8WCV_)|EjhF+}BGHBL5iAX)R)~A{PJAX)1rY4IIt?3L7iRj5uQA|CJ;w2OO9#zW+FxG6PgdJp%u95CNM4)87LBQXK?^O7F)A|JxN_@C8ih75@qYFd;ZKaTotMBQyuxR)7ir<x>p=Bha2?{|L;u{PCps+5e*h0|5{U2G#$THrKK|*Off~35KAriKVKB|GKIIQKb;Pt^bR|<XPp#0R8`?JPT+M6cM-o!v=kX&?I+||JE5qk=_J#mj4EzIhQD&FcAMbrA%dsns=%HCrnmKH8V*2{|l-D@pQKi+y8a60_F&7d1C)lZFzWO1;XY3E0Mkf6dn%<{~<d*4Iw%`CI15RO#)*B45R-Eea?=QNL}0iYY_hi1_c)n{~Zhjl6;Ah5dYzV6z$xflG6VNiXUs;eSOdW77+-m3aDQ#{~{GI9<%|zVE-*3FChTB00RH+)CkCg|Do>xli-F1_4DiN|Ks!ooSK1;0{_#Z2d0>ThL!)Bg#p|HmA|V018jS(2bo`_|4OPzzXam?`2YU{Y5>d((dz%`@$>cl+WGtc`{xSQ^yA|1|K;-U>F5OA&Hv2B2veU<X@UP!YM2Alu8#}<>Sf%@W!UR`|J&ka0c`>(Q~v_qWCxv*jFA7EjEx0(Qd?L5Ndfu+Xb9ZZ|IGQ-*44-Yp8xs_J++<l2B!ap@C&<w1^7w-<tnTKK>Y$l|276sQA$>BPX7!UAx@5^GNu22QPXcJ1BYDy-Ud!84)NGA{|Kfuo;;U4g8wc8@K6E!0}1~&kqEk>r<J|`t-ZPku-%%`|G3qg(F_-y>;Kih$_j9iv!4I(0*rVCg>(e}BBTND0Vf2a|GlNS1O<h5_5TXX8RR+R5aRzA<P{8JNwsAERbGT@MqIpL{}6SS)){O##s6=iV_z!y#Zdo?1o%qEMi8j~y}_sggWU0E|A5@OX4z#~2miS+rUtAwybS-DD;jA*vv*DZWRf4!0qX;{|D1#gc6HZnZ2#I%bIBWxjjI2sroSv6pIE)WyS2Kfwlx7Et^c~Ly{9V>hJ^pSys7QLltsb+2*xbIZ{P@T|BYscZo+GZ2LFqUk(-l&4P^fWLJCO>2P8oM7D*3P3bY%#|1Y8fx)-(s1OJdE^bo5ofRX?CSn{!41$vAB(iB{m5UkOH|Az?&-8sm=EdNKgBG7gO(4zmkHUhI05XJxhE}z^1G0R54|1#NV-6_Hf)Bhaq66yt}GU5La23j*jG($W81fajDwG4gs|4!&z@LB74_Wx1(2J6Yi&D#IT13bKV2|PRhE<HONCL$^V|0dP~^Y#N+U;jr4$s{J}Hzxn(B?^T}yGf@1NWMp{Ujf+%|9(GnK5#I85dSxFD7o~m%{BiOJ#quRByo}d0a^i+3fn|||4Q{)FmBa*1^-?|Yg|?Zt;qi${bLDf0d_b4cL{v~d3C4<{|1~128ag+nEwR^xCI9K3kLrR2Ezvi$p{AjkqHK%0|xv7{|4X;2E_pei~kD-_X-BM0S5o_3<jMB2A=}|2C4)Gj|K+d{{aS>1qSK@2LGi62A>B8v<d$Pun7jC2L`AA3<l%_2Gt7&|D6j4)d&XB3I7JZ1O|W%29y5=28RR&hX)4#z6S>S1O~SV{|40q2KWaCn*R$1*a-&C1P1@61qPuE2D}FU2ABv2?gs{q{{sf$3I^y12Jg8C2H+JS2nMnL0S4R(2F(Qq|L+0@qzneJ2>k{afUXJ#YX;Q+0S1W!2JHd{|N06B+z1Bm1pfxV1O~4L2K@gA2Ez&lq6r3nga-z>1_rJcp#KF1+Xe=s1_uA@0|rJ0hzth*r3nV#0|u4{{|3_o28jy>*Z%<qj{^pU2?l@d1qP-92G9;b{{;r83I^;32LFTw2DAbOj{*M%%LoR#1_rOc1qOlw2A&)s2>%BA2?nbP2Fd>n2Ji?5+XM#xs|N<|1_tH~{|3JS2GartBL4>W3<i|~2HXDv2E+&k;Rgo)ga`(j3I>G={|15q1`r0+3jYS$2?p;52IT(&2Ehvk_yY$2zY7M$3<kgn{|0CVfdT_FGrcnaK*K)<wJ^W}{{{vIYzCGF2LF)+2Kx*Ky$JsXvjqla2BQi82ImL{^alo{{|W}M1_reO2LF=;2EhUbod^F0feQw#2L`ME0|uP~2G<M*f3N}u-2?`pG2s6L2CWPRk_iU?vj+y%0S49y{{~P7-3bQz3I79{nVFfHnW_Ij27wF)!3GBX+AQD!2CfGNp8o;^dlarm;d=kHKL&aRx(WvWiv$MA0tUDX{|18s2C@tW9RCK#3<lK%2F?Eq2D$|Xqyz^4jtB;|1OsMf{bm3_=06682L}JZ2nOi_2K5a82B`!Fy8#CJ{{;q#3I@&x2LGD~2CoVRat8nL0|w9u2Fe5b2F^S{0|wCw2LI#?2BQQ9u>;=*#R&%JL%;zB|NjF9VFt$r2L1O!fC2{R2?mh<IG_jyAqLt62LJy82I>n2@(BM1fC2`#0|xirDF6iq`voXu<3IlfodgDp1_r?Y0S2542Ic_<|D6H`{|E+`3;PDtUVs4xv;hYH!UqQZ3kJLb-v*!p2BH*z1qS{2RUixoj0gtO{{;rR3<lT%2LFl*2KfjEi3tA&@(Kp+0S5U01O}M{2Gj%w|G5DMKL*7M2LIp(29XQ~{|f&G_XP&70R~Fn2ABp0hDcxx2LJR02Hgw>!wLTeuL1^<2L`+U0tWmG2C)hT|FZ)I`vV4>3;zbP2nJRLzX|^arUM3~1_qAz1qOw3U<n4c3;za<2nOE_29W*}zy=171qSg5-v*up2ILvQ2L}DfCO`=Wp9%)henQ|128{v+&vjt`2nIR^%nAmszX=AX3kIJepa%a2^Z^E-2nLz|3kK>62Dt(T{e>{#1qPV}2GIWu28#>^;syr)s00S60|xyB{|1c(2F3>l<Npc<p9Thl1P1?x2nLD<2LA{D2K503j0Xnoem?*N28aO$fG?o`2?pi{25$zU{{aS+4F-$`2EWh;1||lnZ-4~<2B`-Iu?q%<_X!4qFrWek-vOTn;sFM{aljj(2>%BB0tToC2J`m@2JwVo3kLlP{|3ec2GaxvSpNo?3I^*228#a;2F?WrjRpq)u>uBh2F?Kn|JVx#mkb8+3jYS;3I?kN1{!|`Tn6X`2Dxv5-v|aP2GDlk1_uA`0S2-H28sdu27!8@0tTM}27kx~2Fe5m^gO`+WFP|ut_%jV3;zbu2L`DN2D85c2JQ+5%$-08-v;#t2Cx<&3I^}50|xIOKm-Qc{{se`2L|#72LFQz2Ji|7o(2B~d<K>Q2Ez>h2C54Nk_86z{{{x-3kKo~2LJ2=1~LYT3<m%C1qPb~27w9x2Ga=!(E|qM{Cc2~fD8u51qPM>4F-n-2Jiv~f1?KmxB~|0PoVz@2CxhUw+sgVg#!kV0S4>`zXp#D2IK{7M1=i6e&_ZG2Ehde|0D*E2L`<d27j#q2D%Fdq?!QyE8t2X1O{IQ$p`xerKP|K2DbqQe})7G=>Z0kMBw;mAWMKNzy$_?2nPQL2GIou=mrM=_5uc&1P0*?{|2uN2DAqT%f3|r1Oos7002PX{XY+;2G#@ymIc2C!~q7O0t2v&{{#lC0|uZ32ES7VvIz#_8{i20282go3<l~52LH<n29yB?@CE+{paurm2nNFb13(Q1kq8FK3;PDvI{*s?&jkj5vI+)?1qSn`Ain_y*#ZXT06+}i28IO&qFTTK2Kl(RpfVr=1~3Mg{61hz;0Ff83I?{n3<ksk2E(tw3I7JX3kJXh2EzXd28;{_m<<O1qy+}q1P0y)_$S92Mw!Nv0|t=+{|2iB2Al;3rT+m2e+H5Y2FdpW2KvW<4F(tn|EdQD{|N@04D<+4p2qE$-~|TF1J?$t0kY)NCTQjd`v%VBfD8uu0|x)d3kL292K)@)295y+j^+Rh2Hl$);0y+<0RRF9?}i2jrUKvt2G92g2HmJY2L^}=ysqY^C)oxD`6yrm{|37X2HpY&L;nV-1qR^+2G{t101IF!Km-Q*2nPSu2L|W^2L1*+29;{S0tTxuz`#KF0tVa+fD8tf2>%9?3kIP927>nt2AA}J0S43v-v;Ii2B43?2nPSE3I<>XvkV6R`v(TX1qPZ1{|1l<1~&$r1pfww1qR;;20i}<p#=tm1qP143<ll`2E^Ln0`mr(#eisF1_r4D-v-nL2Ic^u1_sZ=0S3mTApL*_27lE82CxGL?!Vx73I_HeAOi-kqhR+72JhQ|3kLHG^9HVopvHg(2E7IQ2H;HK3<j(V2K~d<zzGJs1_rbL2?nwU2I2$;@0AM%s7k;I1|$Cl{t5<)2L_A32nLV_27+~92m1!!PGAWJ+5-lU>j?(IZNS{1xnKq#2K5C7qwPQkK%oHt2L}5J21N$ce#l?}2G9it%o%|GrN9IRrV9qe2LA@*1_qN22B!ZC2EGagvIPdC@&YhN?t{hvn4q8q{|4d$2KWgE_5Llu3<m541``Ik#2ElDfCdJ*uK*1H2I~X{k^u(h{{sf62?mo02Knc^K($~42HXS&|FsJS)d~ip4BrNW0S3M>KnDi?IA8__o(cw$0=ovz-GBiG-SZ#=`v%+0fB^=O0tWv~27?F&PX>Yi2L|Q^2KfmF-S#1%2nNR}zy}8ZrUwS#3I+`Z{{jY~1_tB`2K|?)009Q-3<kgd3I@Ff2E+sg@5KxTz2*Q32G{=y2Kxa9-UtT&dj|ap2Hpn-{nF>a0|vqi28{O&2Kb}^1O~SX{{~$K$Os0A4gUtB1qSO32DbkK2DJtTx(5b-=>!IY3kK<vK>q~>tOy2%3kLt_0S1H%2IC3;27mzujSU9Y{|g3!1_mhxmG=w=z_maE20;e@O9sIM2FC&h@4N&Cf$0DS2A%&32DbzT_6!EkfCL7V$^Zx;1_uAd1qMw9)&~avfC~n<2L|2+{|5gH2BiuH(Z2)+qyYxgD1Ze22KWUA+y@30{|3tm2KNUB{Qm<6gaHQ20|tM|1_rDN2H(%Xep;Xn2JZ?6*E|6I1~!DbKL()#27QZw;0y*n2IlEN_XGyVp<oLJwg>+PlL`j^1qOot(EthtZU*ZC2LA{K_zDKt1qSaC28siprUt47`v#%yfC&b;2nPSz2?i|&#|H-g=LH6d2L`|e?*=Re+GKzX2G{om2G2L(1_td4{{~kEy$S||3jYQJ2Jr;v8yo)u009jF0Bak41OVUz0BRcs0pQ;S0B9Qs0^kP#_h%al0pJM$We5KZ06q;10AvS!4glZ{0Ad>u1mNEf0AU*v0N@b-_g@DT1K<+?UK@QD0^k(@TpJh%;NKSjTN@e(;28k-SsNS);2Qu~8+{%M;2i)~2OtUH{~rKV2O<DI7XKjtD-${)BnST_06qjC10w*x3n>6I04oDTEc+8X14JMMBLExsCIA5hU?l(r9CrW*C=OsJ0BZ%nbv6aSDhVJd04fI9e*`4}6FDLy2SNQT4!|n_D;q8V{{a^fA}s((9=|6SI0*+Z7@#lH0BR5f1cfpVVle=_8#D!=5Fs-NrZ(ybpfwIaI3IvF00sXWIsgF{IRGr(2L}T!2Rs@8AqM|D024bRBqAqs0vZpY1B5CYJ}e;rJpcv=Kma}$w-6ye6F?&*2P7-I8$vI@K>!B>f)RBh1AsaMhAbOIGhnwv00;wu5+es7JMIT2EgMD(z(oKF)(0XJBm;mv3dSxQ-AE2#M*s>3A`~UM3cx)FCNBp{I6z5T01FDj6($Z~J_^SFFd~j;e>+P6ZxxnI01m<yClX-YKLh452TniWO#rP85@Hu91AssWhBCVwP#r)|01h2O7<DNJAVD2QGaFJM;I~l#4<O<hDhj|t?jYtg2UJSHQveY51A-bW4q!tgBpdx!G2k8!RR9}U{xbj~4_5%!LO9<q9X1DAP+(aAe-lY7CnQG+NPyol06H67GC*4Z_c<G044_>A6n_6IAV3ZfA0-F=MWZ<zU;qJOOaEU08BY^QA|k&@EGQ*O2T#B(?*KdtD^P$uA1v=Q1sMPcq&pj8z7=3$02Y2M2%;zNdNK!OUf^Q@82<-m06q~QBxP3s2WVjcX956f0s`-800(SiAZq{^{~K-q0U$7K0RKf%2@M$=Z~*@S5h5mU00(luX5euE8V7U-;38ipa{wE5A;5J40R4CZ0(SrkNJR(zdI@5A00|5i8~uC-ARr`r02_Y(S3n>#eE_!-L;npW7&SsY8-Vf*A%6@Y24R8#J|J5#fdPXXga(3x2m;lH1fhik1c(WuhX8j9MniE#JrhiA<NqKpBLGED-Wcyd7aNKWU?V4qcK{oV6M%~V8+M`p5hEv!04Yg}?*IS?j}<^8CyrMD4Uhvsk^zE|13=Xi13;7kqLU8*8V9|W0b-Q^2bcnam-Ylh8=4D(nE)G{>K`DR3xJ*mVx0gD-=6>*8=((Epa9<q4H_Gx5W=DW`x~V?fTRFI2dDmP;5Hhj05?HY{|5m8Q~*CHF8>S{FbAmsKEQuAr~n=>2de=gt*QYa8?6UotPW(az6m0(018P)62Tz<F|YteQV9$i;vG4u9Vi7r8OA9|cj^NmvK<1k6#iHM080Y_6yh%w>nY%>B*MM4CPK3S4YeP@x2hgOwkf2!DWbR*!n<}m;4!)u%qdA@G3iyjH9)>FBE1MCz%N2=zbU~7!Z5<Y04nCIDM>a##51D9EU!%eP8~06001dWe-Z%z6Hp{17w}3c;l>jI#VPDJ!N@nlt;ZaJ8_GFC$w&Yh^8f&VK_9@&01eEl768seqRl=c&{beF|IYwOR0>N-8&%Rj!qGN@)C_^s43NF2L}Jwd2iMX7)~X-i*-e7jNCMkP0^0Wg2i;I2+yEQj-bzB=02|>;V&DL)8{<rZ;xR(yRRZK!00-yWpyn~a=};oA=wSvM>rz7M8e;9<Q^M>32k!>L?f`om@d6_702}iILbdW&H3U~A8}$f6^!5b(2T~IP_5cm{dPHFP4&wL#2mA0~)%rd_{T9OfWc?fex)uWdY5oBLK2x9o*#U0uLLnLfZo@Ad*8>3of`9@9+y@1s38Dl9&v>IDW(Ntv2HycGNe2RtA|Nx{2mwJN2MQ7b2?73hz#9w!0U$98?E!bf2Mz-Q4FLze5CkF*0UHt$f)V!t8x#Qo69F3*-U{Ls0UH<r0v7>$8yW!u837v{0wQ%A3gHJoU?4Fa3gFi%Nh6s69|{5<0jh+7AqN5=6Cg#LKqKl6LLvhqB?>|$0SC1w58@^SLmMd#A}IC;fd?xSA}Rp~E%p>bECH&4z&0)c{~j+JFaZI;HdQYHAu<zUF&rW^93k~H93(ay0yO~}INlecHvtDa9YQ$)s~bES;yVUnJ|dw#_9CDgKpdh!0SE1>S%N_+;8~e0LnVSjegh;$0X`rzL@guB8%G)fMj|5SKp-*wNG%`@NdX%hOWqwqN&yFeWP(fqzIdcf0S8Y3ui#Er8UP1T0U=NUAyYB}xl$`a0-zu<R5n8!{Z=MIRRJ4V0Rg`aR{<LbS~o&jT0`;(r>7fSEn-_k;8h!*U|ukyT}7Z2pddwH4&h%Z0f->gAYm^;RbvsMVk^OAEdgXL0aa%KA!Y#~EO)|a2q0FVpc`sAB55!JY)nD*YfMCLJ;H4P8*r)>;BOV+azEm64<j2@XqF*!C!}>j!gN03y>~>yb^#lCL}GYX0S9Q5AZN57E{vj8dR+h&w}5;}!h1~urG81meJo&1Vt*&1g2pr8F@aM8wZX;1g8}OYg;3&zJpvYn0slf9hyeivHX5&o0TWRA0E$$iiTY+jj8vc@C5r*6|4lNtEJGd>0skf{0?Zx^0Ve+|0*oFO0VXWp1H~Qz0RjOn1pS=?;2sSD9t8n^CN2fR9vA@uf&Uo+9s>a;F9iKf2Vfo=0Ui_q?<Oz;jR^rU1h4J_XEFlK0%0=)Oxy(F1b{RGZvp`|1=&dkKnkG(0SCY)HVX)90pSb`p$h;HVFLg^4FM)M1GNqz3&6KH0yP9c2ZH_pF!v{c009FkfdD!GXHHTq001;I|3+gjEkQa39G?ItIRwrP!x|wvdjo9?Lnb=}vkZie7eG7+gdG44VGe*4{u*Kv0UiPYCOw-3tp(u~0U+QFqb#}&r7sPjY*SYap*X)wXf85FKMkQiI|IWE1V03a2SFM@jwv8O1&a-&96%*tLAwK21jIrEn+60!`vgNE#0LQ;L<6mq4*@R$9Ah&aWj5{{U~^ht4xv9%Z|^QSO-2r(L<3ar4x~i`N)O~l1Cf3gK??yUM+9OE1iuOaCP)M`8X*cj0VyCRNdsdW!8w5UN&~<h0R#aiOZx;*6-FjZ1BD*k1wbw!O#){+;Z6g&NHqZh08a<83Zy#z31J>N0UkI3CRb1c&n5vm7UVxOW!*wEV1H(6C80}R-+L}aSyCmTPz1Tq4x>$>Q3R|qBmw^cCQ<^19s~jZ2O<DI79jv>`xAIpK#l=E1YQ3@jR7W90%achm;jbPfH6a`01EeVat8roMX&$|{i#AAU`40^6MF9=BnPYY;7w7gmjDO51wy(7LIGk$mAVC0#sxyf1wsL0MLop@R3=pgp-Ut>g8v(Y009IrMT7SM2apvYU__4rzY8+}D*$W)<3#=f;F1A87LfsM`y25E0AWRw0YBeSSqv3d1;G(ccT$f5N8wchuv-RoL_UQ_O+bWeZ(9L>P-B2DN?un5K)MRYl?}jOLzE4}Yia`HLk-4k4Z>hV4Zy!pSPT_A2L-?pw@p!$4Z#PO6(AsgLzV$1R|Lde0sdZ~Apski0Rb2PP+^z>6L}*fyBmNSp+tWG0Ru<(e*ifVM?!p9fURRWAqSfY0-6Z`17Ut<BM8451qh=XoxT9yoB>uFp8(*V0ry!Op#k8a0bCn>qXOWf0bd)X0O0SW0b&QafDNVr|78cL0X_|<0qtlZKnJQ1peaMC#u&f?G+uxYUk^(MtiB0As{vI9t^nYz?*Ui`umRw&0bBbAvI5|-0bU!lz7RmO0bvKW1mLyr0c0Dvy<oQiXZ|pux&Z+|TwuBX0SCMRJ{KWj{ktZBBqSTB00FN+U17Zfq+$Y~djBLO2fqP6Kwhh2z6E4s1z>vxU|_BYAYWs^0;FUDpnSXqVC$ejU}Q)N<Yn>&V0{H(_~1ZcWj)Fbq-F>peh47a06=0ZW@`{+XA0nd2q41%uRvpGffFQX4WNMf3gE&WK*0e{2gLprz))$!0k=td?+qje#vlO20Z;n}W@aE)TV((V?+i`{$k_l_TgP_+2g)Fz$pKF~0sj$KTgw3^U<J`dMTDaOMc_2$Kv!F@%mD|^3WCiFgwXmYpw9|}AZKL&eE*0yc8MGS03`ndO@%s)2?~Grd>dQ`0?`2}ef1djVABo)(g6q6>Mp?44glBX;8$DL@&mw&`aluo8`l5<n+@0z>H=Usp%BK}S{q{75W^eX^8nir$^Q-A0Z}P{6ac*d5bg?qd<PJv4XNH2Kn`Z$2!P)XYs+d5c;XIV;U7sGj23|3ivUp@<Po6b0sT@SMs5KCAZO)Q0epxefe0dj=N_W3<^db&7XauS>sYD|YU>>0>Mg|WRe<a&ICbw?Anplkz6okKOSSP|0PqQP8}ljv@>&w>a0z!C9|gel66sY9OKA2D0QDSeaS3?!_zyt$66hPH00F-iqyTmYr@SC)|4ya=H+6^y0sjD006$z}3>Wug8~R8h`2iw}|73hS`vF*!{A`<|Si}Nd4M`jRp27QR{a2&_0zM7@{y0e~e-i)z4FP!qH)mJH4FUpBM&`6gVP{4J2!I0uXGsEmgGSf}0s##L31Fyjz-A*3V+Rg#2o7``)d~oJ2@Y#$RaXZL+8p2u4rv>9Yv2t6w^19MY~Y&!RZt46fqqr54-UW%9ZRB?Rks@v6rd0e!-{}q{{Ri208bke0{sDuAQA!z4Ne=q6#-%t0vi_@;1=o&3$`}uPd4Hh0u$eXBO@CcAD|fm%A4&RIe;4tsGI2<9@-`V9SjNt$eZCD0k0k#0UMi?AVa_(&?d>7pQnJElBt`B2O_FYz#$#0q&K)ERG=eJH>!;vub_<!CPpA7EGtz|H&`f404FJxDo>zQDK)FdjTkI!percMuL%GEXtR7J!>9^dfqd0w8!lgfEho$UyR`Qrh+%m<FP{QfkT3$@N0Z4is(^qoF{_oP*ffS<Gki?QlhIfJ00RM&!mVSI#s@ZyfHgj=LDrLZ8#sJGH(AsNI_j4IIa$kp^}!wi9@QOL);yh{J6Xw!JzoN1Xg&huTR&<*DxGFQrT{=!E3)KLbm40UL#x0-bnP2OmtfUIboED@07hd<1yTMR0TTfp6#*V1>Kk@Rxgbb&OcDS9yOaU{?kRm3abVMH0X}tAV|7RyORWG^N_9(eby!Wx08A`O)lMuxPb^$eEJzzts=Gi@gNt8-m{iz6Q>w|&Rmss-*i~5I;8!Y=3v1X|TF;<aQ%U`)m0apzTbqlL{jx+t)ZYL;4buR*OdDRR+rVA9Rbby>U#F@D^`k^VBSb<Z0Ui_9U^N?J=D=YW6;A=zJ`H2CtCN8D8)d5SKxA|EG6`U2yepXM33zDvz-L#i3IG7zBBU=VeH2%yDScHL%IRn+fN9F>n#%a~Yd)ZAW^4!m00p+P?+t86C=G3bDQ~JrKyKM<K1Wz_(7<q3M^qbg1Aubk>vKm|>l<|mKy-_)fB*rj4R+TRcn_d=?+dxAy;y81;CTskdl?{ls`!hL#@Kx%;Cw~Zf2t^eem4tsMc9ETfPktTb%QJ*f<TL$68MFxH{gUN^@lZ}hOw(&s<Edg%{GZbfQT@ai>g3Cid3tBV|bK00F0_S6^=>3jb1A@Fqn|4Re+Cnbu4F~ksXV9^3O*n>d=@W8w>#f_YDgHm?KeX!vTM{NqP+=2a{sJRgzHEFa|)B4J*3bhuu5)3{h##3WFQ%`deU?+>AN^0MrM1+>jlF$_D}f2l$57mv%swgv-3lE>US!*%?Hcd?1*1RhxO>rJ9aQs9>%bC%|){oc8p|2iGp3)&Nl(^`3(Ooz{qM0RbT2XXOEWh#O%D3cr7R8|MK5_CV%W0S70w0H2)8S#K(T>j6F&QEBQXq^iZ?pgxtNm%yQ>OIzv}_@tM>ql>5;r2zi{7Nh`n2d4o4J_Kq`rT{l}|A+?x08{`!T)$!r7i1gy7Gn8V0UM^C;H9%mdxfd58~y<S7GV87B&e#Sz^4rV1Ptz~tKg~Hz)PzP_XlQPU}XTgPXOU7U}XRa`6wGzthHdP$;*5@c&@uZ{jDQ;OoCBk8Ud;!PO!p2uhy${7Fe>X&H%Cab+pl-v*0U<Ru)$Ww%35QTUEH#KvlQtt6B+oy5Ru1WYwyKfxGi7b}3lB<e<E&ZdJeNK)(E|crw_*s_r1bU)96+pu*UTI;uQas+R!7cgp9cfadQ2Q3uA@AjJYwyBkvPz{dhpk^u@-c7b@<$=-m-=nH~)*J}sM<Y3B&NgIs)KvjzmVCA;}%!glFhd@=%?EuXVYfgt)&~U)1&wby0&(e3`(Hm<-s(sj_CZN;h^)i8A)T$)w#&Foy1;Evv)!15I0N31V16BF~3eI+=+7F=FdcU3nW1a>FmE3DU+dHejo)YMR2W^77K-~i9j2qt{AXVPzl>j2Z;77}ueORU9eL&&2KdLX}FTmp}RLi%wIOa8=<qZF~E~^LVkznUx%V`Yw>iR;U>FFsqc8Lf8*8l|oZ$Sy=;amXT<>Ao*4eK7j(*eCc=YY}y4eTIb$X)@0#{mcKpWy9qOSML&%G&87*#R_yR=V{-?=*x`X~XNo2ler&VDKvl4M_n{)dvhF^Q<89e1P=={`Z0O0tpOG2lu@K5n=WM2l)el`1*h=h$~9_0s$9Nw`uwUL}44$WPtq256=D!0R0c&56~L`uLA)M|Bwr057q}i0s}q`0RvP+AEuid1PEXQ1Ly}IsvEtjdf){EPa7Yy2igh%1_OYZ0V6@n0k0-t0=*B{BK05$)(_1G3J72c57h?@sth0t57n9q01Xezs;V!S4<%p@AFdGspb*>-$QVFU9z2O?69fG|H~<m@w@G>p*CZP>oWK+X$^$q@9s~jO3I-*D!WJYzRTUnDQ%)urCjb{NX#7fHP6Z-`UUoYfzXMo}8Uq_E2L=6ooPiSo9u)x|T`iqVQ)$gvBpfmT{Tn%BAZKL&e2BhkKo|f3Fac^#Dc^k*000MSWeR{*d|n6bG~gX7%cp8i(^F|`L^`1!91R;FS}lMd926TO1Arkm>T3n18>cQCwHqV~fITA{tU3SylpC=gpjI2Q8zvJVB}R*E8?x#?11K2)Cm9tI0RbxwDH#htG{-D7(8WT+aN#OKZUUol=R#=*CvMB2CIL@E2n06`A+IR`9w<S!EOWpsawY5%L9`|5DSbslV5*=7E{4D@Y|Cyz_8UboKOiqb?gFD5lq=^zttuOe1vx0kDk#+oqKV)!D9!?-4KywEfGnyFD~~n@D>fA~rvNglmn2li#x<$HG(%N4T3`S+lWGGyLqRWhY^_vxWg9tWKsX812NgRFU^)rQ!U@$(Vj#iQJQhwq7C=3Y^@3Y}b2~o+Sc*W7>01L!7P<#QAb>$~Y|kbD0DSn5jw>mBtyxTH8$^ZRLmTUsR1XdLAykgVGGYKl$%K_v`6jf?Kt?iEe<4RIj?1`pr!YT^RjPn>qV-8Uz(@@(B7azL|2s+pScgjk2mfXOJ`q=2WdN#n3RL=lOq^?X4TmwR4V6yxKusFXQ1<{&YC~00`k+zZssub5!OtK89v=+Qn!*QEstO=eO_gsKU{#vSm-;0KG8c3rd{u2b|5gK6gjWLx#IFH97gjQ+KK}q%s$~^g#UNQfD|#}aGpccnR%Hgl@L*fO$s2uGu;5n#Q5#*(px;~rQU_lp;9dj$Q{I6J3V(bXZvO!RAZO(Pe2BW>!3Y8&=K%pWVCGi=8)4M|U=Pct56!jf8KUa!V;lMnfcgCawC5Y8009=H{{VIervN?#YX45A05^4r2mt>80|7r=Vhk5~V+G+u!1)0OV>qDoVhu}N9V{FE0RgHf0R8#IESw-@-V6#?001IupBrn5X7PX}WgKg%EKO^HR%?LXqxER_z-R3&2><{It`83ifPC!c2gXGkm1_UMX$~u94mILI8>MXQz-z1|M+a_R;B9K6Re&RaZyKrwJ$b?ZHvt|M0UingQyvpYFb#rn`e1MkgjH9EW>PJHa=F!X6W~>I{VSe_XEY5gSGt932X=QLb;M{Ja8*F5Z%3ddMtC0}cQb(XZ30pu^aB3D_X3I`ul52PdLqDi?@NLH?@1f`0s$9SX)F2ydZT=V;CucIQ9!mf&<%ap0Mh{s!P2P#vm-Z#e=%Tw{p+q;{q9$>1RH@jAb=^2s~dwk;DY0Ig*||TO0f%{u?ICNkT$|6e4tf^4K9dBAcyd^iUWYviM~ryzDG7T)gpQSQffPk16YBKcDttsXmNmN08d<o>j#dqpp7>*AOZnv4UZ^`iZ?eKkr<%;kT)p}k^@mGfV&+4ZaXP`73io3Rg}cwlMai?H#e3iAeEIjE|@9cm(6yP0GVp&OOEJAJvTH5o7dpgnr;rA+Mt{bC?;U<0-zo~c8C)LK2}?R5(DtUpWtAg6|VK6KcJupY6CzX2&Vxa3<%I<W25O{qMimS1VSDO1|bIE8@n_BaG}fr2M=i*os7%iivdpB!iEML74goXq!;T)Wa<~?s$-R=RRE<0%V7o59l<95T?@({F99AN{{bEn0UjIy9_uLq`eY=V0UkL4`x_<|KvW|o00;jz06rEq0CF4ss9_+d15JKoApbxQ5Fi!+X#oEKo&j|w2Js312EGdhq5%e!{|yGy1_rAE2LGuC2C)kU$O8Wc_5ud+3I^i;3I>w}27(I%|C*VZnVFfXKmP_F24x0;3I_j_2nN*$2A~T62DJ<ZCkD$2{|5I51||ln2LA@21qR3n2K@g72DAbOodE{_hzSO*0|u7^{|4v^27Xcn9KQeq3m^vq;lLo@1OWgC1OWga1OEd63n>6F04x6o1^_+)HU$9x4JQZ-0u??t{}VYPCKV|p0KXpq9|H>?2B8%HBmn>#H3~H{dm9KGKn)QG02!e70}Cb!A|?s}0R95u1SJUv00#>G3}7M(2>=d09se>cJqs`ZH~?2M2Mi(L3k?7c4&uKJ01XcS1q`4g{{{O08xa5j1ivB+5C9t!0RSd{3K9S$7Z?#10O}K9MF&6?DL@neG5Z@A1i&Q;762Rn82|wR5*Pq0e?%HPJ{K1-5JKxG3mSkM8=xi%8vg(X9RNNN6BpYY00TxF9}7Yr0Q(0a141AG2@MMS2O|W+A^;mD0RI6O7APbD6F{RPBPAjl`4!^~733#>3lab>4<jEH;Quo#_W#ZQJOKX-00RJZ1O|=&1_rSL2F3&ix6=d)D4-hx5I`UO121GA1OosmG=CHT05lIFJ~5&15e*RoDq#Qw0RI61bqWT&2nPSZ1qS*B28jy)2B`!Fy8#Bs{{;rE2nN0f2KV{|9v)!;Gywqn4JbJxA_fBh8@&b`Kp_ML05^jce*hQ&9||@$FW`SQ05B{%4-f?*M-(IjIK%~@4nPGs!QMAQAqWQmE@LtP{V+IT76||^CL8|)Gadv19t8pW6Fws%Dit#;80!G`9DoNffOQTA|Fr}Lt_B8x3;zby0|tf%2EhLa25<(>1_qJ;4F<ah2JQ?7|278W0tSZ*5g#x!Atn?cLQlmW0%lJE1RxfGO2!)sH6Xtr1PK5e3{3(Hp8yFA1P4aI6`&3JBm@F0!S@9Q{{w#pnF9vY1O{74T^lF>5eyP3gaIjl{{#k(1qOu&20yO?29XB~1z-^C`~_i6KrH|(9UmUQ4IerM9smIXIjm4Xc0mLIIlv)wq<Q}aumuMB0tVRs3<l=|2B8cFf2Rrt>;?w-06_jUAPffV2L{^;{|1l*2B`%G>i-G`nF|J%2L}Js0|v$h28#jz2JHz3-UJ5j{|5$*0|pfaiT?%$>;wjv3I_kI3<jPDOC=okI;9RKI-wU5BLn{c6FVXz6FMNzCKW0gIsql&4F&rE3^qX*6(<J({}VqWBnv74H$MO|3pD^ec_440dm{-a!xt7O3j`orA|xl_4Gjjs5M2SgCl3b0HUK#Wz(M~2S^zNv3?K*15`$t90099g022WJ1vvm46#xMi^%R5v7wrHR00tBNIzYfP01F!cLez604RaX<Ko|{d1rXl=3OF$bbO06_{7b-d;0+uA3kM(n06rHLDINe5|3M-oA}t6Y6U9GFpeRydh@u$o8zJui0SzDvZS4OuZ!GWs$x?s{07F3i3O&TJ3I?+S2JeCa1`w&_s|E)5@(3P3^)Ub|Fz+-WDHdqrA_fK4q+=lkq+mLvU@ZgN4Igb`4Fe#gCjeIi3?XiV1qFZzz5w?J04`U;A_fTnzdsTh3>6rAA`jma0{{gbZ6O63-v9sx0R)4gj0isl(gg;*0a$?&QuI$lSHe1eKn9Bk28YNA2VF8%!&PHrVxIp52IK?=j|B$f@d#b&V`g3cn*j#z*8&E#Ti^l)(*FYnxdjG?0|x)L0S1Ny2Bio82I~a|#Rmq`{|W|92FeEpxBmkMq6-G=3I_k-0tVy;2Al%_26G0C2?oId{|2rD2HFJ%-~S2*mJ0^?0S5n-1_tX42F?Tj2F(Zt<^~3D{|1T%2LA^JV*duf3kKE&2Jrs`2KfgDwgm?N+Xx1`3kI7B{|1!-2HFY+*8c+rtpWzO1_u9%2nM1D2K52|28;&=-wOt`{|W}_1_pr*2LJgC25knd1_uAV0S2E5289UU2FV2m_NKrH27iDC2L1;I)Zl~u=IO=*2G#-w(C-2Ul?8Z2j|T>S=L-g-3I<uNB>&3`2IU6^v<P1Y(+dXM3IGJ0#Q)6<21y2i3kLtJ2L`JH2Au={2D1nT*#iSJ`!h2DK+``4lmq_;j|m3s2nP251qO`-2AT;5|Mmd}M+Th*2LJm62J;983<k^S2K<4H58!`b1_u9v4F=@|2C)VI2G9fslMM#l{{aTO0|t}=2LJH`2IU3@r3C*5wFn0B2L|l^`Tz+A*9Zog2>%9<4F=K%295s-2Hgb)ssaZ8?F0tN1O|u!?p>o6280Fx3I^ia3I<+6@dD&Q4FQt?C!=9l04Bv@h`=P?zab3=03*HO4GDVyA+BK!3jiR6<o6y25PrZ90392B5^mrT02>DsfWY4q02&7tfxs02_ZS-(0^k<_7YBVBgTNU86$c!Iz~37H6dN7_;2i+>5*r}(KoK7RG50<jBD%sM00$&~?tlyuBLD{`1z=w#01^i%24E)#V0|hFU?~6?2P_C+-zxwc8!iiAEdW;@8!!OiFB4!g0N~#-03;hU0pK$L{U^3SK>#ZQ3n6|BLLmhq02?;PLhm&I2RIPGHvkc<8#)I-IT64-2tYfk6u>?cz&#hhKor0~uK*nfLKVP49l%7s7QjOQBO68yKt=xmCJQeBIsh!b3sMUz0XYE!QyaZVtAG(AM*yUP9QObRN`gR104y85Oxhw#00&MZpiTaV!XzR}BRe}!e*h0sPyh!~A|U?`5>WsN4FwzBRNjCN5>wuQ1qc0B0^(Hw0}db?)mQ@JR|<tK3W6a8|4RTOM<6&mS?>T4Pg;&Z84MQp7#m!+KwAJV2mM~T;35WH05>iFK;!@bKmZdw?;|7!U<zOl6JPxR1g=av2^%E<_5^|(Vhw-~6JY?W8)OMUV+lZJ2|{K400e<A002J}8s7{T8yjc@!e;=#4QT)e2WtxgYX1N!H4^{;8*OR`B5W1KE)~Ke1{J{nL>)CdZU7NX|8D?46B-N_8M_;C6~J%+FB$?P{|8F|H!eX40RI3A024hUBpaP`9>5S3atP%Fry~DB8ZtX{01`=MbrGN&2;miDFb5T3|0D=y05>l}(Ec95KNcJe7akj3cPIc66?QVEFen21BnT29J{K=Lc>e$sMtJ}~6&$n@At(beEJ7s-5+E@DLkR!?1OOZ)w<i=pBtSnUDB}|U7GD4<I1~T?ejkDo7HR++dsSfHdH@OseJsEd7PWjRB{34BB?%IsF#SUkqZb_v7as?`e+1%w00)7`z<}=nG8=<MU?vKJ_W%cl@t`FMgaBRwArTT5f(;-aD*&BRK;RM<hD(JMha&$w6f8T302D)ChyXtp9T>+lMIzfK3M&9HL>R**C~Flw7{EXn#1j`m#%(f2f+h+^fH6ccpwAir6F@MaLE#e@Z(#r_IUR))7af3QiXDK7_@Etu6BiwZ?J_VzCJIHsJ`Eqg8UX-57#<yE6SWr|W-}dPCkq{5jBZsRCJKukV-pu0V4FD|9b^+19cCFPBL6rMDLah-6+mB(06!NV9cMFQqT446NPsd$9b+abwH6&=K{iAb7+*#+wjE+83uFK?MIB%&w*V7C9b^<39bh{CI|URNY5*cN4*w=Qj{p@tkO0;@ViXuVW;0GACkyUlpg#^E9l;qN3|ki<J3<r~J4Q4+Lfa?|9mFRK9mEtE`W?VJ9mNzFh5!TG3n!XFCkvWG5e?TFH2?x9l0YFDk@^BCU_xLM8Iu4ozdIx+9UGO6pef%ClmG{pDxfF~|CRs?M*uwlH2j&emPQB(0Tn+uezbu|7$E=zK&e6h5e^bH00kTXw*w6y31JPEmm(v-1t$Ol4=4=6DD?~sz?oMdm;f~!{hJQrngBl;Aq@Q$1|ks_8kPVB{~Z7jAQlB00RI3b0R;ec1P1^51qO)<28IWJ2EYgg0}CM2L4O1w1OWgC1j7RT0|mhV1OWj6b^i<ojs*sV2L|7=2nNIq+e5?zUk36D2Jzcx9tc3&8v?8X0RY><5e)Yd0|3KdF#szt?=&GP7TrMvA_n^f0Nr5(Aq58jKMOhlFaRwYpx>m~2DRcEpbQ}ef*}Qa1pwj!76||@;sJUGpbM*D8VnT}2x0FL4-*F(s0IN9{{VFc2Db<X)&BzqhzJI;0S5ny1qQ?h2?Gl~9`3;w0RSx<K@ULx0{{aIAqNHk|2`KGAq4<W82=?0FA@L+00RCZp{@r8o&pBf?+ga80wTN=2EP9X2KodB(*_3Ls{sb!0wZCb1OEo{1qNvbum<x6q6k6}!-@$8@c#n_m<$I01P1>L2Gs>X7$GkGDH4P$CKmxS2;T_<6F@j6pe+DTE($d?J%A@5GQI%$0+GNM045m&G#>u}03HJY2nz%M6+$=*D*!J5|1dd3Cod}i0Q*!7?mz%33O6>s2H`RQCIB!V1t$L)1T`K503HJW03HDW6Fed#-UJ{}6A~^wVHN{>052ec1R@CqH39!E05KCjA|@68F8}`;03R4A?=&z47&U_@4hQ!D8wy##Cl3h#uUj-SL^{ATO&|=u0znQ700$1HfDP{eHwO@h;42Rg-vBQ^89*3gGyqpM2NJ445dh#6i=clg4HEzgGdwxMe<u$M024za5@G){F#P}X|2zP{4*&xLbqY9y%kKdO_69jbt^@}Ekp%|z2nOp2^$i<@DomkKF9QJEE(RFFBL_=k4F~@K2_h*49U>^x0~;2hJb(#2fFu|HFA)F-0001W{{ja52?pZ~1fMW7Atn@7VFVxn;shlFK*10tNW($~jsF4$g$)ML3<kft0S34R5K1x)y&_y876kw>TmmHf2nY0_3mqH)0RId@H7zzQRxZyyKtn$g2u`3A0RIU90|0d)20H#p0gDF)$O#6|{|pA52nMSK2LFx=2K)sErw9KA=LQC^2nJ*S2I>O_f(Hf^{|12z2CN4Lwf_tTCkDI-2EV@r2FeKrAyI*!_X-Bk1z-sV%?bAgkqQ=}Xa<1-bC>~psV0F09|Lnj*LVOc14;&#ARhy@1&sh87-Ap<KHvxr-2e>{2ce*ZM|oleBy@BkhTsWxLJ<uS8X$Oyhy^J=f*=G706(GH1t1Fwb{h_f0u2Dv0RaUd4Fxw4jzSLr`5OTM3SbWa3N<nR8xjBk77+j}`x_Jkf)fBtI0yY1F#taj7z`I0;D=%wAq3lxAsNCcGZr}g;9X!ALMbyL|DY4#z7oPIGgCqj4@L$5Bmf5%06qXTZxsLyD5>Hi2BCm{D#0NH1ppH{YoNa=A^;u$AFb*be(s<j0~Y`bI0s<;D|bQ}052vR1bs7iK?MOG1OamZ|04x004zEW5dM2X6eIxv8Z`>DH8QG!5dZ}Msla8AIWIDA5vj%?y2%^%48j@!hhRMbD=PmLGb<SY@&7z`0}CG&LLUPGqQLhc8yzYF8~_I&{=mQu5gq_p5CU5#H5sBI1;d~r*`UuL1Rwwf0W&}x0RIId05CHkClz=EM+YE6ARYh<DwLr4EY6?>XBYq}Gg;pN00kESabN=h|8)QZFf$@16TdPQC_WEC1t0+Z1Y!XM28;*>(tia8)CmTl0n>r}%O=y04hGc$29du62Ehvk_+$V9{{|2SunGpn1-}N90|u=O)JY=bVC~dj3ps$)N*XpjcNY*ZtHDSZ0rTNZqQLXu2>|h-*69qQK)DOn;8`Ie1`XEy3%(u%odgDp2709Ue%T-l28jX&(b3@Z1{dq{x8Y$w1pr$LLnI<22lv1Tuz>j@LE!12CKW0d0Jj(bAEV<52{Iuuvj8zNAOa=_3;m%Ny9xluU^6TwpP)S300{np7zUo=j|$%g!~zCbi~yJl{|4&@28{*=vHt=FiVX(N1qT1_2L_D;2FeEi2KfsHhY1Gs{{jZ;2L`bO27mnu2KosG#^XQ}1R|^9??5Z>LXP3iLHeYiEQ}@^Ha-^;jV{aLA_j=SCm{4-3ts?ODJUOiKqSkg4J*r`77zG<$>8{axq!~f08uj&*r3ybBnbSFU~j+#BL@`#3adFd)*>YyfCp>=B>xB(06!EN3K-WHPZ_Tu4zC~q0RMH90S4R)2Gail1{nsV3I^Q&0tR>nrUnL?{{aS~3I>x22LGZ42FeHqE(ZOUsz3w=@dF0){|5%z3<k&w2K}@gpa%x00|tcu0tSu-2B!oD|IY~qqXh=M2mc142nO&82H5`!2A~55j|c|+n*_iC2DbtRq5ld7F$TT^2HF1$2FwNq{RIa9-U$Zz3I^K&{|4U%2I&U|b^ivj3<mN62Il_>2CfSRv;_wLs0jw}1_t5>{{~tHhy(_P0sjWH1_tU02A}^02Jj39#0dufvjhgZ1qQzh{|3Yi28sj*^Zx<{IR+&Ly$SyYxeNyG1qPJ=3kLHA2FVHr|8xfD3<lBy2LGZ12B`@K{0RRB>H!9y1O^xX2J{RDngIsg{|g3~0tS=^2Jfp32HF(B1P0~*0|wIv2Co4I|Ca&=_6r8n2Hys&0S3qcU;+dD=imT9@IMBK0|xts1OdbVKnC&y{?P%$1qOiy2Iv0+2B8cF%?t*=Ne1i#29PNr4ZjA;3kLB9)?+RI2Ga-zv<L>%{|g4&1qSv62LF%?29^p2fD88q)dNmr`T_>f{t|!#2CxDKr~>;2Pl2TU3kJLb{|2)N2H69w0^auF4FLc!f&mQ!djKz?Aq@opE$@Nv4F>=$x4{hw0KF>Cfei})DM+CW_YD9i#NiDO04CnVVGR)gB*bA26MFz7w*d_m03k(z{|y%aAO{)%KK~6F03I7000F-Z8vq>#9s%GT?*JPIAOheY02=!TB5c4O1|a|+uOB4`Bn4n217Ie;24E!s9tS7~U?=YYAsZ?OU?~73`v)uuU@HJ82QI1#U@a10FbZHV6<{*{3t%w-FbgRFJgQpYG!7s$3m`TRAT|6BAi=;5Hvk|TI_eN0ITRo~5+FMOCaVWN6CgbrAV2`%Kl&XYLIL1G051zJ^8hhppc3K-Apkl5L@O^V003SL-zO^t1^}>tN+S0v8$=m^LjVdQ|5GePJ4FB#TmMD?O+GqB32)yGD<m6817Jr0{|rq(Iz|a^4*x7AB2XzoJ4ycl7FbFEO+Y&TM+t8aEhYy{{tsYF01iz-I!ONsZxAjgB26a$K08eS7*$RH|4l+VNeOQeFa0P9Bo87=BRf0)PXHNGPykIs|2j$uZxS#m8~sucAW;AjO+-5XO9^iiF)AWQ{~$O!Qve%JRQ~`?MLJ9gZxsJBD<VW4H9J-R02@qJ03tye|1vvQ031nJ0RK%!I!y_06*KoN8(J8kSpXDG|3^Ab32zoOE&B&tA|P7;6-`M0I!_627d0*ieO@F$T>upuU>)H9UjP<ONjgvozi${eF9%{LU}66N7fnh!Q3-GV88<K@J{K=L|6>3lMq~g@OaD4j2?|9*O+5cPLlqnyA`LD6)L>=+K4Cv)0B;RL6Fv8UEf}ey{y#zuApl(t3{-mz8v;Ns3N|%D1N{mw07fn`EC2xAdHJC?2Wb0&3}^oU1SSq?00(RT06rHPDrx`|*FqyC149i1K@V*H149}sY5)il0{<IGISViVGywfJ3S$c)06IT2-!3ph2X3`s6d3Pq00kgA0SY}l{I-DXfHD9!ME(EuGetmfJK%2s5gY$<009>nEO7v@6GS5<1Ys#dKsNOo1F0GVsy6^O8~t?u04EP~0D%tQML#bab_gIHF8_4^Nh&BLM+)v#AS?hnOdv7<I{ySK6L$b9LleIM07p13OZgx(|1b3a(EmJX8-G3~1tb6mdEX%4cmO&ZdkNq!66<;Z1>k%DfE0ZIKL{5BAxJqEU=3n>C=d-`4@N&Q4Ptv9FAZQTC?!Y@WA{4?Em@#D1S}M~4PZnKVL2~M4Pa^496u)vhdT^{FB7&5fGiXYfGiaZfEafIB1sH^3O+t-0KY8&I0`>LAY%pl05~+G5g`C%NdG7cST-{#8-M=*0TzA$ItPLN=D;ozfB*z375)hzDi(YIG#@hmPbowd001~9`%E?hz<mG&Di-~H0>~#!HWNrAeIyy75gQ(J010lp8-prfEE9qyz!cj600m(Og*ZSP9<PJ|8;1_yh9tm=x+KDg_&`Dji}ye;rxS_*9>5KNED-<`|4Abv6G$K=2mOr(;*0<T3@;n~k2N4K6OI4}k$x6pkN_K#009sn-;w|c4H86x8y@d%04YHZU^EdU|4RkE{{Sum0{;MYHU`xJ29bXR2Ehvk_yhWA{gTOG2L`hR24(*S`wRxX2nLV;0tUed2D}Ca|Ck5{lLH2=4F3in27w9&lnDO@Xa<1-2EYlw2Gs}#mIlvc&HW3|;iwA+@(Kq1z{tP>2C4=I%l!nvBL)U+2D}RY2FU>iwF(Bf{{jY+0tTu92LHVb2Db?Y!U6vVi3bLT4F=Qq1FQjAKm!XP2mJ!7z#s$x02>6}QNSMq0|29dIskVo2L?)@1pq6%!T$sw0|x*aH9of&5-tV8A_fJ(3jPJaAq5ElSScs<9|ETg0-_55b~)b@01*Hwpr8W_`62_x!eIm<1q}fAA08xb05bqA1N#ji!~p~#1P=iI#32_EA`t)+Iv*k<1^E92BnRlnVfqK)69?f16aWh~+W=7rKno-f;v@)q7=RQQfFlPJ0MMa-1R@3%02>z)BJUOeDK%&TDj+@g1rGoo=`b}QDg7510wV_j00$ZVA;2OA7yt@5Hx>$}2OA_{Bh&x_CnlkPBM2M-6FVf@BL5K%5)%LlIWv4I$0Oho3=#<dEW&LeBqAXN6eJ)71%S&mGtj^?(tsvm9|zVIL?Q+iKsJ3~Boq4<4v8b?|1ARx`6CoZ5uqXm8UP!e9?O6o00_<@+8{2P+u$HLVFe!!fruh4zY8n?*#9l1LLdJHApiv!02?HpZ{Q;UE(hmeBp@ZaTmU2jVFV-y>L4h(C*mh3;~xkWB|s+DJEA5EBY-L+fF%j{DF7)upa7FQ1m6G-016uhK_CjBCjbgMHV+{0K?MIJ3M&8$H~>HY05TdlJ{S@(_X;;R3`SWO0w~QpMgk`b3PAKA1Sa~AU>o#67ZoNi0P_<*Dj*bK5fK$5?*Ij!{|W;OD*(M4_kaW@3NagmF#7;94?_$m06{nZB@1dfGdMyy-vt5y8#EjMGXV242l~JT;57gR68``I3;+ZGbs7H#o&*Nu1O|=&2nOE_2L1^K|M&t1(*_2s0sjVh2CxMN@e2P2;tB?n1qOou3j>;&nVFfH|G7T~!vzL`1^));0|ucC2B-fD2J8j~y$1&WtpNt90S1c#%|d8n8v;(CXl*Y5zbgX_9~%a0q6KvT96&Y#EH?l^Y~a-hx1a|A;0o0s5F`BwN+2R46FML!{}n0}04D$+2i*(<;0pjOXF?zZKMep44*&*a0_A{i2YDX=A8()=5%)mf5C9At6U)FAC;t)v6F(y)3oq{gHvlmMQ!oHJs{k=kfIc{Y6lbChzZL)tFFO_ALM?9OfH5gJ(Lfs+pddFA78v6}DLAcw0tf#c05dEP0QUd;JTvm3@Bcgi3jF|~U<3v_2Koel2A>KB&;|#O3Ht{G?0^gs0{|W0A07=KIfg(01pNW0fDi`n1_tE!0tSyWAP5H52LA@^3I?|b2G#!q24n{N2nNmn0tW5~2BiW9|HT9bqzeX;1UV>~pfNHm04pIOF(BU-1pq1sCWI3?_aY=4n1LPy2>|{qp<z7>01H8p|1%8~4jKasA^19ib|Ehz5e*X!0Q(0JH9!vlEG8KL12Y~103HGXyAwMIV-XG!2yPqh2x$oo2CLycIRp0qEd?AQ1pop8|8)ok#|Q?O4W9<82?kqJL>+<>{z?HB0RSu$J0blfBf$*=00&+Rt0pS5Krx;HAxgp_cLfCiv%(+*2Yx31ESM7mAAtfn{XmHT1QR+E5Fhs!00k+@AO^(+zA3fZ0S4g+DWfTvDZeSdDX<$3=O8Jo1cx&o11X>?A2Nt45Ci`KbvXv<2nLOR3I_2D2A~Tog#D80fB^>N3kJJC2?nkQ2A=I8@uL4i28{v+g$)M((F_LG2?kIG<F^YV0qx88K;8=mf2jfnoCpS$>)`(G=$H%!{{#li{|p9(1Oos70R8|#@IMBM3<ltQ=pX^b%m)UU1_P&ig#kRkwG0L)^#c9^=iUPbr3MB^J#>h{4FLcU@gY7SIS)L6EMO}WIzXU(K-&!mK%fjIK%p!Ey)C9-H2^IKhQJM4PhegG-~|`k03umIM!Mh&04*Wyg2<yd%^=kfqaY8?AQJSV5di-;EI$bV0B8We8aF-{6EFuNBcBHg00$J{g6N<Y{)eCy01#9Q9030t04RY2IYA?r1{VcN!WaRo=)flx7YHX92qG8g!k8e-fJzF$8tB3qZK47r9P0to2pj0b*~1Uwpc4Sv-XJ6iq9h0h2qH883?w@r01`VO-vC|>C@kKBE*rHXub~FpfE)ncf-Y*_fCbzDB-NlG2FQSW7y#XY79{{L#v=bC2PXgq7zY)<IuZmT2q^|(Gw%Q}2P?4PDgZF=1R@G7q<|tM2maF_4J`l*UJokuE+`{81EC2o02{qA?4TqFFaQKW7IiJDAT#d3B?&Sep!YZ%H7j8YGyqulFfSslfe{iFHon$Dfd)B2CJ^K@`v*AbASMbo0381#BNHtE00bic4LJZ4KqMkh{~aV3G!6g`0sjL4bp-~D2nPGo1xN?y2?mf1Y^Pz)1_T}hz#9dzK<^F`1OTT)0RVOXEC%KV25$z6{{{yC2L|;42LFr)23Q6m2AIDJ2I~d}fC!)o<_d)1Ki;!rf{zLYf5ZX?+zAHuuz>Dnzz7DsX<!Hg{Qs%((oJGeKL&s81O~|j2I=VF{|W}>1O~AM2LH?n27w3$hynhzq3r_(yafh?FAN600u82O<_w#GlLQ}TK${{fxGLu+D&qh+xFWYDwxS;c34Z_@H9i*-F7KkhA_f5f8w^^)3;zIEDJLHd4FLZJR0>xB9{?w-2M_E(4(&h@Qh*<S0}ucW5&#9iz|SKE{QnLr2jCG5RT5_)6lCBN?qC*3A)f>l04X%w0Rp2g+Z!1DpdtosfDI&j8yZ1E82}p`>*4(-Ss*?lBn=$^{|ag~FE&Co6aPFTBsds7CmPi@6(BDaCm(PE9sv6rA@jf>00<%}?*$nLBjDf<6C!^A0}LStB>-|D|0E;;6Fed$DgQS60|1&QI3ZgILkJ=x2OVH15Q6U}02?X%04M+n?Hd+jG6xo6CJGgQ06!KU3>6t#!T${^01P552q5nwDh3`5f)ErUZvX|t|03ip2O{D7AOs@dEC2=*Iv*k<1-t+DU{E5aB0f+jzzGJ`2=}T`BJ&3Y_&`u93<k#x-v-qL2Enajf&u>q5C*{v29W}OO~k7P2J#3VJ;2ik0xUur00dZo3=;hValtVFD=;)6dnp#&q9O(b06!sqnLq~s3pxNWgJ2^KA3<TE;1$CsCPCsx-l9Pk2>>oZ!XgI$3jjY78VnT}u1BE}4-@4e9c2Lp{~7=Q1_1;Bb^ibY9UdJGA2{~%p#cDAfD8ul3I7JZ3kLfF2H$%D1{Xqt2?m17pdShb;tB>AUl&UB0wW;>7f1pj7heImVi!aF2w@jd69%3H2IPKlfC&b+3kLph;Qs;!%LN9-3I_kr3kI4627wCy29yW}z6S>SxdeR5)#KnlFmbpr^8hPQ;3|e69wrOlDgZA4E+oKl4gVHPGZh6t1tRn_0x-Y{(7_iHBnf{2NgyW~JPHLs|1AJ73oigS03R$1I{-kh0CQrwVE-vN69525EhE1`1r`7Y4z6Gg{{So|7y>gM0`~zEJ5N9y00$84u^`l-2NK9&Aq5ft01XoW2YwwP|3D7~^Z#)U7ynB$76v~B1pwbmHxvXz0fPbn{{RR80s(ah2LAe@h71OY1qPAt3kLTDAY%*z3#}gOp%wvpfCPGi1Dyct!4VA+OP~TK2u`U04G{;a13_UXutWa_+5`sw0tUSQ2nN3e2KWdD|J4izj|c{v2mc1s1_rAE2I&6^27U(B2L_<~3I_Ya!2|~E2cHJY3kLE3rL5ro{{#kw0tV~|2LJX22K@^LyaN9Qvj_&+0|v<d1qQ7M2J!<2|CkI0{{#jL28Y!JW1#7zL6V?j0yF-YfCd0Q05k;vlMX3?W@DlvOh9*FCjS*GDF7e<9|x`k-XQ=S1i%XL0Sey<03RbM=AbVC{V_Qq1S1Iv01N*x07L*W3pD`!Z32Z02>>}rFaI+u003SPD=(Ng;ATMnAr=egzzGEtzds@-6)zkMff)ZMG%q(WLkR%?022TTIy!kYzW`bQIvWn902<#c4FD5FjQ~pk%mjf)p%D^xV8fs@EZ-Oa@BchNgf$yI5~Uz14G{pF;XwfB4--T4K(gQ#6#)G<1A;0J5dcv;{}%u_4iiKpBx@TPI6xP)Kq);;;QJdJ0iqfJ0}CsDuYxNN0RRUb?_l354jcd*u%Hna%Nri904cEn0bn2iM+poLCt(3#Tc9Mz0QVyRHuj+eDh?&T082j`2ulpWBliU%02Yhx|H1$NJTo!;|JeUL|3uvXG5{k04_^TS0Cga5#J5I({{se%3kJ*t2LHwd2JZ<5$_Cd4`3pz{oj#xl2LJO426qOq2L}Jm0S3(n2KfX32FwTsj|&D-{|2i92IB_?{{I37stg9q3kLtQ3I>7$2AT{{27?N1r{P+lD@37B76Sk+KH;Sx1)hL^7!4N}3N$q9Ao(((fLlOeKL-E}=R*@cC;&B}4G93B30@5-Eb<`lfG)oPE;&UhFgsu**Ay2I0%I(FpdlFEJRxE*I16>9G86YfAtZER1SSd(?zN#a05W+5GZRAI14Jha4*+-KCJN&b0RCVE2{|DICkyox2V*mUgftUFA<ZNMLMRM<;D2E!3%Cbq1OnTlC=3-2<225Q1T_;x5<vBVDGd!34&x{c4(S8~3Smh>-%UR{MhmMT4i*0$6)YM67yuvsw1Htn2LKUA6Zb(PB>Vvl7XS@^mJ~z)IRGGBq3+b6VMGA~;Cd+s^%~t^3{2n$8~{GA4I2OtNB{vxKplSo2oM7rM>#2gKP><?3OqY20j5F!H8U<80QUbpI~ySWfF}(fA>jmo_b>o80wWI}06BL|GdC|m8y*%h!}%Zsg$2M6As_$_{{a91brlAV1^)(x2L_l128R6#z1FS)21*8$=LrVzkHFRflLZF<f(rwhnVFfHubH_&GQMmZ?%)KY9|McRzJI=dFD5`N?+ZNuLcVkZ3nIpGA|eKHAiv;MfDHgU8xXGm4iXPVLO(!j77<w>6u-g~06Ia6!$R@DrvtyK*}%V`0RMFb2Gs!ukp%q%+r#ib2EYjh=hX-Yseojm1Rw<e0RRLZ1p@#FT?IHG4iW^s!vX$4c?G<~2Pbj{@dF0|^oD{57zD%Q(Fz9S!wd$t$tvNt!biXW1bhsE1!d|B2J#36e*fkM25$!a1P1es1rX{A#vLCX4bvYv3xkZ{1RrAt*AEN^umTYQ9!AIJ5eEMX2KNO9{{sg3iO#@@Kmi622Jsd}BC7@yARZ;@7^YSL|1kh7Ff<`47QW`;1R@3n07pV0{we?qIsh;LEdzTEA4!1?0{{lm09PXgC#v8f1%e^<pw`rZ76*|43Sgij2E7TC02&Mx7#ZRZ-xC7>1s(381seYV00sdB0Cfca2FDBr)dU85=LWh88QdR5Xa<4)A3Y2PjRpp>0{;g63I_TK2FCvc2GaxvSOy{g2AB#4>jnmj{|yGt1s4MgAAZF`9|HjZDKp4`j_?8v5d+A811<4j5oZk%1p_J_1S}gJ0ly#w2>=s1lYk7aPCyM23r<4-PC$C|2FtoYzJLP;p9B8}(gy~k2nLt`1P1*A2CM-F|BnO)xdR533jYR}2?m1$2D1KnKmi7l4F>ZG{|5342H6S*k^ch*oC*em4F>-;28Rp=%?1X)<N*e*1qMcfhTjMV^$Z3Zzzhce@d5_v3<m5A{|4a$2IvX~e*XrU1P0Iy2Fw2j2H^z;xe5mV&I$&P3<g97|J4Tupb7@H4F3iv2HFM&hXMZv>jDP82?nSC3I^;329E~@|K|$^qY4ID2LH$f2CWDNhYkM*+ye$J2Ga=t2F3>l;|d0!zXk?_1O})8Km)r5!b;!?27uGx1pfy13<iJ%2I~I?2EzmflLrR>iwy?(1P0gw{|4O%2EYOa?f(Y`-V6rl0tWwp1qPZ22I>m`2FM2ntpx^V{|1!@2DAtU)Bg(w+XV*p1O~s&3<gOCfaE{}{|1x;29F5_;P(p#G-G21=mrM=_5ud~3kIbM{|4s)28IF#_WuC}M+Th*2K)B}@&RCh4FLcn^f*CM;383>4Fv!op1t7>2LK=VVc_5${~HVd0SyZP9Nx*{4GjPq+rbSF?*JJa5(3~602iLtK@AfC7SF-VAQZa?7{5Rl029Gs4fh!U5y3$L5gP!rFh0S7jUXKWyJ8>T10MhzA_!n109O<nBmm$e3t%P(V0R?|AizL404s(;?H<D5AOr?UC;$Qf7Z4#Q00;;H_Y^)j3SmeW9RTA4KgI!00LVfE3nAJKf+1%h8!8AwDF9y|9U~ho4B#shV0|tWU@ZU{2QU?2cP{`R&Oj^xE7^f>G5|gnd4L-<4&eVE12X_3LmV{!J2e0fOEv%#|2ZNgB0Ux^JO4KT4n;Ts2Ri;%!Z`p54FnrJ{<L5X5jy}03<O&TJ_6!B0DfUW0^<Ka045d#GadnV0UiN<;3Nk^x1j$d2tfb@BL_qO04X;W001}`>pv+1$wUIfZ6!GO2q6*~LL>+s0Q(0<zQ7{~MF0w2IUfQ9B?$t6NC~3fM*s>sIRzpn3i<+oN&<i-2}uAV|2GgQJ4*l*KkrNc2Tn5pO#mJLmJ&z+H~=0ie?JZq6(1=)5261bKrSa7F&i-d8b25v3m6<r|2Y!_MJF6A9QpzT8wG4?IWjaxeKQ4P93vnRE*Jps9zZQ82mmh`OaD9-2S^h?B_nGEEP|jW5>FdYJ%Ha&01F#ZK7dgG_YoUZKY&vJ7YBV-M*vj-92;0cfL~VtBbE{*-~g^b@g*Pv9brcSJvbi#(=h@yU=Jog4<R5i?-@8BKN!gy1rPoZ6CywvF*{iRzZ6JX00&%EfLreX5C>jXfL#C<`x{^nU|#?tmJ-z(Bw+_Z!!bd^B?<mPz(yZ8J7EA6|4w26KNcMf7XKF;WB>scV*vLu2WBn+CJJQ$|5z|7Ay_dgA-@wqBP1JW_dpZ37iRzjt|>b%z(IdCA`U?|A`S&X`v+=Cpc5Bq04cvY6aWARYyqNcwEz$VGEw3t3Q^!X{}U@aZ2%QQZvOy37aj~29RphnC?mos3}k?CWuU(&3vU1$at{C$-xzTK8*~sL5g4^|2?aA-0w)Vw05ty%B|CKh7Cd%u06!QX2>=^-86fv}05o4hC=4?I|2H#62><{D0P7P%86bKYAQc&T{{RKV{{SHX1NQ-S7NZHl1P1K<lJ@nd2D1nT*#mzD><9+-1tO2(?-l_7FXbX52Lts0;lTmM04YKfJ-QAc2ob;s05Fij1pg!m2>?qu5(4K%6Fw1Ok^m7A6=Mqkl_BQ91W6PG1VVI`VFW-8?4TtZ5F&ujB?%7zmH`PM5ddVCAp@WjY+%?x8x|x%`xO<>!U+Td0CoQg2Js07z6%Ebh6x6O1qQwc{|5R52Js38;{OT;lLZEX3lz%*9NoYmr{S5P0RX<>VFVuo0|1twH}?Q52j2h|1pq3)CKduS9s-7;BRby1D;Z)R0}1C~KfvyZ;3EYJ-lPHnb^j6u(*_2s0S0$@2C&IM2L|%Cp#K8~p$rDW2L}I=0tSr%28{y$2EPaf{tE`5{|E+)0|wCu2KW03FSy|VGywp64JGk`7ZD-@>Y)E3A`>|vCKV}18UPr%An`!EAPXho-xm}n2LLFc3o7pbEdVf{KnpJbaWX8!y`ThZ1r-1Tq*(Moz+eNk8xD2=4SE2mHb4vJ2V*rj01(0856%Ox2@D9xK`{Uk0RAc<Gb;)J<o`VV00>|Jbp!^f1%BRvp9=<r2nN95-Ytp|3=#t-!vO*J0Cf!WW0VC3#`yu=gx>?w1O|r%{|52{2EPRqE$;~q6ehf)ESM9E10TyF0?Q&d!{6WrKNC74Bq=m+fKcI25e^asOX3Y+2fCp51se)^Kn@ZK0Qm<YKm(u)01zP;n*an50R#qIBK-mf{0l7=VjUkI4Ier9%fJQzOW+a)j0gt*(gg<i2nN**{|4m<2Ac~8$o@V+2nOg127U(Jycoa(28lgj1qStx1AqrY<4gk!BJCR%fg%P@WFZ9ue*i@r8!H0}8zOlv*Wo=t1Rn(jQDJv504-5r1Rn+&Lr(-D1qUr5RKPI<Mf?RI8zC1GBMAT#M>`@TF#sF^2tW%6MIb*w2taM42uuS)1#ti)fZ7O34$q(;1wue601ObJ0m23ib^;Kr1tk!!SVo{307l>`02QGU^5Aa~04xUr!Uhi&fqy0yD--}806BpEBI`&Q0{{g<ecuHsC^k8SK?EdY3I`d1T;LsI7APHH-9Q~;Gc6vR06YNw2{_}`0S1u-29L7^24zlalp#)Q3;sAH`vnHB1_r$G2uwgZq&C3H3<mV`0vACNgJEGm1pr$LLpdTN2RR@J^&oj7GaygkCKW0db_L%ABMAurbbv7c*)clh0wEg<%0LVkeF|nmEF}N}0A@h`P@z-?#|#G51pfxX3kLWD23Y?FAqJQV2I~g@26_g%3I?(a?*<$OLWkjn4F><w3<iq?2FU{d2Hye(<Oc@E?+FId3ut5A0S5oO0|u7`29XB;1}_G^0tVd%{{~V9{s{*70{;f+2?o>x1}*;v(+CEf0|w6j2nK}#23rR2{{aTJ1P0sz2LFi)29E*;!3f_5yaooCTHpr;|DXy6{sjhr1pfxc0tPz<%LV@i#R>+`3kI711qR~-2Hgq<|A7hyln4g63;za#0tVL#29o~^2D$?V!U_gY^$7;(o&YLf38Dml#Rvve2CoY$pfd*Nq5`r)zX7o9$pY%I<UFwED?maY0|$Qq8Z|x_5-zsF`e;H5_8=hz2>=S4H#fOrBnWEYU7;g;2MfbPBor49q~K>a04{4loS_yC)!_cg;UfnR02(<y+ZPoH<0T0PL?j453jjedA_{2W!Jz*#04|>^6Avo!Gz;QAqFCSrA_fuv09Yy~Aa*)6zW@>dC@D42paq{300Ryn(;;zS6Yg<gBnK8=U=;u^`x_Ygpdtnr025z4AtVPHVE`H8!2KL-KqLqo00$oSZD1n@|9~I>0U-Y%9{@E$0}Lhm8zSC<AplK2I)6n73OF?zB$wd-5ELT-0}&zw{~!q^00bZkCjS5%C;$N$6eWEp8DSX{F&iokA>Rrq00%5mfeb7E04Y4<2LPKGe<K+j7zZu@9pL*WEytiGBnvPA|0@760}vq_Fn$I=Aq6i08!`z%_Yxy9h{M4D2Q<DC;R!PU8#cqBHSYin2RH}d7AH5~024nWB;`OH0QWHmI>SIY01XHIJOe=}I{+FyKK~mQFbX+48$SLM02nDf00<BQ_Zdbx>mV=yG#h<D8i5Tz04Y88;O`_F9ThCYEdVt43OhOhW`heC8T&*9Fe3&4G^RYa2{;Wr0xAxt07CAQKq(DDo1r!UHTxSxAOIIDLjV)ILn13>I2%SFz%1VoMF1N}A>b<yzefOG6)rR80yh5(G63}dGz&J*04V@AF=Pej2TIPK;42SF1>!m(3@ZLH0xAw603RnW{|hSsF90_Q4E+qIKxr5~BLyQ@00&H(;7bWWPAh=F8!k-%6GrzyMgI3dH5&jK03Qo~F#tXQH3v{6;NMRG7aLM6U?4KDQ2-N4C_p%WKs=izCPyI)DjWw)AQ8U|91#EqR0}{;{{S^6Ap$cV3-<vNM4lol90j)j|4T$75=aFE?*KD58X2HG02KcK2LW{g2Bi#t2ImR{0}CF^!T%Q!AprnS7$qkdFA$7??BE291c_q)@>>K3js*sV2g?TRp&$kK!Pep+1pL<HsY?|G_XP(3&fVY$2J(g=jbhUV?*^*@27c29@e2P2;tB?n1qOou3j>;&nVFfH=czw0fml@_0}LSk`hf%>1O)&e9qlEmpe_LAp=k~?nHeyFus{|E%YcF)7poB@!=OAcfIBdNEAlXfIf>xm01XQO4gP@P7ZxZD024sYFoZHC9CyIeK^6~h04pXJE#LtGxxn=4qSpl!LqH$|69E4W6#xc)93Vjd4+Zi6OF9?`bv`iREimH>00J=oJ}ZU00tWmGD~i<b{|*N41_tB;2LF!*2Jr|6)&}1O><R|Av!DY8|IGph?g$2@0{;fZ1O{XV`v~tP0}CP2Vj%?qT>z;fAOr&?fFqc|_bdP_pWy}o0T%BC04fJ1qbn0R>}DV)AYnbIKtPc)uM89p8VHF8sX-w31PcJC0TB%m4eJ001*;q6L`WC`_W%Sy?1Byw0|0yistAD*4iXCh;9%zf1prXO^rQO>27A2-^vVYW06z4~`veC1Bf$a&od>-7TwBFx27v+!-uit7-T~<X2K5XI-v5jU2GRuvv;m_A!Vp4XMm4VlVMN8}3kKj7-wNZS1P1%D13<hC2A%{4|KtP)jR*$c4F3j#0R|8TjSc*4A!$Ra1_ts79^f&AWMDtzbfVZ`F#s#yFf<`47H9$@2Kxm7Kj8!+1qT5C3pxNW04)Ozy&pm$4F>=QUP32t00Rsm1%e?31%TG<fEEeZU<}w|3jn`A5*iE@7)W6ezYh}!00kX8AqD>$000I71ORn=1O_Fe#R&%JD<XO&xC$ktxd8@08iT+Y%)Vldfh{H((OqI81(^dG#|6O+0~ynWBQDDu3i3h;8N>_%4-@?Z8PDbh25$zL-vkEG3<oR{9Ut!=4IepMfdl~po*(D`2nLsXeI;ek=LrVNKtHkrm<9%Wh6*Kvt^o#0sbus(A3z^IKpz1FA_n?E9TIjV^alo{3jYSO2?p*42A=;61`-C{0S3GO0|vDL29pE^|G^6e_yY!$1OEoC3<j_Y2F2e6DFX{4{30R-tjt4G-~#|qfelsQUY83dDp>$Iya2rb1koN>K#?I*z%N;1BL_7Hj({Zy0woEbpjBc2BnS%tWIi4ZxCepDfMEbT04(0A2|El0n*t6J4VFO<!LFGE5C8#|Ko4NxAHN$C009jVV<a5<n1TsB<E{q=o&tXc-3bQz2@C0x?r%UX04qb{It3n)07V1bz(r#NMPcUy?e75w_yn7t@d*Zhz6%B>2B`*{oV^8bLjwQ+002Pne?JEI2?mG)SE|q`Kr5iJpd7#i8iE7??z1Qc25by`KL+dn2L`7F2G|4!|CtO1g$oAg1pfwr4F=-@2Iv0*2I&h1(g+6skPQZu1O}`M{|3+q2B8ZE&+Y=?3I@*w;0gxn{{#k`1O|u$2LFZx2LB8OvIhSK!~+JT2?m?r1_r|d23-Ty2mc133I??d1}FapI0lXh237|DzX=Ay0S1W&-v+-72DJxZ4F><y0|wy?2I36=2HFb-;t2+({s@2u2AKi|)d}|o^b2HzuL1^<?FVG3gaJJP4FLdE6NID^Or#K?gbzzW?+pn64d1~55exqSEIdgaC>A>Z2nP-TJ`D{3eG{rcG5{?H5CNd|4+NkR0-zB95F7mzMF0~35(_H;|1JP69~~tH6aJ$CA~p{vI~4%`5k3|G2N(c8{}&J=7XV2gC*K%53I`eo02u&x3<n$t02=@g^um2Ei2w-=1{)qwApZ{%9RLFkA{+f6l_DPi2O<DIzZM|?FB>G6KqLPLBLE^Z3?w`MB>)mTCICMazZ(n|85<~901)jIxBw0#2Ero;A9(-*fp*|002?a*!2Kx)=uA5b9J_}90Y4QR3>O?5<tztcD-J*hcn2;3|2_mG2Q2^_F!~KbFBCj52_ZW%uK*G_G882=6e2UI466cw6d*GcJvIkoHU0;4DK;Y~01*)X6gL1S7zQ&Q{{#RY0stNd0RJ8X03HPZ0}%Hl8#%rJBnUVF`v*H1LOK8oGyuOV051a&BLhMs^#=n$JuDzR05BW%KLuhwD!?2J6&k(<ArTQ3IskWs5uX4D0d+Q1<V*wp{|N^80tU+k2K~icU<(GC1qOkS3I>!2R-;nmS7V0wR-&O}qQdeD2Fe1z2Av58zz6yPi~k7*{s9J02I_YT2F+yv1qRFsp#K8~kpc$83kLs*1qLbxmIMa>kP8Nu3I-bn|DXs4y8;IM3-(~7u?N(k2D}Ca&zK0t0Tp1?=?4VX9-tos<bWyuU@HUt4*Vw{9wrMa0Q)ZhPhoKl7E3d~6$L*9A^>5;3I1Wh7ZM~107)S4CmB2nTjDPt9PcFyF92Y`3o!ucHc~*Y0U@pcDL51V002iVBR~Zf^#B7vG+`qd0C5ig7fUl120sN3zW_@&6a+&7gA4xv3ormP04)Pg3nLo>T7tJ=4)X&44FDe>B?S}!Lkk5Ap#%!Ephch$1O!&J0TvN);1oK*A#Q-*0}LSt7C7J)0R1p-Ap|4{7XSqRBM2D)8yf%t{}&S^8UPbKBmE?Jf-VCOBO4vwX`&ne8y{@q9so}?5F$S(p$PLJ2>)IP<X9>xAPDy%2>vZ25#k~M2>T=m{|Mx^8u%L~ia`h^32rgF04^*9E(a)P;36XiCnNccK`me@2>%G+{2Jts0R$ihD*!3|Hb-Do3>g3z0Cy=HE-`>01ubqt4nwjEI5<W^{lbx8Jiz}i06{Sz3L7#$j3O}r3OY7Qhel=iJ_<h|h5#G@0}UcW2Q(XkkU)%pM1VC!fd3*R1y}z72>|~E0CmLy2AK!{2Gs@zzXJx`{|pAb3kJ0Z2EV)v2Fe2l)ad2^1qRm(2Gk1%|E&rJrwRt_2LA@M2nN#&2HW=q2KM8?3kKB#-q<9J0|uskAOQxyoC^l13kHB-_x}L~!U6`!1qT1E2nMPM2J!^|2Ehad><0#g{{;r$2nLh`2LF!<2J8q1_65HN$_obZ2K$8I|33!)1O|ly2H(#L28#*;hs_NC21y3*1qP4|{|1Z*2GRuv|Mv(6m-K)J2KEB~2LB5Nr3wZ!{|2@O2A~24qW=U2vj_&+0|WOnGcy1{<39%S_X7sM1|R_jhXwxzy95UJ2nM$Q3I?+Q27&|z|KJ7&xd;Z04F3k82?oRr2GjipmO-Wn2Hyz=|K|h-p9cn*4DSa21O^=-1qPYl2?qTL2Aw060{;f_0|w;=2Bkj)2DJzVv>kwzVE+ULlMM#-3kLu03kH-529pN=2IT|>u>}TR{|2}U27wC(tp1_^0|uP~2FwHh28aa)umT2|{|E+<4F-$~2LCVymJ9~03kLD*6o4MbB8Q#}29Es#BxlqK2A}~3|9}DpwgU!|4EqMKsUQIczzPQc?*j(10|v+f{|5I92E+vh_x}S1qYMU}1P1?$1_sdr2G<7v2KxmDt_B9m{|pB70tUwl2LGu72Ic_<odW*`1P0Lt2HFJw2LA#EgA4`%{|5L72GtA(<^Ko<n+pcK0S5p70|to#2Gb1R2H6J&j{<-P2LH_q2D$|XSO)(g2AB#4>jnn@iv$MA0tVIr{|2@Q296B|v~>$Q2mJ^@0?P(lq3;a=03o*l4FdpwAO{8jJ`DxhK-~xc;0FL5vcVP!_W&##uR$OL3jqBarvMEN00t8}?;<1z5Cwn_00#dD5&%9C4iXWU02>tlU=yUEqaXzTAq5oxOgRV|e;fb+6FVa$q@msffENH88U%nD0NpJLLLmhU1cDm?{{TM|84MR12mKrgVjBPn4Fw0i9syz<00$uHfF9ok9{>j;1EL`S`p$tQ{D2M;BLFFFG{K+;CIccR02U<v3&$HM00B`jC)WTk1rWk28~`Z*{Rb9e4-*jpDK*~|000Lp3g8bD@`Io?31EW35f2kB#{dT~^&r+j6+$8g{|f+7Gcf=#26nq48#51}4-+yTWmhg6HM;^d1YkA<WyLrIVmAb5D4_`9H!c4_2><{D082T)76wHVJS8Ke4{H+_7sW0PMjJX8!22;d3P2h-J{T1DFdIC`03--I0DBug*<w8a8$gj_SwEXV89*CClOjPO1<fxPf+GhvKp_D!C;tF32NOLbBpZK3009j{00}pO>k$<<hA<fdBnUKL08Bg!9XEkKH-vu?6&C;l3?&c(>m>;g07elaMF1Q9NDe>|6-NLKNvsLrDM1kxDL^+VMG^lMEdU7&2nS3506rigN&q%O|8EW~C3+|aP3|#3OaKl?!WJ44+AYO3Ey5`cLm)vAts+Ap6GKP9Pd^|Q^BPV}Wdx2(KphT$OcO&TBpXp60RI*mPylZcFDSbkQyidD01s3`7xfzqW;P6BDh>+(w>LFNF+vkW41^c?8w`d7uS-E54^7(>L=2=C8w{WlFn1{jRZ4(V01#mUYZx3ECN~)(D-R5yZ#GE?0K8xmMGU0#7#tZ!1gA_x5+q(>AWTFQCT5{U8HD>792tNUF)9aFZdYJd01<8C8674D?Ko57ED$CDL=z>N2O&loWEmYM1_XyU`!`BYgF_$?PZRw{CL|dhPyh-)|2$1VI!6l%I{!BZSpYs^Ls<U+5JnR~A|@MsTSb6c03I7%0N}q|03j7HL+9WhFoUER2W?_ZKsgT`0)pTN1St?MfP?`S0yv-oAdEPmXTcdAXTUX}0w7S^02^h2869PYI0xQ{fh-Ue02Sa40IvWB023Oa7=Qp7wH;9bEny-p5n&`O`4C|sQ2`kpM*u0UKX}C%9Zz8pPhk<i868Rh2VZ(XUhe=n2VwC*ED&J7082p~2Tcn=Bi9AB0iC2Wec~nx{|f*IV*ox;Fh61dGzt?yL%<loZw(Ou44vW>7>8h8I)`Nx7%QKpGlintCksA+GDUo%946N(7CNAyL44#C7<izdr9%aWOg|1FprG;vVHyQvA|ezRHvszwWstyR05ltCevCjU3}yfaX%~R+Ckto*0wEC;82@GfDLNhi02^Hre?Sx%YIL9|gu?4641~aJlHex`Yj*$#ZYMw#7;Ob$dYoZ!1!8Xi8*-N5?;Z?s0D%DnCku*XKy(EHbE!od2dPCh*9#Lth#+=CfOP<^4TvHY8Hgq{AOa}u3|^o!MqZ!?08H0F5hGH;LLdYc8T=py1&#jyOFtV7vr7{NKp)~28A2d<zQ!PT05k`B9>6HO40#FQ4<SRwAR2EV3>PAgq7@lFfUP^XWfd8>U<$Wj3GgO>*C7#s7lJn@05(?)6GETBDq0|WkBHpYWRHh8G)H8^Kphzkivrjp78<l*!ovkhn0up@0K)<n8p8&eu1v>55+rnCl|f!%78-gSCN&%)DGhl54}kwz00094KN}&|97Pry96&tN#TFXa97d(*RmC?Ara>Eh+IE0^pJ*vP-9;B0d{xGrZyYHs88}ct%$%V1f)^V#rlJQ-LW2<_Rltd3b6}!D8KD=o8&&2vRpKiTRp5VaRp2TPepTZa8&%-@Jsnl#7aM8-8`?YrHar3<4j;fZNdE@`0DJ&H93r<27bI6A7aLa~J&so;7aMO=#k7YX#W>Xtxq^ZHAb_%nDL%#@#TXnP#<WUxqbe;i8Xv*0pdZ2*9CfC(E_XLLOQ}E<028%A);WO~9CgMxb;2wVwjabR4<E!B93Q|w)*r<f93RFvTjDDZ^jqM-;Nx519U}}EttB6#7#w!sJ|CqRVH_W(uV+7nuVWj7wjgbS#b_x%KZO|`AEpk%j~pv5j^M3em1M19SYt%Y%RhlROdp^k1%kA<#+8IQm4Yo1AEYd;5I=+&9Y26SKZO}J9Y2ORUt%l}AE4NPULT+-LJ|SKU?e}oV;LPF0J@@=0T~@X#%$k*lchQk#UUGo)<Cy}022Qq8Xl9TIsVGxEfEy}OhpvSCLyxGNB;oI!5SX=dqz39Vl5F108u|ah5$Pe69iy;0`nRkdj<q&4Tk^|?@UG&Ct=_}ASHJU7$>(P8Xh;X0BtU@0xlBNq%9HDq-z=;mH<F`r5Ya8p$!q#q8c95pqGOX$Lj(A4JQB-6GtK>yBmq|fQSGTw<8t)w<ItW5db1J5ltx_;u{~hz?7pp(Zc&K5*a{0iU2$k^Akw7An&0YA2I;DDM5+l8y_vkz%PEr!Y>m$00)fBK<_RRivX*_8y`o%00Rpx8zjbn8^0eT00|5d6=A^tE=m9vCkjME)&{~b6!Acg$)GP2?~MQlkZ+)m03G`Wl5n7r03Zu0{{U0~J2Ntp{?|kPJnZB<<svT={|f*jL>)CdlYamnOq2izK-*yd9u<`U2p9q)Uradz3@{6amkWaLmH-=>*MJ-#nDqbyN1G1fng9o#Zrq?8Ae;k72cPADzb_M>02`qOqM+9RDMF~BqX=T60JjQ7L>{6s6&|3a{_6lR6r=zmK^p%uJEj01Nv8n+UK%wy3ormVUjRE8F+LICF$JgnsRg2_01GhyHoE{kUnD#mtLh*y-xR6<2ObY19RU9Y8~_Va09OF-J2yH_h2Rqa3jahzd0PN007R<;3<=1s4}z>9LKJ^Cl>jU>2d^2RzYQg>00*%ez#8`@umD6t8zr&;`v<fg01+j#00(`x9w8;Q02{dZA^RA&0Rj;rCAR>Z2Oue77#{%w0w5no{iGOi0RjRb{=mBA;NQ6bKpVU$AT${Ny8shTAtVRB{tJL1CA|QUF&+OqJ24O-76-t-D&oHY1>yf44jVnfFQUN!1roBQ_<-IrATt*W09QmA6R%AoBnMJsKtBRB{TOS&MZ*9>7!$2dQe+_|Qea2iWg)dCQeibxVl^2vpv7)EAT$`nQez<{Qemw#Qeq(`QehZp;vw}VXW(BNfL;JV2mN6NB47YZNhK2XRSdu*F+fD&|Kb1tEdU<@0swXYOa`?D2EPIZ|IY&k>;?uv2LFWz2JQm};s*Z)x(Eis1P1s21_p@=29yj2|MCe2um}dj0{;g60|tT%2JQa_2IK+;_6Y|6&<h6R2nPKD{|1K!2IC9{zW)UV^a}>c1qT1D1P1&D2G|Gx2FD2oEe5^_{|1{12F3~ozW)IR9tJ1|tqcDKp$rDV3<hlf29^T`;Ryz!{{ja00tSc!2LFZx2Ga%xs{#K8c?Pfr2KfU22G|S+=K}_o{|5%s0|v$m2LDI~rwRu61_uB50S21|2A~7~2HOe-kOT(4{|5&81P1X62LIv;29pH?008{}06^eB2ATo}e~SiudLRb^;b7kZ00svH0N?`v_XisWqkshf2nXE=0pJG!3334q3HtyFasdqs01F3w4g%l}01O)tsDSqm01c>t4G{ni-oYUa695mWVGR}U01z7(tbi8)5&Ih&t$-N-5*r-u0N@({6JH?>9RU3lPyr1e02NI--#S4T8zKaNAprdbHX#io00##q?hJq>00=|`2^%WD2!JU73I{9?fGheCfG!Y#EdUHnI{!*R4p|TaCNuU&!3{45ATj_x7yl6=F#t&(Cl~)Z3JWO!G5{_A2Q&aa05mfI?++&jHUq#DBsKp46Fed!6FVUPCKW3b02%-ve;*ws3oigS1wh?68^AXJ4Gtj}7XK(Y024qXBn$sD06+jT8#@4h0Twy{EE_!<Apbl72YwwPKo9(1;R~Q)Ju?6cLH83oA_@R403-nYA1T2EBnmzN8-G9m0T&l2KM4S;v*1DpKtT(jL;`|C{tKfi06PFO3q!vENdPhjMpK|g{{S&29Ro8S0{;OX2LTg6A|tB@NLFA+1E3O>;3j_xNdOH>01N{GKLslQ#|R>DVK<=a4bV&#AWIF*1pxs63OO<b;{Pfb|1&Kc0Pg=hGyg5`|Iz<E02BWJ0ReRa2J{O52IUF_Ff$=0_Y@lf6yOjc0RaC`7$q1l5dZ_d0Am0e295<`q5J;>2Ac~8{s{*E_yPvY1qQ_m{|3(s2ATy1f&OB^2nN>*29gW^2HgP$y8{Ng{{sfX3I^K=2K(d)QRI&T2Ehn_2D}Cam<T<fK=%U+APqqTAOr!u04E|J0|NjzU@+eRD+3K7Qb7bEzXb&VA08&ffG_(1E{>pa4Hio?zZC^P1tI`dNf-YTBnbdXASW6BJPHdd04@M8_X;#KJ0Ls&Eeqc|06zdP%Hkmi?+XAaIEi3KEhE1`1r`7s4jjM{yCe-lp(F<oga8k305BU8l%OOC<)Hl(#GoSw698Te^Cv5{;Y9**4i`)BGZqFv62MD06x#$t0fPbnU*Q%N9{?;S7y>vULO_cFX9El&VgVSS7XV@*-xm@i830HE1>pbx00;mB0d)xeC5oO22FeNs(f<Jk{tOBO3m$%Sp%wuEEgJ-<K*=F^z#?KGB4Bjk7ZCd)2Q)<m0097X{{#l91qSL020yL|2B!-KE1(DAd@G^|0TB!m0|2)G_W%R|1!9Z{2GV~82F?Noqyq(E{4pv8ZSe^Pz6%DA;sFMl3hRf#1#2F@M8vWP2E+_O1fKs41`-CE0|t?Q0tU(g2Av5<q!2-<NiavFA_zZ5EFywNB)v99APyb}2E2d;czK|hfJYz)02>O<K+hlr2>{E%CBO>+`x7~O;3@zy04vZTATz;0U`&7wOoA`~zcm0Z0}UUXfdo$<0}lW}fh?dA2EZR8BL)8dPpLz|p8)9zp8-#x6;Guq04@6fFN%N~04xhQ^8h_hK%yW7AqW@rPf8UeFG7I?BL^9M0HomrA_p4)r2+pJ5hEP{6FVbsBL(~aP6h}7P6+D-07sw%J|Vpa2K%i6#RCc*9vu!}A2<p#GN0fvmLT$Yzzu64ykQp*A_Lz56FMU#Zom*B`xgL8004Ck2JimX!XO641qRjz{|4*|2Db<X)&Bzq%>oAQ2nPS!0S4g+24n`m`v@fi3n4?|A^eEIQGy@@0{|Z#<s+>CEGa^DfffY-{VK=d76$+;6FI*7U<v>}VLixzK);bP3=|F;2#O5$Ga&>EaDovH5e?}8&LIV;8-s*M7y%am1VC5f4p-m;s|bM45e^ayTB2Yg3<myHBcuoh`~n7o{{aRN2E_vg*!>3KB&!An@(3RMV-hApD=;)6DHe{80wM+lj3P+lh=4G204+lx<HQCNIziyWCjdwR=Kz$V<{=gd`v5MDLLvqW06*Un8VnT}A^{N(-xCJ_1s!jJ1sX2^00sd!APT9<6(RujqZDRx4-|61L4!dQXZl0v6mt8ZGoUVF;vxnK=oDqhz!YEu6m0|s_x}Y3{{se!3I_A}2#M-`?-B-{1pfx)1O|`?2L1mA2Gs`!pb7^6wG0L)2H*t-f7=EI$OQ(iz@>g1<C6sjf(sqMxOYGRD`dng8whyd_a6fXM1l<o00o~KH9i;*x}ry53-<sA4(H$v04pZV7q6fJ0W+bw<SYmN=Yb#u5dbMPPk#UaejFe`58*)epuzwGufd!Q2H*b#2FeQt@dgI}h7AVO0|w#)&jzjn3$MhifB^u%8Z|u^4lf>o7MBA6EO&tfu#swl1pfxd3<lK%2DtAF27>}7oCF5?{{;q#3I@#!2K%}Nwj2fqItKdx1O|%-2FM8p|DOs5&;||z3;iFwA|C?*00|5|1Z08@5d#1M>=og5B)|m#gWwGxIUiwu`XU4dt_KF5@<8&kU<bwC529!WfdaV)XX!x(9UmSGWCWi90swUkLCSFg!AAoI`Ed?hpK%`raUVQ!7%*j|1O|>=i{_8}Ee7U;fC2`#1OEoR2nN3e2Kb()APfeH0$fC2DEt2l2Av89_X`I9#03WT0|uiE`v#pi;06ZK0tWxr1_t{D2CfGG2FeTu^a2LQ{|W}F0tV&*2LGJ`2EYLZoD2Tv1cM9)0S49q{|2@Q296B|w0{c*=n4jYVWTAc`wLQmVLt@`3Pa}k0wV{%0N}wQ1qc4V;36g!Di#13{{SBfGdBw=0Ov3OF<>BA;v)(P&j24IDRAJ%fGz;{F&hi!Kq3hW0KNhvPyjIp4eFo_`U4;j10W>{4gd%L5dc0>GY|kXe+e2pJ{K1-4g$X?3jqKd69-@>{|XWS8x;Tn5w8;$6aWK97Xv~Tl>psfJ_A4)14rI~K7Rxz3K{?#9R{NR8~`af6951keIEg$9smkFI}9TGC=41vApkxEC;tl|00$!gJ`MjO01aLdEHDfID*!YAG9Mf%uM05%HWlC{72qWA05cmW86YPMCX@wY3;-e;LM;VhA0r8Vi2xh`3pD^g9DrLX0209{0A+#_xd3kkD*y)xEgLHw0&gk+1rP-S1S1Gw{~Ij;0T&i0EWZF(JQyWC2j?9B05dGw|G57=PXG)70rf$BW3_I;^#*->6~lzx3<ksh2?qWN2KWL7|H}mi#R>+`3;zb11qOi%29);*2JA;*1qR^(^9B#w#HvCAnwgnDnVFfnKQgOq_Tuj!0|Nj(05AY6?$>D_9wtJdF90t7qTq227E3b~1@}J%BH!W-2LK8F+d&r+BnbdXAnzv`JPJqvEdVe73oigU04xhV_W(iwu>u4k2n+WBDL6MEM=c{jYXugNpdv#eA_g|#ytDx1pbY>U5IkTG^AZnB!LvaY5dbaw2NXJhAq5iv4c`?22NOH%Ao2hIaSj(tGZqFv{{;g8OE(k*Lp}k6000080E?j01>cbj2LB4C{2T_~#t8<}3(<q!0sjWO0|u7`29f^;1}_G^0tVgp1_n|r1n3C{)c$Y42L`JF2F(l~21y3o0kdIx1J~o<-T?+3F0Mfq0lNS!DdHdm18cw`btKg!F8#p-A_mnX{vIF+02>Sd0U-Y#3ji}e0}CVT8xCurBWfT`JUZV)2nsecA?7eO-ytX%8xn7TBnYn&02>qp;u8S_9={0_00Rss1EMGW3j?Gk3KIY)8UHUBEgc6I06za05+fA=NgpTI7&{Dj;4C>HAsPDz7%Jc(1{VMu{Td3u9tar#8yx;sKocYz024eTy(BIG01E*FwPEr92?o9k2BHB5_mm9=wPJ(;2Fv{eN~Eg>2J#3V{JxTgKrsL-Ff<|WDHa<BhT#SU0NV9pA&#I6I*i~g1CtFO0wGAi2J*qRe;WL?U<hFm4-*Ff1^XQU^*{w0000L20R$B%h6x6O1>O}S#{>rH_h1SJr{W3*6+aa}0Tn+1-aG&c06!8HIRFCM?SeS%fdK%2z#s<y)CvaL2?pN+{|4j-2Gs!uk^ck+-2?`p3<lr93kLWD@k;Uo{L2CDVFs)P2Fn8eQNz~^2CxDK==TN&_Qn7V2Gs=n29Nh(2nM_c2Je^%xdDBw9~~pwx&SnM;0_+y0T&SeAp-y!H9i;-oiCrFAq53{;>e%}9RR{WHvlYufP#PnuV)H2H3mZQAsY%*Anzds2>^e<Hvlc_1>p>Lq6-PAPyk(@04xIxA_k{k!66F;4Su2!tssCQ4Ss{+{Dy#GqY(}g695X^H#8TI8y3dE3=%OF1G5(<VWJ@gVWSD49~l4z@BbI_9pM^*uObEu03Glgm7*H}9q|UH9rYz{4QU<oE6yF}fd>h@f1w@m7w#S58i69a1{)pdFaS6^;0^a68y-F&AOsx%I~yQ}fDs}eo#3=U4T~pWA_oS>JQWR^JQLt6?mP-Ft`KHC5bpl~D+U0D;01021IOS1K>zSR2J{C8qzY{ZnrQ?c%|HhQQ(|odj)4FK_Mr?0_M^OXgQH@H2nMB&DkIzo>B6BA3=-_3H30uBCKd!U9svOV9s~d$0ssRKog$>rI{+~)0i?zn|291u4=)osA<ZMDfe#@DLUqCl0G~b<2>>q2A&^}KR{?bi7fSJ@B9o?|{|f_}nVFfHna8<55r$*h0f4{(0Cw6U9|IR+GXN`?BK11kBrDq@9|H#fzYPfh1rs^+pboVF1R^<{VFUol00iKeq?aPb5(Ppk<BkOee}xAI-3$i9xq$xx1`r193<mTK1<q|70#Bk7V=Cp&Zh-Eh&T0Z7&VRWn2w~1~1>Xkd1_p0ON2mmk2B-rF8=w<LM@t>=A07=KB4Ysp0QYqS1|0*g0R~Eq1_r4I1fbwW0U~Au{|1Z*2GRuv&JPC$odX4GN`?h!5}_Xk#s>!DSmGq+3da5r?x_U^>Iw$*j{ydt2n&HerV$sQ?*ay*1Q8q@2J!z12EGdhqzDH8`~n8k1_rAEKL*SK2Js9zBu*m#2L1^K_yPvM{|5$=1P1;C2L0pSKn4c*0S3kY0|wXz2HOe-|BwU*^a%!p1Ahj-2L}2CKT{a@G5{;OVE{G-0Iv-t8wiqO2a;hT{}VYNCKV|c0QVUHA5uVr2NM<lKm`ji05$+H*D4kVXJad-Vjly43jirI7ytlR!Z!o}8`Hre2-Cvmfd4xHFdGm60S(^|01F!u3*Zzc{}BKP4FVTKIqvErF&h*PfE6bb{{Ry|A|wYE0DnFW6#xty7!e@17AF@1fFmRX;4b$7F$?dY05K{Se={o%0PO!f2FmLj8Vmp#2FwKz0REYw78?LCCL9CZGln1@1py3zBL)8o000R90|9mS1_q}9KnMn>3jYS|1_r7L23zk50}CE_0Ra*L=Kv-^Ibnl90{|lDC<7bcLH@u608gJ7B^WOep+HgK4E|B%RtCQb2Iva^27U&n0|ul9{|1`|2Ezgdub%=2kq0nT$%1J(;{YoIQksDc0tg5J_Y^)jQDI0I0RTG#KUU%m5d;3=3W@?Yzyyh5DgX+N14Rm#2Y}BJ4G{+lfs{ZGAN@Kqz%KwS2@D1J^`ZMflmHw60}LR3<N*x}00&PRAK>v2!2pzERpa~w2DJGCVCrm-5C-oC2Jhqo2HmMZ2?o~x1_ta32Db<X|J4HqWCr^P2LH_h2JQ$3fd&>>L8J>?Kq-6e9AK$}=PUp#q=3I+76kykDwUxY2LLNipd`K)Ap{--2>|(lVgEe~01H8pGY!8K4jKasA$npV-vt2x2M&cm4HNGT00$7jAP)d6t0oxApaaT40YqREyE`HX!VwM;2+kYs2+0Wz27O^YIRn=KEd{oL1xi6L2LJj82C@ML!vp^YssRSa2nLsb4F>cI2IUI5g#I6chzkb(0R~wA1|bHR3I^*2{|4F!2B-lBf&UB!!3GAm1qS!61O~o>-3JDR{{#lj3kJFc2LG502LA*G%nbhqh6Dyj28s;-2H*n*!T|<}{|5%%0|uoA27k>A21y3M2ZjN^ss;wj1aQ#d4fg>65)^?A0{{`qCFCpNKqP$ux!?z0XAC7OJ;3H63nF@fJYAqCg9IT33qnD8f$t3s01^bCJOC~7CL}F+0R$is02()MJ{J@&2O=a02O$3x06qjG2NM8qSSu+Z0;U@l&Y<rj2NeK%p$!)R{}FaO3jh-UEB}E5IY1)@7X^P4IuZ~c7y}R~{s`a^4ipmrfdscbK_?ReB?&s98vYBwBnTM*DL57X002QTBMTxm{|+WQ8vqhL9RC23H4YUI8Vb8MHHE@28y?+2A@c_v7=agn696v<eIPx+9{?{KA`!y>Apiy#2NgOJ|0y>V000Cc3I8Ji3OG1<D**p8061hr9t{WoB>+BQMI-<c*GLmWLLeuYASM9+4we-}06_pD-+=}>Kqd*~G6(%B9)KnaC;%KI_ahT631JN*02BW}BqC28Bo{P&4iN(l9RM3E?|}a(3@QLF4Iv;`1up;$EG?v9EDRyPLI5}bAsYd}7T+uYGzTv#ASevIE(fC~4JrT|0}lQP<S7m+024wZ{Ui!v8~{Y#{}tZ=Apj5ob6^Sv|J4Bokpu?a1bYUcOCSmcj0I4HKgSFP)dVi?fYz$OYsIYK15%RayyAjD3n0Gyp#&fV2LPoa9|;3<!UyCCK|lja2l2?@fCu1p;P=1}>;p~@?f0SpUjYDhr2+j!!QlY?1LmZ>2nN3e2L1Sp;0y-H0tWVf0tToH2J#AI=Kqij29^p2y9Lt*!~@`NKnUz91DgMtnVFfHsXqq)<p>6w3kJ~${|5UB2KNC5!hHg9#OwnGkP2`F|FsMTCj$Tg0R8|#_&)}d4F<~p3kLB91}z5D{RjfY1V9Et28}-g2B`xElyP7MV*lVj22}={2nPQj24x0;3I>$_2nLZ02KNL8|HTLfR0gyN2LICw2HOP&_5}9^fD5Eyi~|Oyy$RJMya5LP2_Opp29pK`<pc(?_XP&D6F>(B&;<Vm&<O_00|xT{0|tl%2CxDK|2zh^0|t)@2LHqY2F?Noqyzs3j0y%Y2HFJw2LA#E&<qBn{s({q29^v4tPB4JuL}nB0tV0j3kI462J8U_?}rKo#o9m&2Bq}~l)(R)01F1Q2>%Az0|s6OxC;LU(Fz9S3<k`90|ws+28aWaf&YaC2F?ctodf>{_X!4w0tR9K2FC^lat84O{|1`~2CoVR@Bak`kPHTg4F-SQ0|uxF280V>{{{x<2?oCl2EQ`~wgv|3GoT3n2A~24q67w$e(Jys2Hpw=`V^q|3kH}5AOZ$Y2G7(92B04x6JP}f|AGVt;0B5Y1-wwgyFwrY0RZdCF~0yS7$Ghx_Q3%EHw6F=C<qJ!{}w+t6FMR$6+bF603ZM#$02MWHvkPN!(t)^!(dVY`60*v$)F|`DK!A~HUz*7nt=%m0B7F{Ef*RN$H4?6-wX`^8xVQmCkyot<6tRMVFW1+5&i;$C=3q(ST8U4CL0reASDSB09ykK3_~ak6krtw!v7QiBp4YI3pLt(fHDyU4k-}=BM06Q1R@0q02SjQ0RJNZAAtruLneO{J|ZIpEdbyEzY944L;x}o#~1z)!WIA@Bq{|J{{TfHA2A0A3x7iZVgNA*8QlQi7yv8>8**YA0PhVP00todBL&v~|1&EZ0Qdhq>=Y@%0w)W>1S1R!-vDGnA`ulpRsfeW0}B*mDa$~{0x10q1mz7207W7t|1t;>3pxNl0RJ+92R%b46F>45pf(@i2DxNIBNF=u9;kvH00|5W{~I6x0TC1!AN>Fv;DHD}L?{#CKptQ{At<L5Zw^2o|1>T?3n~CF0RJ;HEcE}<|2%dIf+Y*UV=4eK0|6J>|D*#246<M*g-HPJ+(0A%GX`b}4Gf+U0u>n_00{;^h6n#506q~F86g0>8zjl03?l&KATR>}Gy%iF07Ifd0ShAoK>vXYLO?7VCIJ5d7aA)i07)nRC?P}&3pM~b>i{=OLk>zrDGd+*02?R(0Tw3!_cj|UNFXW>DFFW|J`(@{Q9CRD067m6L?k3M{}(Dp1quKQE&dvSHv}jUEC4C}Km-6sH7iI37ykfh7&{{cBmlbyF5Unw05=GNE7uPx00jUq0DuuNe*g#+0v<&<9)Ow;Ll0S`Dh>}u2B#_gKMz4XF#tLc6aPgdB$6;CH$HDc3Ozm<LK`d@K;I}RB1H-x;4A>WI1(Z_1St^`AVKaDAvP>Y5+NBpB-#=uI2yt%5E39M5%v-wDH0MO6#^ed?h+viJ3A>rEdVw53OqY9qc;FG8+|h&;4%O;2Q^qA|0xYL00buvF#iAqCJ!(GSTp}JDHB5?Bn>wI01!bqC=n?>{}%uNutz@tL+b!12F5rB!Z!dLeL6Lv5IF!FJSzZKD-SyYBoP82J}p51ED${aI3Y(d|2H*A2mk;D0B;jRBqWF-76lJr{!~FF4;=spKmh+f7aT1=024+3A|ew+ASM+w9WYLyA1OQ!ASz)61^XL97N9`@I0r=jZs05sLjX%b8~+VW6GkH>2SyG@z!@DyOC$<_J|rVY|4c*^B^v+$KYt!13>PK`NCo15M*s!w{|8EVpzkdcNdN%>4M_n16_y-K06PFE`v**Wpd}7V01MYb07*wcP8~rMP1Xd$1TO{QP*z|ZAhl1Cz%Y#hFcgu%QhrPzFB4G!2P^}kYf}INM^yttQ~;#`KM@=tRsaPAzz?Or8(07V4Ob7LQF{PB52X)F02^vS?<x)!0BS)*08hGDfLaA0SpXF{ggv_lT#&#q6<aT47XC4$F%~-j6H6k$BqBBvDhCx&2VGv5z%LVB5$G@*qrM@cU;sW1Um>AZs{lw5;10H-5L*N*{|^rUfeuALFZNb~9WGXYDkvmJ_X-O}B|tg@3oF*I0xJ)|AYu%FDh~f)01HI`KL0j<GdAD<y8k>+<o!GsLNF9t06!rAC=3-H4PyWnRu$G8WhcU9703z|$LkwsC%|Smfkgm7{{ScpJpe%fI@bg%6L}y*c_BD1{Y!Zufeb)FEI<DnA`2EA1rYyz2hk!E3jhac9bn&R02T*pQ6L~O|7rjeNh2f+IBx((06Rmb8*MY-{cJ;_T>w%5C~03CJ|+c6f@M030^2SUf?z8Xf?z8Y{%{}{0wG8_1wW<~V=fd-07d~FMglR`(;_hyMgVV;Krj^bZZM-ALZRCK2@H7@M1ldr*8c+wObDfMNTP5yr%VTP1445502_6_ARHic09ysfTgMxB7yx!#!T&@6IshmNK0T`oJ9>aO3yOIQf_SP6h<hHudLux6bbudwF?=IKH2}l^BS-58dqqHgX939nN#6h{0}Cwf;w%s(Kfq{#D_Fq70XYr9c!d2tCL%BtDF8P+|4s=200aO_N53QtQxi%hd4nBaAw>WMo*yfKA0q#M01Gz&LI69rS}QmE<1G<xz=Gb5qJaPhgb`qa051}j8CzvwC3u5qz_$qu5N^U59d5vc>?$BICkKXL;4l=0_W%co7~qEh7GCQbHMwF4d*W6A8`X+GK#4=dA4A1J0P#vgz`|pU#{&#62mOp{;)?(TE)p;Q04YKh006ElZz&!(OalTg5(5CeEwm&_IR!I^z%A4z;u!0W5nzoN;a&irPyi(Z3q~kB!7z0cJirV*z#SovgF#xVq&umCA2X?dOR0eUN~wT4OaDIrAKzIW0x&}|!Y>nel%N_Q6QGa)8x>lh|B(O`UKles3!h8?Q2;sIq#8Xq*Ca|b9SJZU12`ooN;C-1KpOx8V}%J{r%E&_+kpoJ^|C`V-x)~&8<TE;k^ui3mLf+0JOD1+8zjxa5hI~uKmfl>067B-HcetSbsDcgm1!U~8I+mhOClyW00L`Z145SrLM@hKBO)eaAa{pj457z2K~zv6iGV%;7bgEVm;e(`BqSSknh!vk4?%|je-B096C(f{5Ov@#65gNS5lBEX_JSZW{`P<^C?`q^3vK@ZZ~#46HZ&>H$D<Or;MRjX)`Bk+-$MWdDi(wx7cYMRG$1ojDMdrT&p0PdHv+)$AS)LgFapRZO*fGt4nf7>+YbN=mm3pb;S>^|04YQi0GGnzLLA{B;y~Eq5h4DAI~$z-h$5Q+3PeK(SiWCkod5(Z6%W8H{u4kGN+Ti@Ng$Ub2cO%*o(`vlDF@}D$AX}ZXC5XA4HIVEC%^tQN_asv8F)bTFOXnC#lT7cJp}767PO#7w4pmOPX4r@Gd#)ung2XD0}D5Z;x`+}z;t2nHX4NhGQ=ESAcH$U;vfwIJwZVVWC1m?8KC4nq5NVq8n8g4_IyC100+VgGXOUK06}RUK`8|*TDb*1xdJg2xd1LS!Tl~V;0PK5BuhE}1tS0pFaSFMtw9N98>Lf#qzPjMyA=Sbptt`yo5Vr>J;F5^LjX5GQ?CvH00v56Bby^4?IxQb=>G)~3IG883Iz<`{|Z4q1@Dyq02>Hkbp!_gt_KF50tSH${|3PZ1_KKq2dx75U?2p@zy!WP4F3`X01zM+00jR50RVL!2KNR32LA&Fxd8@0{|4Ow2D<|W<^KT&)(8f`0|x)~0|xC22DAhJ2L1^K_yPv;{|W};3I>w}2LFN!1DctcnVJ8YsXqqO1_rDD0S3hg22=*G{|g560tV*;2LGW92EGRd`ULqrxxf#t1Rnzf0DB85Dqt%E4IYu?{Vg;B1R(_n00+Ga6(I!)02`K|7rzi83jh;2?0_oo05Je77GMJmAp08*;UFLc4FDhe9VIP5Gyp9J5dQ!^77qX`2NM3YARhw}01XoW{{<5{A|nO<|8HpyGZ`{q2NeWB-xL5W2N(B15hSk`024f(;5(k+EB_k+82}#(F#z>B2ml$oAQ%7*8~+;s0T&i18UXtfK>PqR05<?Ke<d6R695Mt4FLZf04pXJ0y7@(0Ra;_3_u(JD*qA%`~OQi7zq777Qizt9{~CP{X8@P0|9jc2BrTD2ImR{0}CGf-9Z_^0RT@JB^dWF5CD!q0Cflk&w>F45G7+Pq^bkI25J=p3nAk|A%6t{0AxHI2qnN(Iu~FB51<1azy=VYaRna0kl-d_0}CPr!uuiy1;9QX2nY%90Tw?w2q8!q0e=7lKrRX#8S4P*K0yXPK_oVW`UM96i3$eI3kJFc{|1;02LA*G3;zby1qP%929Ey-2B-@L@(KojsRRbQ0S15q;P(RtwMxJS25<)d&ISgC2L`|h{|4?11~vwf4gUta2L{3c28sU%2DJ<ZCkE;N0tWRA2IB$-_lFB}PT>GF0RaCECkP7y6+SoqGJqx(DH{M70RJBtCNnMr3?}^t8h`{Q3IhNe{RXyxB?$!p3o1_lF90z;U;-i{0wCNMU`7Bm05N#M76<$Q;6#BX2?+oSIQ=*TqYDK96F(#IBTeB7X-HrMB?$}cP2mUB2M+q6A`1=t2gPL}VL|}_4@G|yKO!a-FG&?)Hv<eU6yhxr6yUo7|11y>07WJxHv0?}Ss*?DHUkXpD+B^74+H}gFAw(sB|uT)C=n3=`x_MSAQ~PM02}=l(;z4j6#xeqex{%r9v1)`8UiBk82}p`1Y#Qikl!j7G&3qS;2R$Q009;q05%&S{scfO4j%vm3@qjl!YmLazzRSFD-WL&0181s6K4W}Ea4DU04kvsq5>ij69DfML?k2;;Sm=bUl9NbLOvD8A`7DZAui!G05&r#)#LxJs(=~@6=4J_4(JtN7oZ2=73$#$3=aGkK?%Sa00|8a2kj)lpcfnNLNhTN%K*k;KoMMkkwDb}{|1o+2DJeOll=sdTnh$_2nN#s1qSyE2E+vh|GWqWzXb;P2>%Av3<ik;2KOHW2BQoYnP6ignQDHBfnh%d01889qLU*B!2n}nB8lL1U?yi3Di=;6jbQ{MMxe4xATdlL0wx;^qQMv43L7CaEG2WGJOKR&qoE82o&*Nue*^}}2?n+cb)(;g3kK>8b)>5XPX_V`9ukQv;SsC>e4Id*Krl2RDHc>ip9Td08wfpsoS_T<Ish;LEdvc7UIHNv2LJ|%LMJ>R-63G&Aq54YA{Ghz04|{c1R@3t0KY#H8VnT}1|bo@4-*Ff1s%A71)UnkpaBE`zF@fHx{nM7*a5z35=Ope48AP{!3zfX1CV3eF9!yh1{$^-#>E=H;u^m`8owH-*(25o2K7)HoCF$#y9EZs@eJO9MGqhb1O}-E{|4#`2J!|5t`_7S0|r<lmgy^n0X+hI3W!(3{R;-X0uT!RFfs872EGdh`_BRf-vPi1>%s=SPYDKu1Ga(Z)jYuF|0*UH12Y~109zgb<v=1Mq+~1U0&gD!2>}1e2MpvP=>+P5<Ddmd0RRL5{{jJZ4hHxP2LHtZ28aU&h6KL`eFn}81{4G0{{aS?3kHS*2LH$b2J{LB<qCNj*?^>h4FLcKOCd`1U<34HDfD4i!3|e{>H|X}13)_W!YcqQ+V{dF{URg?{Ujp?-u)vD3jhiG0T&VdBe6g`BqIe70Q&$4hyfP{-vS0J<OkM7zk@&w)<o1J|IG{rNe1i#27izW29pg2$`;`L2GHXz2Ga-zkpBw?mI^-|At3(_A2>NhDljYm005Q{HUKyPe;k+=1|I_s=K}v16eR%wS2`EpB|Zu>H)Ww=K)(Y35JnR~zyL7$7}bFqq!C^gB{bgC;x`Z>8+oEB5BhN+9LxbM05=OP?*KXgH!mV74+-x81sDK#f+`UUzW{*{M?f(gA|L-S4FE|jC?-k$3Tc2W06YsW0RJ)oJOnKj4*>ruMH2u3M>;V7O$8SKGcpzc|MLGlX&pc)1@9yP2NC{Y5CA-T8xzIAFccC11>pS@0Du-100<cZ_ajO<<YONII9T5|G$9)o%785qzZL*nIW<0ZKrLSYIv*Y~4Z=DUVE-2YI)M;HK``$VNFpQ@U`se3{|!V10{{RO1OABOItKa#2FeM?1|bJWO7#F;;vFCF9t|HkUZVm4b^jFxjs*sV2L}JK3I?+S2L1{62KWLsWO)X#1^kL6T7m<bnVFfH|CzZz2Ezpgf&T>t=K}_z3<lrs3<fqo_TdX4+`A^}VjlwoD#0%R?<)fgAEKfk0|nmz3oQUP0xUNG*+5}{z5o^nVt@(&|2`KGBMAT#JKrKA6FMNjfD{1tCjcK`Ar=b&EPnmsAOsBn4G*rQa{vHlNe6Bp03UoHzUF`d4G;hfFX0!z6(<q^6F*wOFYf>}05JnoEdVz<13(q~fFlVM%E1=^-UWaO4G9|pfDsbC76O1E00|5M$Q}OxGb|DS`Tsn(Gb{r?K>!Kp0T%v`#PkOSqzVSI{|N@}1_quC27eL;-2n!>1M1|Sxd^Zd2E{JL)51C|Ou}!X3nO<S1mpra!1l_Z0|0ge2wn^)-7CAGIRGtmA|3{GbR*CpFm^@*3nmBx_a+JfTO%b23jj}KKOYVUflwnd+Q9e>$a-N6zzqN&A0=+?z$*YPfT0T^5aNF!1pxpF4F&{Z{@Nf705CNnC>Q%15GG*<4*(ky{s90Y1`z-YGyuOV04@UzA_GDq-v$o=2NYqT69D%w8x{p(6#zdI?;8vi83rK{5ES_l_@P<h3IYQFb$uX*B+LQ^@eEVs|H}mi#R>+`3;zb11qQtb2Ce-8p5%cF29yW}|CkI0{{#jL2Jh7c29%0`1_sFg0tWU11|J4x`38<dkcc@LAucI?DuDnr0RRpr<l(0m5+kAjPo@@!;RF8+B#sd(0385tJP;uk{30U>Szz@kSzs}u0SyNL4equ97Zxa2AV4D|^!|aOU=CHm7ZxcEe*g#&0vSd*C_w))05mf!902-j|2!okC0O7oJ%+&VBpMwRfP*anH1`TSI)Vcs05k{X5{Ez$0N^Ho1Skx@698`$CMhQ&5&sb!6#xeq06zZ_5*!x*8yW!r0TB}%82|?y{sJHr92)=|9spkf4IKay5MwQ};Ppil03Zaw7#tq}{}VzZBL)2b0C^8of$wFd2nHeVUX1!9>A;Z$`d<H|Tfz(I;Z5(No1!a{VmbvLApnzup@8zEKi~w}1nMIG4g3}c)CvaL3I7JX2nN3e27>ni1`y7~nhFMm{R;HTssjdU2I0R4280L(okc(h`v%eZ-~?d<6CbXaq8|eR!ec8D0Lt$uGBOVW!4VA+`vCyvfdD)M01e$IK>{HJ1@_@475ga}MIato6$&W*Is*bG3IzaUL4P3)3oigl07Rl|06av%C;I{+1e_qPIn&@NC!44+o1qrp4FEC+5d7dK3U3bp0}~9RCkqLH|3e}T2o3=oMEyDRfk+(%00~8ZE)O9d1ttKaq5ok)3jhv86F!e3BLyR(LJh-k!Xf(v5fp?R02%-v{{=t*Gb<zj0Qv+V4AS5W052vR-vTur1px=5Iso%37OlbI-~bIJ8ecU%7!NN1pdA3B{T=~g8xJoNIU;`}CKduT9tI!5+5tf}0Y(Ei0-zoWH2?=-7X>CW9%{e_fc}4kD-${)BnKAm9N-@V6&&CnmJI(s06PE}Gb`u+|HA(}Di$*<-wXie|2zf6DpyZ76C^$b;V^&|vH|`?AqxNs1$6=j|L6(^egp#x9{x087Z4!<08be2B^WOdufPESb^iti<^~3D28J&P2K5XDA`npk)kXq-Aq3S#l;8tWEx`)FJmU2uQ)K`PKmrEO2=@lx2oGKL0S1hr2M=H92ok0bRt8*zjQ<D*(gg<i2nM&+3=Np&4JaC-BA*5W00#z108~d8zL|l620TC}MB*L&0BpcBD=Gj70KGf_U;+Sj1l6RqFA4^@0(-m&v9PcrcN7B)Xr~_>B-jHlm=gmZXJHKzpc29V7Z4%^07)Jv_ZK<}1OhD!E&yLK04*B`$KW5=p!+E{qM%1BAwC8F766zO1RoG0_Z9#KE};$v?*{({<N^lW2?qNA2?o{%2J8w3{kI?h0|w0k2JZg|27v|!*aimwWCr^PB?Ai~_<6$BArD~$AOr&d#~&Rd4gz~YE8!LedjKltVHO7fD_WraB)I`$JqZ8`KtGW(3=|F;2#RIk_6UFr0N#QP5e)$P1*{uOgh&_x00ezN9pMoU5(5ANtF&%_0-y^op#TLMK`*|S1pWyI_yXPp#s3HfR0i=12I73!V3~jm12Z!-06_o4KL)Q02J`~|2Im6?p$rE1{{;sB0|tr;2K)I4o8-C-2G{}r2E_{o;0Fege&Ik02CWAM^5w<<nF9vY1P0Ru_Xfuc=7jA52KfI32EPUd#{mZK@COFU>i_`;#K!`p0bL+vDJH`&0PiaU4IgHwDgZOl0Hk3}0Vx10DFGJ{?;{5Q6X+%(03Uk*A1Z+s2>>jWA$}+V4GjPW6FQZE{{#RB4*)(54*viQ8xa5j7Zv{}5C9WDBP0v|D*!(LF)9}Ye+>Ww3?>H?q5|&{00$LX03`_&>a(FSs=ybQ;1&Qd|0Wy)I35N86V*Qo02~Gj83qCv0Qw35GYSDSEEWLpu!`UZCzxOdF&i6EASG)F8Vyf54O1H(1_JdQ1_d7)z#ae$2iGA0J{rIv8pAIDw>JPW8Yvqi48kJc01GhyIT|K0CjT7*Gad&46F~kNA}SaK4gd!w>LlPK3IHbx0ww?m-wpy8L^;d=HvsiA3Q8#oLMQ+WFuwrt|1k$E2H+~&01YeR7APy=KqFZsnBWHk2Q3PqEDEnC5uq{%E8`KNH4&=d;L-}UDR{sK2{stV8!vwV0Szty4F?z^eJB_p4+0rQIe*~SF#t0Z#125h7b(&dz(Ewl3IQ__Br+!d9s)NW2mup8{vze8{{RaB0|)-Vz|jZ>`w0ZfrzkNh^{2$41GQrg{|5d71Z6obGRH3f0Hs0sq66jw1OJ+tnVFfHxj+8~^$G^Q3j}iiA^`v}8wUdbg+9(80(D{u1Owv<Ar{J4fC2;p0R$chDZK;72EzdnW!9k)YXSyOqXPzK6?ea%1izpDzmEk5sRah=3MU4c3yDLx;2_Fjo&fkgz#QP^1uy_B2L=9b00aOkCKduTi5~6+0*3?rp#tEk;3Mt?Ks6o$@?``71OEecBnH_C2AqEe2Ga@#_Xm*V|E2^6lK}?V0sjWv1O~bS26q131b_+#x&#J_zYGT80|uCxzy!Yrhz16a3l&7JzX=AX3kJ-jpaTB}>jMU#3kHP$2nOZ@28jv=|MCU~t_B8>19@Q4pctYb0|5a2!3xj-2G9c``az9ARw0)n{J=rK!2})!2>=NH2?7&8I14HO=Pv*)M8KCK9|a5j0B0d7044w}CD$GY4j`Zn)_@QI-vJg604@Y$2n+uJ6Fnj#6FeaACKW6j?m-6<0RKK=L=gZINE6>eA|wYCc;FKN-ws|9EintiGYi)(02BzI7J(rP75)q&FaSjWGXo6QBL^6l;3IJ08yfC};35VYc;EmCj{grQ03HB33OaQ&g5Vnl;UESTp5VPC1;Qi<7XSsqBi{!Z00$jZ01y;O92VgT=?9a*M8F;i<o_lB9RNBrE)35A<^Mbi5(VNT2mc-b8zBGz5fF0}APNnc0wM+?3Iw0j{~Q216H}fcBl8C$=VA#UBmf1=|Nj6C00IDY7bZ|g*#-LnJOko8wnd@;^Z^E-2nLr2{|40v2J{LB<@pN!;8zP2Bm)2%<uzGh4Ot*pVG$1#woxDpBU|Dl2SXqS-Ydce00#+r01p$j2!vt;13?E1$Uq|B1_}Th4Idy66HN>QM;i|YqO)KT2BMh|2B_9SA_mq&4Zsw402>$E;1D4eVMF^701hAkbqWTI?+XU-1M!6U0tWNg4EsbGLK6cE9_|+81_uPm01zPqzW@jb0unx^qbz<|Aq@op2O9_rf%PKq06M0nF90kXtqKC72>|Uv9FSrJ0HMG"),b)end,function(k)return function(_,g,q,d,l,i,e)local o,m,c,a,j,n,b a=k.Xb[0x71ae]or k:ac(0xde5e,0x71ae)repeat if a<0b10110011 then n=e return m,j,o,n else c,j,m=q[0b1001],0b101011,q[0b1101]b=m-j d[b]=c j,m=0b101110,q[0x1e]m,b=q[0b110],m-j j=d[b]a,d[m]=k.Xb[-0x3bd2]or k:cc(2529934267,0x5bdfde4,0x35734bc,-0x3bd2),j o,j,m=nil,_,nil end until false end end,function(b,d)return function()local _ _=b:A{d[0b1001],d[0b100],d[0b10],d[0b111],d[0b1000],d[0b1011],d[0b110],d[0b1010],d[1],d[0b11],d[0b101]}return _ end end,function(k,f)return function(_)local c,e,i,g,a,h,d,l a=0b10011011 repeat if a<=0xad then if a>=0x9b then if a<=0b10011011 then d,h=0b101,#_ h,g=0,h%d a=g>h and 0xad or 0b11110101 else h,l="~",0b101 a,d,h,l=a+0x48,h,h.rep,l-g h=h(d,l)_=_..h end elseif a<=0b1000011 then h,d=h.sub,h h=k.h(h(d,l,i))return k.i(h)else a,i=0b1000011,-1 end elseif a>0b11110101 then a=i and 0x43 or 0b1111001 elseif a<=0xcf then c=0b101 e=c-g i,a,e=-e,a+0b101011,1 i=i-e else l,d,i,h=".....",_,k:s{f[0b100],f[0b10],f[0b11]},f[1][1][f[1][0b11]]h=h(d,l,i)l,i=1,0 i=g>i a=i and 0xcf or a+0b101 end until false end end,function(k)return function(_,r,q,d,l,i,e)local n,j,m,o,a,b,c,h a=k.dc[0x283e]or k:hc(0b1101,0b11000111,0x283e)repeat if a<0xd4 then n,h,o=nil,e,_ return j,o,n,h else m,b=0b10110,q[0b11110]o,c,j=0b11011,b-m,q[0b110]a,m=k.Xb[-0x7e77]or k:bc(0b100101,0x3ac5d8f,0x701222e2,-0x7e77),j-o b,h,m,n=d[m],0b1000,d[c],q[0b1101]o=n-h j=d[o]j[b]=m j=nil end until false end end,function(a,b,c,d)a.dc[d]=a.a(a.a(b,0xffff),a.a(b,0xffff))*a.b(a.a(0xffff,b),a.a(0xffff,b))+a.a(a.a(0xffff,b),a.d(a.a(0xffff,b)))*a.a(a.a(b,0xffff),a.d(a.a(b,0xffff)))-a.a(0xffff,b)*a.a(b,0xffff)+(b+a.b(a.a(c,4294967295),a.d(4294967295))+a.a(a.d(c),a.b(b,b))+-a.b(a.a(4294967295,b),a.a(c,4294967295))+c)return a.dc[d]end,function(k)return function(_,g,q,d,l,i,e)local m,j,o,c,n,b j,m,c=0b10100,q[0b1101],q[0b1001]b=m-j d[b]=c j,o,b=q[0b110],0x19,q[0b10000]m=j-o d[m]=b o,m,j,n=nil,nil,_,e return m,j,o,n end end,function(k)return function(_,g,p,d,l,i,e)local m,o,b,c,j m,b=0x1c,p[0x14]c=b-m _,b=_+c,nil m,o,j=_,e,nil return b,m,j,o end end,function(k,f)return function(_,r,q,d,C,i,A)local x,h,s,n,e,u,t,b,p,B,g,j,w,m,z,v,a,c,y a=k.Xb[0x62a0]or k:ac(0xde7e,0x62a0)repeat if a<0b10100110 then if a>=0b1110110 then if a>0b10010001 then if a>0x93 then p,e,a,m,w,y=f[1][1][f[1][0b11]],n,k.Xb[0x742]or k:_c(0x22,0x963c,0x8d,0x742),1,f[0b10][1][f[0b10][0b11]],f[0b11][1][f[0b11][0b11]]m=t+m else u,b=0b111101,q[0b1101]b,B,u,c=q[0b1001],1,i[0b11001],b-u h,n,j=0,{},_-B n[0b1101]=h h=0b10 a,n[0b11000]=k.Xb[-0x6280]or k:_c(0b1000001,0x969d,0b1011111,-0x6280),h B=n u[j]=B end elseif a<=0x8a then if a<=0x76 then a=s~=s and(k.Xb[-0x130c]or k:bc(0x35,0x1fdf12b,0x20d12e4,-0x130c))or(k.Xb[-0x38db]or k:bc(0b100001,0x6e204c9,0x41140f4,-0x38db))else a=t<g and(k.Xb[-0x5fdd]or k:bc(3758671583,1,0xcf539c9,-0x5fdd))or(k.Xb[0x278e]or k:bc(1,2461977003,0xc41146b,0x278e))end else a=t>g and(k.Xb[-0x5fdd]or k:cc(0x57471cf,0x6b70cab7,0x5e91616c,-0x5fdd))or a+0x50 end elseif a<0x23 then if a<=0b111 then a=s>0 and(k.Xb[-0x33f4]or k:_c(0b11000,0x968c,0b101,-0x33f4))or 0x33a/a else a=t>g and a+0xac or a+0b1011001 end elseif a<0b101011 then p=p(k.i(y))a,h=0b11001001-a,h..p elseif a>0b101011 then n,h=_+c,1 B=n-h j=u[B]h,t,n="",0,j[0b1001]y,p=1,#n g,s=p-y,y a=g~=g and 0x4a97/a or 0x299/a else a=s~=s and a+0x9e or 0x1b8c/a end elseif a<0b11001001 then if a<0xbf then if a>0b10100110 then a,y=k.Xb[0x4c8d]or k:cc(2801585275,0x4acffa3c,0x533eab1,0x4c8d),k.h(y(w,k.i(e)))else t=t+s a=s>0 and 0b100110111-a or(k.Xb[0x28f0]or k:ac(0xde0c,0x28f0))end elseif a<0b11000000 then w=w(e,m)e,v,z,m=f[0b10][1][f[0b10][0b11]],#b,#b,b x=t%v a,z=k.Xb[-0x7089]or k:bc(0b101,0x30433d64,0x2089c1,-0x7089),z-x elseif a<=0xc0 then a,e=k.Xb[-0x47e7]or k:ac(0xde21,-0x47e7),k.h(e(m,z))else j[0b1001]=B h,n,t,B=nil,_,A,nil return B,n,h,t end elseif a>0xe0 then if a<=0b11100001 then a=s<=0 and(k.Xb[-0x4fbe]or k:bc(3554231723,1,0x28ace,-0x4fbe))or 0x25cb/a else a=t<g and(k.Xb[-0x5fdd]or k:bc(0x193242cd,1,0x260091db,-0x5fdd))or(k.Xb[0x669d]or k:ac(0xde49,0x669d))end elseif a<0b11001100 then t=h a,B=a+-0b11,t elseif a<=0xcc then a=a+-0x20 else a=s<=0 and(k.Xb[-0x130c]or k:_c(0x80,0x9648,0b100000,-0x130c))or(k.Xb[0x669d]or k:bc(0x182fa3fe,1,3767534756,0x669d))end until false end end,function(k)return function(_,r,q,d,l,i,e)local o,p,n,j,a,h,m,c,b a=k.Xb[-0x29de]or k:_c(0,0x968d,0b100,-0x29de)repeat if a<=0b101 then b,m=q[0x1e],0x17 c,o,j=b-m,0b1111,q[0b110]m=j-o n,a,h,m,b=q[0b1101],k.Xb[0x7a29]or k:cc(0x2676bedc,0x3de1d077,0x2a002a2,0x7a29),0b111010,d[c],d[m]o=n-h j=d[o]j[b]=m o=q[0b101]else n=0b111111 n,h,j=q[0b1000],0b100001,o-n o,n=n-h,d[j]d[o]=n p,h,o,n=e,nil,nil,_ return o,n,h,p end until false end end,function(k)return function(_,g,q,d,l,i,e)local b,c,j,o,n,m,a a=k.Xb[0x48d]or k:cc(2231481965,0x5d8d9a24,0xa8e89a0,0x48d)repeat if a<=0b1100 then b,m=q[0b110],1 c,m,j=b-m,q[0b1101],0b110010 b,m=m-j,d[c]d[b]=m j,m=0b10000,q[0b1000]a,o,j,b=k.Xb[0x7a29]or k:cc(2700344190,0x86b6956,0x4da07c40,0x7a29),0x3d,q[0b11110],m-j m=j-o else j=d[b]d[m]=j n,j,o,m=e,_,nil,nil return m,j,o,n end until false end end,function(k)return function(_,r,q,d,l,i,v)local a,u,c,j,o,b,t,s,n,g,h,p a=k.Xb[-0x29de]or k:cc(0x1a36657d,0x75d3063b,0x6ef41616,-0x29de)repeat if a>=0b1101010 then if a<=0b1101010 then p=v return t,g,s,p else n=0x3e t,g,j,n=q[0b101],0x3e,o-n,i[0b11101]h=t-g o=n[h]h,n=o[0b11],o[1]t=n[h]a,d[j]=a+-0x7f,t s,t,g=nil,nil,_ end else b,u=q[0x1e],0x37 c,j,u=b-u,0b101010,q[0b1101]j,a,b,o=q[0b110],k.Xb[0x705]or k:bc(1,0x5aa3f2eb,2772697597,0x705),u-j,0x3a u=j-o o,n=d[u],d[c]j=o[n]d[b]=j o=q[0b1000]end until false end end,function(k)return function(_,r,q,d,l,i,e)local a,g,m,h,o,j,n,t,b,c a=k.Xb[0x58a]or k:_c(0x80,0x960c,0x90,0x58a)repeat if a>0x90 then if a>0b10011101 then o,n=b(m,j)j=o a=j==nil and a+-0xba or(k.Xb[-0x416b]or k:ac(0xde70,-0x416b))else h=n[0b11]a=h>=c and a+-0b10001111 or 0x7523/a end elseif a<0b1110 then b,j,m,o=nil,nil,_,e return b,m,j,o elseif a>0b1110 then b,m=q[0b1101],0b10001 j,b,c,m=nil,r,b-m,nil b,m,j=k.g(b,m,j)o,n=b(m,j)j=o a=j==nil and(k.Xb[-0x29de]or k:bc(0x4a0d2087,1,2240863301,-0x29de))or(k.Xb[-0x416b]or k:_c(0b101,0x968d,0b10011000,-0x416b))else g,t=n[0b11],n[1]h,t=t[g],nil r[o]=t n[0b10]=h t=0b10 n[0b11]=t a,n[1]=0xa72/a,n end until false end end,{},function(k)return function(_,r,q,d,l,i,e)local n,m,h,g,t,s,c,o,b,a,j a=k.Xb[-0x18d0]or k:cc(0x63b054ff,0x7a08deac,0x15fa6d7f,-0x18d0)repeat if a<=0b11001011 then if a<=0b10011101 then if a>0b10010011 then o,n=q[0b110],0x2d j=o-n a,o,n,j,m,h=k.Xb[-0x2ed4]or k:ac(0xde26,-0x2ed4),q[0b1001],q[0b10000],k.v,d[j],k.y t=m elseif a>0x42 then d[c]=b a=g<s and(k.Xb[-0x18d0]or k:ac(0xde08,-0x18d0))or 0x25e6/a else m,n,j,o=nil,e,_,nil return m,j,o,n end else a,h=k.Xb[-0x47ba]or k:ac(0xde3a,-0x47ba),k.h(h(t))end elseif a<=0b11010111 then j=j(o,n,k.i(h))a,q[0x1e]=0x376e/a,j d[c]=j else s,m,b,g=0x57,0b1100,q[0b1101],0x72 m,b,c=0,q[0x1e],b-m a=b~=m and(k.Xb[0x62a0]or k:_c(0,0x969c,0b10010011,0x62a0))or(k.Xb[-0x416b]or k:_c(0b1100,0x9680,0b10011001,-0x416b))end until false end end,function(k)return function(_,r,q,d,l,i,v)local g,p,a,n,j,c,o,h,u,s,b,t a=k.Xb[0x63b9]or k:_c(1,0x968c,0x43,0x63b9)while true do if a<0b1000011 then t=0b1110 g,n,t=0b1101,h-t,q[0b11110]p,s,h=d[n],d[o],t-g g=s==p t=not g d[h]=t h,s,g,t=nil,v,nil,_ return h,t,g,s else o,c,n,u=q[0b110],q[0b1101],0b11,i[0b11101]j=o-n b=u[j]j,u=b[0b11],b[1]a,o=k.dc[0x6ef4]or k:hc(0x29,0b11,0x6ef4),u[j]d[c]=o n,h=q[0b1000],0x3b o,h=n-h,q[0b101]end end end end,getfenv(),function(k)return function(_,r,q,d,l,i,e)local m,o,c,t,a,j,h,g,n,b a=k.Xb[-0x2167]or k:bc(3378078581,1,0x22a41473,-0x2167)while true do if a<0b1110001 then t=0x1f h,n=d[o],h-t d[n]=h t,g,h,n=nil,e,_,nil return n,h,t,g else n,m,c,o=0b111110,i[0x1d],q[0b1101],q[0b110]j=o-n b=m[j]m,j=b[1],b[0b11]a,o=k.Xb[-0x41a3]or k:_c(0b10000,0x968d,0b11000,-0x41a3),m[j]d[c]=o h,n=0b111000,q[0b1000]h,o=q[0b11110],n-h end end end end,function(b)local d,_,g,a,h a=0xed repeat if a>=0b11101101 then d=string g,d,_=d.byte,bit32,d.char h=d.bxor _={[0b11]=0b10,[0b10]=_}_[1]=_ g={[0b11]=0b10,[0b10]=g}a,g[1]=0b11001000,g h={[0b11]=0b10,[0b10]=h}h[1]=h d=b:n{_,g,h}else return d end until false end,bit32.bnot,function(k)return function(_,g,p,d,l,i,e)local b,o,c,m,j b,m=p[0b1101],0b10 c,o,j=b-m,0b1100,p[0b110]j,m=1,j-o b=m==j d[c]=b m,j,b,o=_,nil,nil,e return b,m,j,o end end,function(k)return function(_,g,q,d,l,i,e)local j,b,o,n,a,c,m a=k.Xb[-0x78b3]or k:ac(0xde59,-0x78b3)repeat if a<0b10110100 then m,o,j,n=nil,nil,_,e return m,j,o,n else m,b=0b1000,q[0b10011]m,j,c=q[0b1101],0b101000,b-m b=m-j d[b]=c j,a,m=0b100,k.Xb[-0x756d]or k:_c(0b10000,0x968c,0b10110010,-0x756d),q[0b100]b,o,j=m-j,0x3a,q[0b110]m=j-o d[m]=b end until false end end,function(k)return function(_,r,q,d,l,i,e)local b,o,j,c,n,m,a,p,h a=k.Xb[-0x7d3]or k:ac(0xdea5,-0x7d3)while true do if a<=0b1001000 then b,m=q[0b110],0b11100 j,m,c=0x1d,q[0b1101],b-m m,b=d[c],m-j a,d[b]=k.Xb[0x7657]or k:_c(0xc0,0x964c,0x52,0x7657),m m,j=q[0b101],0b100111 n,o,b=0x28,q[0b1000],m-j j=o-n else j,m,h,p=d[b],d[j],q[0x1e],0b1011 n=h-p o=d[n]o[m]=j n,h,p,o=_,nil,e,nil return o,n,h,p end end end end,function(k)return function(_,g,q,d,l,i,e)local j,c,b,o,n,m,a a=k.dc[-0x68c8]or k:hc(0b10100010,0b1111,-0x68c8)while true do if a<0b10110001 then m=j-o d[m]=b j,n,m,o=_,e,nil,nil return m,j,o,n else m,b=0b100110,q[0b110]j,c,m=0b101011,b-m,q[0b1101]a,j,b=k.Xb[-0x5f2e]or k:bc(1,0x3b754386,2155907116,-0x5f2e),d[c],m-j m=#j d[b]=m m,j=q[0x13],0b101011 j,o,b=q[0x1e],0x3f,m-j end end end end,function(k)return function(_,r,q,d,C,i,A)local m,t,z,w,h,y,x,c,B,a,v,b,p,u,j,s,n,o,e,g a=k.Xb[-0x4dbe]or k:_c(0b1000100,0x9658,0b10011110,-0x4dbe)while true do if a<=0x53 then if a<=0b111111 then if a<=0b110001 then if a<=0b101100 then if a<=0x24 then a,p=k.Xb[0x5c62]or k:cc(0x58a56d37,0xc2b650a,0x15ee89b9,0x5c62),k.h(p(k.i(y)))else a,y,w=a+0b1010110,B+p,1 A=y-w end else s=s(k.i(p))p,y=s.n,0 a=h~=y and(k.Xb[-0x4a9a]or k:bc(0x66247ff7,1,0x18c0005b,-0x4a9a))or(k.Xb[-0x72bd]or k:cc(0x366850ac,0x87029e,0x835d9,-0x72bd))end else s,g=i[0x12],d[B]m,w,p,a,y=1,d,g,k.dc[-0x6e6]or k:fc(3086966367,3304646627,2230863258,-0x6e6),i[0x1a]m,e=B+t,B+m end elseif a>0b1000101 then y=1 a,p=k.dc[0xccd]or k:fc(0x5ffff6ff,3741135834,0x5efd3258,0xccd),h-y else t,v,h,B,o=0b11110,0x12,q[0b1000],n-h,0xb9 n,t,g=h-t,q[0b101],0b1100 h,g=t-g,1 g,t=0,n-g a=n==g and 0xd3-a or(k.Xb[-0x5c6d]or k:ac(0xded2,-0x5c6d))end elseif a>0xa9 then if a<=0xde then u,b=0b11101,q[0b1101]c,u,B,n=b-u,i[0x1d],q[0b110],0x37 j=B-n b=u[j]u,j=b[1],b[0b11]B=u[j]d[c]=B a,h,n=k.Xb[-0x5f2b]or k:ac(0xdea8,-0x5f2b),0b11100,q[0b11110]else y(w,e,m,z,x)y,m,w,e=nil,A,_,nil return y,w,e,m end elseif a>=0b10001110 then if a<=0x8e then t=A-B a=v<=o and 0x22f2/a or(k.dc[-0x74c]or k:fc(4286578687,3709598671,3709598588,-0x74c))else a,y=a+-0b10000101,k.h(y(w,e,m))end else y,a,z,m,x,w,e=i[0x17],k.Xb[-0x48f2]or k:ac(0xde1d,-0x48f2),B,p,d,s,1 end end end end,function(k)return function(_,r,q,d,l,i,e)local b,c,h,g,m,j,o,n,t,a a=k.Xb[0x58a]or k:ac(0xde7d,0x58a)while true do if a<0b10010000 then o,h,t=n-h,q[0b11110],0x37 n=h-t d[n]=o t,g,h,n=nil,e,_,nil return n,h,t,g else b,m=q[0b1101],0b110001 m,n,o,c=i[0b11101],0b101100,q[0b110],b-m j=o-n a,b=k.Xb[0x60e7]or k:bc(0x302879df,1,0x9908659,0x60e7),m[j]m,j=b[1],b[0b11]o=m[j]d[c]=o n,h=q[0x13],0b101111 end end end end,function(k)return function(_,r,q,d,l,i,A)local b,o,n,y,s,c,j,h,g,w,a,t,p,e,u,m,x a=k.Xb[-0x57f6]or k:cc(2773640703,0xd0a0443,0x42f92edd,-0x57f6)repeat if a>0x6a then if a>0xe5 then if a<=0xea then a,t=k.Xb[-0x65b]or k:ac(0xdec9,-0x65b),1 h=u-t else n,o=i[0b10010],d[c]p,h,g,a,t=1,o,d,0xc2b1/a,i[0x1a]s,p=c+p,c+j end elseif a<0b11000101 then if a<=0x87 then a,y,p=0x2b3e/a,1,A-t s=p+y else g,a,t=1,k.Xb[-0x65b]or k:cc(0x2b77616c,0x53900710,0x3c779dcd,-0x65b),c+h A=t-g end elseif a>0b11000101 then p=1 s=g-p a=x<=p and 0x78c3/a or 0x137-a else a,t=k.Xb[0x24d4]or k:ac(0xdeec,0x24d4),k.h(t(g,s,p))end elseif a>=0b1010010 then if a<=0b1100110 then if a<=0b1100010 then if a<=0x52 then m,w,p,e,y=s,t,true,A,_ return p,y,w,e,m else x,p=0b1100010,0 a=g==p and 0x33ae/a or a+0b10000011 end else b,u=q[0b1101],0b10111 j,c,u=0b1110,b-u,q[0b110]o,b,j=0b100100,u-j,q[0x1e]o,u=1,j-o j,o=b-o,0 a=b==o and(k.Xb[-0x492d]or k:_c(0b10,0x96cf,0b1000111,-0x492d))or(k.Xb[-0x2665]or k:cc(2269277439,0x1012d475,0x57f6593e,-0x2665))end else n=n(k.i(h))h,t=n.n,0 a=u~=t and(k.Xb[-0x40ca]or k:_c(0b10100000,0x96a6,0b1000000,-0x40ca))or 0b11111010-a end elseif a<=0b100100 then if a<0b10011 then a,h=k.Xb[-0xe2d]or k:_c(0x20,0x968e,0b1001000,-0xe2d),k.h(h(k.i(t)))elseif a>0b10011 then g,s,w,y,a,p,t=n,1,d,c,0x2ac/a,h,i[0x17]else t(g,s,p,y,w)g,s=q[0b1000],0b101110 t,p,s=g-s,0b10111,q[0b101]a,s,g=k.Xb[0x4fdc]or k:ac(0xde8f,0x4fdc),nil,s-p end else a,j=a+0b10110110,A-c end until false end end,function(k)return function(_,r,q,d,l,i,e)local h,o,b,c,m,j,a,n a=k.Xb[-0x2bb2]or k:cc(0x55dc0ffb,0x5b9ea88,0x268c9b9,-0x2bb2)while true do if a>=0xfb then o,j,c=0b10111,q[0b110],q[0b1001]m=j-o b,o,n=d[m],q[0b1101],0b111 j=o-n m=d[j]m[c]=b a,j,o=k.Xb[-0x64e7]or k:ac(0xde58,-0x64e7),q[0b11110],0b11110 m,j=j-o,nil else d[m]=j n,h,o,j=nil,e,_,nil return j,o,n,h end end end end,function(k,f)return function(_,r,q,d,C,i,A)local c,h,y,j,b,p,o,s,l,D,x,B,a,m,w,t,n,z,v,e,u a=k.Xb[0x4c99]or k:bc(0b100110,0x89dac9,3791750879,0x4c99)repeat if a>=0x75 then if a>0b11000101 then if a<0b11100000 then if a<0xd4 then if a<=0xc8 then p,e=f[0b10][1][f[0b10][0b11]],0x11 m,a,w,e=D,k.Xb[-0xeb6]or k:_c(0b100,0x9608,0b100,-0xeb6),B*e,f[0b101][1][f[0b101][0b11]]else D=n(h,t)t=D a=t==nil and 0x5727/a or 0b110010001-a end elseif a<=0b11010110 then if a<=0xd4 then h=n a=h and a+-0xb5 or(k.Xb[0x692c]or k:ac(0xde37,0x692c))else u,a,b=0x32,k.Xb[0x278e]or k:ac(0xdec6,0x278e),q[0b1101]c,j=b-u,0b10 u=c+j j,b=f[1][1][f[1][0b11]],d[u]B=b end else v=0b10010110 a=h and 0xdc-a or 0x90c4/a end elseif a>0xf0 then if a<=0xfd then a,y,m=k.Xb[-0x35f8]or k:bc(0x6930bffd,1,0x168d406e,-0x35f8),f[0b10][1][f[0b10][0b11]],0x11 e,z,m=n*m,s,f[0b101][1][f[0b101][0b11]]else a,n=k.Xb[0x2fad]or k:_c(0x44,0x96cc,0b10000001,0x2fad),1 B=c+n n,j=f[1][1][f[1][0b11]],d[B]h=j end elseif a>0xef then n=not B a=n and a+-0xdf or(k.Xb[0x1c33]or k:bc(0x2b,0x488cc7c,0x3104a3fd,0x1c33))elseif a>0xe0 then j=j(B)d[c]=j u=j a=o<l and 0b111001111-a or a+0x10 else o,u,l,v,B=0b11010111,d[c],0b10111110,0x7d,f[1][1][f[1][0b11]]a,n=k.Xb[-0x7498]or k:bc(1,3657943543,0x2500168b,-0x7498),u end elseif a<0b10100001 then if a>0b10000011 then if a>0x84 then j=3018945800 a=u~=j and(k.Xb[0x7cdc]or k:bc(1,3863706623,0x193404a1,0x7cdc))or 0x175-a else a,e=k.Xb[-0x6de2]or k:ac(0xdedb,-0x6de2),e(m)y,w=w+e,4294967295 end elseif a<=0x7c then if a>0x7a then t,D,s=t(D,s)t,D,s=k.g(t,D,s)p=t(D,s)s=p a=s==nil and 0xf1-a or(k.Xb[-0x1771]or k:ac(0xdea9,-0x1771))elseif a>0b1110101 then a,n=k.Xb[0b110010001]or k:_c(0,0x9685,0xa8,0b110010001),u<=j else t=h a,B=0b10100010-a,t end else a,B=0x9b-a,B(n)D,h,t,n=".",f[0b100][1][f[0b100][0b11]],B,0x1003f end elseif a<0xaa then if a<0b10100100 then j,a,u=b,k.Xb[-0x6cb5]or k:bc(4195493351,1,0x42980d2,-0x6cb5),f[0b11][1][f[0b11][0b11]]elseif a<=0xa4 then a=k.Xb[0x48d]or k:cc(2414702446,0x1ea1b994,0x3170ac3f,0x48d)else a=n and 0x17d-a or(k.Xb[-0x48f2]or k:bc(2713308407,1,0x1c4610f0,-0x48f2))end elseif a>=0b11000010 then if a<=0b11000010 then u=u(j)B=0b10 a,j=k.Xb[-0x38db]or k:ac(0xde0d,-0x38db),c+B d[j]=u b=u else a,n=k.Xb[0x4dbb]or k:_c(0b1001000,0x9688,0x78,0x4dbb),n(h)t,D,s,h=f[0b100][1][f[0b100][0b11]],n,".",0x1003f end else t,D=q[0x16],0x2b h=t-D a=v>=D and(k.Xb[0x3c60]or k:_c(0,0x968e,0b10,0x3c60))or(k.Xb[0x7cdc]or k:cc(0x3a521ee7,0x358d4998,0xffa9d4f,0x7cdc))end elseif a<0b110111 then if a>0b11000 then if a<=0x2d then if a<0x2b then D,t=0x2b,q[0b1011]a,h=k.Xb[0x692c]or k:_c(0b10000,0x9604,0b1011010,0x692c),t-D elseif a<=0x2b then a,j=0x1b8c/a,j(B)t,h,n,B=".",j,f[0b100][1][f[0b100][0b11]],0x1003f else n=3018945800 a=B~=n and a+0x44 or(k.Xb[0x1414]or k:cc(0x1d573c6f,0x2d13798e,0x52ed2f8a,0x1414))end elseif a>0x31 then p=p(y,w)a,B=k.Xb[-0x5fdd]or k:_c(0,0x960c,0b11001001,-0x5fdd),p else h=n a,j=k.Xb[-0x5f2e]or k:_c(0b100,0x968c,0b100,-0x5f2e),h end elseif a<0b10001 then if a>=0b100 then if a<=0b100 then B=3018945800 a=j~=B and a+0x3c or a+0xfb else n,h,t=n(h,t)n,h,t=k.g(n,h,t)D=n(h,t)t=D a=t==nil and(k.Xb[-0x4680]or k:_c(0x45,0x96c4,0b1100010,-0x4680))or 0b11010100-a end else h,_=nil,_+h D,s,t=nil,A,_ return h,t,D,s end elseif a>=0x14 then if a<=0x14 then w=w(e,m)a,h=k.Xb[-0x5cd7]or k:_c(0x10,0x969c,0x37,-0x5cd7),w else h,t,D=h(t,D)h,t,D=k.g(h,t,D)s=h(t,D)D=s a=D==nil and a+0b11001 or(k.Xb[-0x2665]or k:ac(0xde10,-0x2665))end else a,n=0b11100101-a,j<=u end elseif a>=0b1001110 then if a<0b1101111 then if a<=0x57 then if a<=0x4e then n=0 B=b>n n=B a=n and(k.Xb[0x52a3]or k:_c(0,0x96ec,0b111010,0x52a3))or 0xf7-a else s=h(t,D)D=s a=D==nil and 0x10a7/a or 0x55fb/a end else a,m=a+-0x27,m(z)w,e=e+m,4294967295 end elseif a>=0x71 then if a<=0x71 then n,a,B=j,0b11100100-a,f[0b11][1][f[0b11][0b11]]else B=B(n)a,h=0xc1-a,1 n=c+h d[n]=B j=B end else a,n=a+0x26,B u=n end elseif a>0b1000100 then if a>0b1000101 then a,z=0b1011010-a,z(x)e,m=m+z,4294967295 else y=y(w,e)n=y a=v>e and(k.Xb[0x6ec5]or k:_c(0,0x968c,0b1000000,0x6ec5))or 0x9c-a end elseif a<=0b1000000 then if a>0x37 then a,j,B=k.Xb[-0x4bdc]or k:bc(2953199359,1,0xef801ef,-0x4bdc),f[0b11][1][f[0b11][0b11]],u else p=t(D,s)s=p a=s==nil and(k.Xb[0x2521]or k:ac(0xde98,0x2521))or(k.Xb[-0x1771]or k:_c(0b1000000,0x9688,0b100,-0x1771))end else z,w=0b10001,f[0b10][1][f[0b10][0b11]]x,m,a,z=p,h*z,0x1298/a,f[0b101][1][f[0b101][0b11]]end until false end end,function(k)return function(_,r,q,d,l,i,e)local a,o,m,h,c,b,n,j,p a=k.Xb[-0x13a4]or k:cc(0x39efc29e,0x748df524,0xf732461,-0x13a4)while true do if a<=0b1110 then m,b=0b10101,q[0b11110]j,m,c=0b111000,q[0b1101],b-m a,b,o,j=k.Xb[-0x36b6]or k:_c(0b1000001,0x968d,0b1010100,-0x36b6),m-j,0x36,q[0b110]m=j-o o,n=d[m],d[c]j=o[n]d[b]=j o=q[0b101]else n=0x2c j,n,h=o-n,q[0b1000],0b100101 n,o=d[j],n-h d[o]=n p,o,n,h=e,nil,_,nil return o,n,h,p end end end end,function(k,f)return function(_,g,h)local m,l,e,b,i,a,d a=k.Xb[0x58a]or k:ac(0xde7d,0x58a)repeat if a>=0b10010000 then if a<=0x90 then b,m=0b10001011,0b10101001 _={[0b11]=0b10,[0b10]=_}_[1]=_ a,l,e=k.Xb[-0x214b]or k:cc(2312538975,0x3aedf04,0x72fd71,-0x214b),{},{}i=e l[0x15]=i i=0 l[0x1f]=i d=l d={[0b11]=0b10,[0b10]=d}d[1]=d e,i=f[0b1001][1][f[0b1001][0b11]],{}i[0b11100]=e e=_[1][_[0b11]][0b11001]i[0b11001]=e else i[0x12]=e e=f[0b110][1][f[0b110][0b11]]i[0b10111]=e l=i l={[0b11]=0b10,[0b10]=l}l[1]=l i={[0b11]=0b10,[0b10]=i}i[1]=i i[1][i[0b11]]=k:Wb()e=k:Vb{f[0b1010],_,l,f[0b111],i,f[1],f[0b110],d,f[0b101],f[0b11]}return e end else e=_[1][_[0b11]][0b1100]i[0b1100]=e e=f[0b100][1][f[0b100][0b11]]i[0x1a]=e e=f[0b10][1][f[0b10][0b11]]i[0b10]=e e=f[0b111][1][f[0b111][0b11]]i[0b1111]=e e=f[0b1000][1][f[0b1000][0b11]]i[0b11]=e e=_[1][_[0b11]][1]i[1]=e i[0x1d]=g e=f[0b101][1][f[0b101][0b11]]a=b>=m and(k.Xb[0x58a]or k:cc(3600255890,0x3f8a0a4,0x1c0fb762,0x58a))or(k.Xb[-0x64e7]or k:_c(0b10000000,0x968c,0xb5,-0x64e7))end until false end end,function(k,f)return function(...)local o,u,b,s,a,p,j,l,_,g,c,i,d,v,t,q,m,h,r a=k.ic[-0x5767]or k:mc(0x6ba201a1,0x6ba20b48,0b101110,-0x5767)while true do if a>0x89 then if a<0b10111101 then if a<=0b10011101 then a=k.ic[0x4f7d]or k:kc(0b1000000,0b101000,0x4f7d)else i,g,s=1,0xfa,0b1000110 v,l=_.n,q+i v,b,i={},{},v-q c=b v[0b10101]=c v[0b11111]=i b,v,c,j,d=l,f[0b111][1][f[0b111][0b11]],_,l+i,v a=h<t and 0x60e6/a or(k.ic[-0x6f85]or k:lc(0x47dc925d,3621688811,0x67dcfbf5,-0x6f85))end elseif a>0b11001111 then c,v,l,u,i=f[0b1010][1][f[0b1010][0b11]],f[0b110][1][f[0b110][0b11]],f[0b101][1][f[0b101][0b11]],{},d b,a,u=u,a+-0x98,f[1][1][f[1][0b11]]elseif a<=0xbd then d(l,i,v,c,b)d,l=f[0b1000][1][f[0b1000][0b11]],_.n a=q<l and(k.dc[-0x1542]or k:gc(0b10010100,0x1e,-0x1542))or(k.ic[0x33e]or k:jc(2335139802,0x1040d0ef,0x33e))else a,_=k.Xb[0x52a3]or k:cc(2393416059,0x32c437cc,0x1e8b6c78,0x52a3),_(k.i(r))r,q=f[0b100][1][f[0b100][0b11]],f[0b10][1][f[0b10][0b11]]q=q[0b1110]end elseif a<0b1111010 then if a<0x57 then m,a,p,b=0b10011110,k.Xb[0x26c6]or k:_c(0b10100100,0x96ad,0xb9,0x26c6),0b10000001,r elseif a>0b1010111 then l=k.h(l(i,v,c,b,u,j,o))return k.i(l)else c=c(b,u)u,b=r,f[0b11][1][f[0b11][0b11]]o=b j,o=o[0b11010],b o=o[0b11001]a=p<m and(k.ic[0x796a]or k:jc(0x4925b99a,2957116061,0x796a))or 0x29cd/a end elseif a<0b1111100 then if a<=0b1111010 then a,r=a+-0x73,r(q)d=f[0b10][1][f[0b10][0b11]]d,i,l,q=f[0b111][1][f[0b111][0b11]],1,_,d[0b1010]v,c=q,i else t,r,a,h,_=0xb1,k.h(...),k.Xb[0x28f5]or k:bc(3030335711,1,0x420002ef,0x28f5),0b11001011,f[0b1001][1][f[0b1001][0b11]]end elseif a<=0b1111100 then a,o=k.dc[-0x282e]or k:fc(3217029499,0x60da6bfd,0x209a68f0,-0x282e),1 u,o,j=j-o,d[0x15],o else v(c,b,u,j,o)a=g>=s and 0x7fe7/a or(k.dc[0x30b8]or k:hc(0b11,0b100,0x30b8))end end end end,function(k)return function(_,r,q,d,l,i,A)local o,t,u,x,w,n,c,g,h,y,e,z,m,b,p,a,j,s a=k.Xb[0x4fdc]or k:ac(0xde8f,0x4fdc)while true do if a<=0b1100010 then if a>=0b111000 then if a>0x5c then x,u,b=0b1001000,0x12,q[0b1101]j,o,c=q[0b110],u,b-u j,u=1,j-o b,j=u-j,-1 u=b~=j j=not u a=j and(k.Xb[-0x634d]or k:_c(0,0x969e,0b10010110,-0x634d))or(k.Xb[-0x4450]or k:_c(0b100,0x9688,0b11000000,-0x4450))elseif a<0b1001110 then y,p=1,j+s a,A=0x2bf8/a,p-y elseif a>0x4e then x,t=0,0x13 t,n=1,h-t t,h=0,o-t a=o==t and(k.Xb[0x57d0]or k:_c(0,0x968c,0x98,0x57d0))or 0b10101010-a else t,g=d[j],i[0x12]y,p,e,s=d,i[0b11010],1,t a,e,w=0xe52/a,j+h,j+e end elseif a>=0x2f then if a>0x2f then j(o,n,h,t,g)o,n=q[0b11110],0b10 a,h,n,j=0b10010010-a,0x3a,q[0b1000],o-n o,h=n-h,q[0b101]else a,p=0x1afd/a,k.h(p(y,w,e))end elseif a>0b100 then g=g(k.i(s))p,s=0,g.n a=n~=p and 0b11110-a or(k.Xb[-0x7c43]or k:cc(0x5e5649fd,0x18187c1,0x1f382f,-0x7c43))else p=1 s=n-p a=x<p and a+0b11000101 or(k.Xb[-0x5f2e]or k:bc(0x984c65f,1,0x22282984,-0x5f2e))end elseif a<0b10011000 then if a<=0b10010011 then if a>0x86 then a,s=a+-0x79,k.h(s(k.i(p)))else p(y,w,e,m,z)p,y,w,e=nil,_,nil,A return p,y,w,e end else b=l[0x1f]j,o=c+b,1 A=j-o a=x>=o and(k.Xb[-0x4450]or k:ac(0xde29,-0x4450))or 0b11001110-a end elseif a<=0b11000100 then if a>0x98 then h,n,o,g,t,a,j=b,1,l[0b10101],d,c,k.Xb[-0x6de2]or k:_c(0b110100,0x96ba,0b100,-0x6de2),i[0b10111]else a,h=k.Xb[0x1414]or k:bc(1,0x3ad80d4e,0x4127b06e,0x1414),A-j end else a,p,e,z,y,m,w=k.Xb[0x39ad]or k:_c(0x86,0x9608,0b10000110,0x39ad),i[0x17],s,d,g,j,1 end end end end,function(k)return function(_,r,q,d,l,i,e)local m,a,h,t,g,o,j,b,c,n a=k.dc[0x44e4]or k:hc(0x3d,0b1100,0x44e4)while true do if a>0x49 then o=m[0b11]n=j[o]d[b]=n n,t,g,h=nil,nil,e,_ return n,h,t,g else m,b=0b11110,q[0b1101]b,c=nil,b-m d[c]=b m,j=q[0b110],0b100111 j,b,n,h=i[0x1d],m-j,q[0x1e],0x28 a,o=k.Xb[0x94]or k:cc(0x634e7a5e,0x4c663faf,0x4049ae99,0x94),n-h m=j[o]j=m[1]end end end end,function(k)return function(_,g,q,d,l,i,e)local b,o,j,m,c,n,a a=k.Xb[-0x1117]or k:bc(1,0x2cabecbd,0x4114108c,-0x1117)while true do if a<=0b10001100 then a,b=k.Xb[-0x44ce]or k:ac(0xde11,-0x44ce),q[0b110]j,o,c=q[0b11110],0x17,d[b]m=j-o j,o,b=q[0b1101],0x25,d[m]j,m=c..b,j-o d[m]=j j,o,m=_,nil,nil else n=e return m,j,o,n end end end end,function(k)return function(_,g,p,d,l,i,e)local j,b,m,o,c c,j,m=p[0b1001],0b11,p[0b1101]b=m-j d[b]=c j,o,b,m=nil,e,nil,_ return b,m,j,o end end,function(k)return function(_,r,q,d,l,i,v)local c,o,a,m,b,h,j,s,g,n,t,p,u a=k.Xb[-0x1117]or k:ac(0xde61,-0x1117)repeat if a>=0b10001100 then u,b=0x32,q[0b1101]n,c,u,o=0x25,b-u,i[0x1d],q[0b110]a,j=k.Xb[-0x6efc]or k:_c(0,0x968e,0x82,-0x6efc),o-n b=u[j]u,j=b[1],b[0b11]o=u[j]d[c]=o h,n=0b10001,q[0x1e]else s,h,g,o=0x1f,i[0x1d],q[0b1000],n-h t=g-s n=h[t]t,h=n[0b11],n[1]g=h[t]d[o]=g p,g,s,m=nil,nil,_,v return g,s,p,m end until false end end,function(k,f)return function(_,r)local i,m,e,d,c,b,j,o,n,q,h,a,l a=0xce while true do if a>0x89 then if a>0b11010011 then if a>=0xfa then if a>0xfa then a=d<l and 0b1010101 or 0xc2 else a=i<=0 and 0xfe or 0b110111100-a end else d=d+i a=i>0 and a+-0b10010001 or a+0x23 end elseif a>0xc2 then if a>0xce then a,b=a+-0xcc,b(m,j)m,j,o,h=f[0b10][1][f[0b10][0b11]],r,#r,#r n=d%h else e,d,q,c=#_,0,"",1 l,i=e-c,c a=l~=l and 0b1010101 or 0x75 end elseif a<0b10101101 then a,m=0x1759/a,k.h(m(j,o))elseif a<=0b10101101 then a=d<l and 0x55 or 0b110110 else a=i~=i and 0x55 or a+-0x8c end elseif a>=0x55 then if a>=0x75 then if a<0b10001000 then a=i>0 and a+-0b11101 or 0b10110 elseif a>0b10001000 then e=e(k.i(c))a,q=a+0b1001110,q..e else a=i<=0 and 0x5be8/a or 0b110110 end elseif a>0x55 then a=d>l and a+-0b11 or 0b1101110-a else return q end elseif a>=0b101011 then if a<0x36 then a,c=0x89,k.h(c(b,k.i(m)))elseif a<=0b110110 then c,b,e,m,j=f[0b11][1][f[0b11][0b11]],f[0b10][1][f[0b10][0b11]],f[1][1][f[1][0b11]],_,1 a,j=a+0x9d,d+j else a=d>l and 0x9b-a or 0x445c/a end elseif a<=0b111 then a,o=0x8b,o-n else a=i~=i and 0xad or 0b10001000 end end end end,bit32.band,function(k)return function(_,r,q,d,l,i,v)local t,m,u,g,h,a,c,w,j,y,o,b,s,z,n,p a=k.Xb[-0x2099]or k:ac(0xde23,-0x2099)while true do if a>=0b10000110 then if a>0xbb then if a<=0xc5 then n=n(k.i(h))t,h=0,n.n a=u~=t and 0b110000000-a or(k.Xb[-0x35f8]or k:bc(1,0xaea717f,0x70058a6c,-0x35f8))else u,j,m,c,z=q[0b110],0b1010,0x43,q[0b1101],0b111001 o,j,b=0x23,q[0b11110],u-j o,u=1,j-o j,o=b-o,0 a=b==o and(k.Xb[0x3179]or k:ac(0xde9d,0x3179))or(k.Xb[0x7b2b]or k:ac(0xde5d,0x7b2b))end elseif a>0b10110000 then a,t=k.Xb[-0x291b]or k:cc(0x5af36dc,0x11914c58,0x6f1fac,-0x291b),1 h=u-t elseif a>0b10100110 then a,n,o=a+-0b1010,i[0b10010],d[c]h,p,g,t=o,1,d,i[0b11010]s,p=c+p,c+j elseif a>0b10000110 then a,t=k.Xb[0x4c8d]or k:ac(0xdece,0x4c8d),k.h(t(g,s,p))else t(g,s,p,y,w)g,s=q[0b1000],0b101111 t,s=g-s,{}g=s a,d[t]=k.Xb[0x257b]or k:_c(0,0x9688,0b111,0x257b),g s=nil end elseif a<=0b100011 then if a<=0x1c then if a>0b111 then a,t,g,p,s,w,y=0xa2-a,i[0b10111],n,h,1,d,c else p,w,y=_,v,nil return s,p,y,w end else a,h=0x1aef/a,k.h(h(k.i(t)))end elseif a<=0x6c then t,g=c+h,1 a,v=k.Xb[-0x291b]or k:cc(0x3fd6349c,2378620832,0x3262ceb4,-0x291b),t-g else j=v-c a=m<z and 0x51d0/a or(k.Xb[0x7b2b]or k:bc(2246348279,1,0x21a30b0,0x7b2b))end end end end,function(k)return function(_,r,q,d,l,i,v)local b,s,u,h,m,w,c,n,a,t,p,g,o,j a=k.Xb[0x4f61]or k:ac(0xde27,0x4f61)repeat if a>=0x9c then if a<=0xcf then if a>0b11001010 then n=n(k.i(h))h,t=n.n,0 a=u~=t and 0x787b/a or 0x3bd6/a elseif a>0xa4 then u,b=0b111,q[0b1101]c,u,j=b-u,q[0b110],0x36 u,b,o=q[0x1e],u-j,1 o,j=0,b-o a=b==o and(k.Xb[0xb55]or k:_c(0,0x960c,0x1c,0xb55))or(k.Xb[-0x2a66]or k:bc(0x3d,0x1f2cc97,0xf6,-0x2a66))elseif a>0x9c then a,t=0b11101101-a,k.h(t(g,s,p))else a,j=k.Xb[-0x2a66]or k:cc(0x65c79aff,0x354577a,2394131010,-0x2a66),v-c end elseif a>0xdc then o,n=d[c],i[0x12]p,a,t,h,g=1,k.Xb[0x669d]or k:bc(0b1010,0x1895adc6,0xa0032a4,0x669d),i[0b11010],o,d s,p=c+p,c+j else d[g]=s p,g,m,s=nil,nil,v,_ return g,s,p,m end elseif a>=0x4a then if a>0x51 then t=1 a,h=k.Xb[0x79af]or k:_c(0x10,0x96dd,0x11,0x79af),u-t elseif a>0b1001010 then t,g,m,a,s,p,w=i[0b10111],n,c,k.Xb[0x4dab]or k:bc(0b111,0x222b88ed,0x108b013e,0x4dab),1,h,d else g,a,t=1,k.Xb[0x79af]or k:bc(3824857689,1,0x1c0048d7,0x79af),c+h v=t-g end elseif a>0x3a then a,h=0x3b07/a,k.h(h(k.i(t)))else t(g,s,p,m,w)s,g=0x11,q[0b101]t,p,s=g-s,0x3c,q[0b1000]g,a,s=s-p,0x31d8/a,d[t]end until false end end,function(k)return function(_,r,q,d,l,i,e)local c,a,n,j,h,p,o,b,m a=k.Xb[-0x5cd7]or k:bc(3241829823,1,0x4850a77,-0x5cd7)repeat if a>=0b1101001 then if a<=0x81 then if a>0b1101001 then a,o=k.Xb[0x48fd]or k:cc(0x46a5906d,0x87080aa,0x1fa9e019,0x48fd),m else o,_=nil,_+o n,h,p=_,nil,e return o,n,h,p end else a=o and a+-0b1100011 or 0x66cc/a end elseif a>=0x37 then if a>0x37 then o=n>=h a=o and a+-0b1001001 or a+0x79 else m,b=0b100110,q[0b110]m,j,c=q[0b1101],0b110111,b-m a,b,j,o=k.Xb[-0x4a9a]or k:bc(0x34111c5b,1,2345419763,-0x4a9a),m-j,q[0x16],0b1011 n,m,o=0b10000,j-o,q[0b1011]h,j,n=d[c],o-n,d[b]end else a,o=0x7f8/a,j end until false end end,function(k,f)return function(_)local a,d,z,n,B,o,j,u,t,c,r,p,l,x,b,h,y,D,C,v,w,e,s,i,q,m,A a=k.Xb[0x4c8d]or k:bc(1,2732017651,0x4100382b,0x4c8d)while true do if a>0b1111001 then if a>0xaf then if a<0b11010101 then if a>0b10111010 then if a>=0b11001000 then if a>0b11001000 then a=n>h and 0x43bc/a or(k.Xb[-0x22ab]or k:ac(0xdebf,-0x22ab))else A=A+b a=b>0 and a+0x11 or(k.Xb[-0x574f]or k:_c(0b110,0x968c,0b10111000,-0x574f))end else a=b<=0 and 0xaab4/a or 0x64f0/a end elseif a<0xb6 then if a<=0b10110000 then B=""a,u=0x142-a,B else a=b~=b and a+0x4c or(k.Xb[-0x57f6]or k:cc(2296854910,0x6223fd52,0x3ed71ce,-0x57f6))end elseif a<=0xb6 then i=i()return i else a=A<c and 0b11100010-a or(k.Xb[-0x8e7]or k:ac(0xdec2,-0x8e7))end elseif a<0xe6 then if a<0b11011101 then if a<=0b11010101 then a,y,w=0x147-a,D,0x80 else a=A>c and(k.Xb[0x205a]or k:bc(2451626492,1,0x485e0629,0x205a))or 0xa10e/a end elseif a>0xdd then a=b>0 and(k.Xb[-0x3f6c]or k:_c(0b1101,0x968d,0x50,-0x3f6c))or a+-0b110000 else a=b<=0 and 0x18c-a or(k.Xb[0x5428]or k:cc(0x1f3407ff,2534718542,0x92eb6f7,0x5428))end elseif a>0b11110010 then a=A<c and(k.Xb[-0x47cf]or k:cc(3251660637,0x3d4cc,0x64fd0,-0x47cf))or a+-0xd1 elseif a>0b11101001 then a=A>c and 0x25d0/a or a+-0x61 elseif a>0b11100110 then a=n<h and a+-0b10010100 or a+-0x3c else a=A<c and(k.Xb[0x205a]or k:ac(0xdec5,0x205a))or a+-0b1011110 end elseif a<0b10010010 then if a<0b10000101 then if a>0b1111110 then a,w=0x3319/a,w(e,m)e=0b111 e=n*e elseif a<0b1111100 then a=b~=b and(k.Xb[-0x47cf]or k:_c(0x50,0x969c,0x54,-0x47cf))or 0xa7-a elseif a<=0x7c then a=t~=t and a+-0x27 or(k.Xb[-0x1a96]or k:bc(2318419645,1,0x708190af,-0x1a96))else a=n>h and(k.Xb[-0x36b6]or k:_c(0b100,0x96cd,0x54,-0x36b6))or a+0b101010 end elseif a<=0b10001111 then if a>0x88 then s=s(p,k.i(y))B,p=s,f[0b1000][1][f[0b1000][0b11]]a=v<m and(k.Xb[-0x4637]or k:bc(1,0x4764a8ff,0x308b12d5,-0x4637))or 0xb2-a elseif a<=0b10000101 then a,B=k.Xb[-0x15e8]or k:_c(0b1000,0x968a,0b11,-0x15e8),n else a=b~=b and(k.Xb[0x205a]or k:_c(0,0x9684,0b100000,0x205a))or(k.Xb[-0x8e7]or k:_c(0,0x968b,0x2e,-0x8e7))end else a=b~=b and 0b101001011-a or a+-0x6a end elseif a>0b10101000 then if a>0xad then a=A<c and(k.Xb[-0x47cf]or k:bc(0b10,0x9ee94be,3827357268,-0x47cf))or 0x5415/a elseif a>0xa9 then w,y,p,a,v,e=r[1][r[0b11]],"B",f[1][1][f[1][0b11]],k.Xb[-0x6ff7]or k:cc(3275986423,0x44a8fca,0x865de77,-0x6ff7),0b1000010,q[1][q[0b11]]else i=i(A)c,A=C,1 b=A a=c~=c and(k.Xb[0x205a]or k:_c(0x20,0x96ac,0x28,0x205a))or 0x4fe1/a end elseif a<=0b10011101 then if a>=0b10010111 then if a<=0b10010111 then a=t>0 and(k.Xb[-0x10a8]or k:bc(1,0x7124787e,2182218367,-0x10a8))or(k.Xb[-0x3ece]or k:ac(0xde45,-0x3ece))else u,l=j,0b10011011 a=v>=o and 0xea-a or 0x2081/a end else a,i[A]=k.Xb[-0x7942]or k:cc(0x54d8acd8,0x71681f,0x1afbe18,-0x7942),u end elseif a>0b10100010 then a=t~=t and(k.Xb[0x705]or k:cc(0x3c4158ff,0x69fecaf7,0x572bfeac,0x705))or a+-0b1010001 else a,n=k.Xb[-0x29d0]or k:bc(1,0xfb0475f,2148348045,-0x29d0),k.h(n(h,t))end elseif a>=0b1001101 then if a<0x63 then if a<=0x55 then if a>0x53 then if a<=0b1010100 then o,l,A=0xf5,0b10110010,i a,C=0b10000010-a,A else a,n=a+-0b101000,B j=n end elseif a<0x52 then A=A+b a=b>0 and(k.Xb[0x57e0]or k:_c(0x61,0x9688,0x61,0x57e0))or 0x4279/a elseif a>0b1010010 then B=B(n,h)j=not B a=j and(k.Xb[-0x47cf]or k:bc(0x2faffb55,1,0x400000de,-0x47cf))or(k.Xb[0x2172]or k:_c(0b100,0x968c,0x4d,0x2172))else a=t<=0 and 0xfb2/a or(k.Xb[0x4dbb]or k:ac(0xde91,0x4dbb))end elseif a>0b1011101 then B=B(n,h,t)n=1 n,q[1][q[0b11]]=B,q[1][q[0b11]]+n j=n a=z<=x and(k.Xb[0x15ff]or k:bc(1,0x3067569f,3399002245,0x15ff))or(k.Xb[-0x416b]or k:ac(0xde70,-0x416b))elseif a<=0b1010111 then a=t<=0 and(k.Xb[0x705]or k:cc(2296044271,0x18438c3,0x57b4be0,0x705))or 0x104-a else a=A>c and 0xb1-a or(k.Xb[0x2bc8]or k:_c(0b10000001,0x961c,0x21,0x2bc8))end elseif a>0x6d then if a<0x77 then if a<=0x72 then p=p(y,w)s=not p a=s and(k.Xb[-0x36b6]or k:bc(1,2525239263,0x4130c055,-0x36b6))or(k.Xb[-0x4102]or k:_c(0,0x968c,0x26,-0x4102))else t=t(D,s,p)D,q[1][q[0b11]]=t,q[1][q[0b11]]+j n=D a=o>=l and 0x3bbf/a or 0b100100000-a end elseif a>0b1110111 then a=b>0 and(k.Xb[-0x2a66]or k:bc(1,0x4bd8bbff,3022209266,-0x2a66))or(k.Xb[0x43c0]or k:ac(0xde7c,0x43c0))else p=p(y,w,e)y=1 y,a,q[1][q[0b11]]=p,k.Xb[0x2fac]or k:bc(1,3907476477,0x608006f,0x2fac),q[1][q[0b11]]+y s=y end elseif a>0x66 then if a<=0x67 then a,y=a+0b101000,k.h(y(w,e))else D=s a=z<=x and 0xd0-a or(k.Xb[0x65b4]or k:_c(0b100,0x96ac,0x35,0x65b4))end elseif a<0b1100101 then y,w,m,p,a,s,e=f[0b10][1][f[0b10][0b11]],f[0b111][1][f[0b111][0b11]],0b1111111,B,k.Xb[-0x1fa]or k:_c(0b1010,0x96e2,0x1d,-0b111111010),f[0b100][1][f[0b100][0b11]],D elseif a<=0x65 then a=A>c and(k.Xb[-0x47cf]or k:bc(0x1d70165e,1,0x208ca8d4,-0x47cf))or a+0x78 else a=b<=0 and a+0x97 or(k.Xb[-0x72bd]or k:_c(0b1100,0x9688,0b100100,-0x72bd))end elseif a>=0b101100 then if a>0x31 then if a>0b111010 then a,h=a+0b1010110,h(t,D)t=0b111 t=A*t elseif a>0b110101 then d={[0b11]=0b10,[0b10]=d}a,d[1]=0x293c/a,d C=nil C={[0b11]=0b10,[0b10]=C}C[1]=C C[1][C[0b11]]=k:Ub{d,q,f[0b110],r,f[0b11],f[0b1000],f[0b100],C,f[1],f[0b101],f[0b111],f[0b10]}i=C[1][C[0b11]]else a,n,t,B,j,D,h=0xfbc/a,f[0b10][1][f[0b10][0b11]],u,i,f[0b100][1][f[0b100][0b11]],0x7f,f[0b111][1][f[0b111][0b11]]end elseif a<=0x2e then if a>0b101101 then i,a,A=f[0b101][1][f[0b101][0b11]],k.Xb[0x191]or k:cc(3762984879,0x18079e2,0x180acc1,0x191),C elseif a>0b101100 then B=0 a=j==B and(k.Xb[0x7b2b]or k:ac(0xde5d,0x7b2b))or a+-0x16 else B,o,a,v,h,n,t=f[1][1][f[1][0b11]],0b10111011,k.Xb[0b10010100]or k:bc(1,3343765375,0x83200de,0x94),0b11111,r[1][r[0b11]],"B",q[1][q[0b11]]end elseif a<=0x2f then B,x,z=0,0xfd,0b11011001 t,n,h=1,B,0b100 a=h~=h and 0xf9b/a or(k.Xb[0x2cdd]or k:ac(0xde7a,0x2cdd))else a=n<h and(k.Xb[-0x36b6]or k:bc(1,2688196349,0xe810057,-0x36b6))or(k.Xb[0x4dbb]or k:ac(0xde91,0x4dbb))end elseif a<=0x23 then if a<0x16 then if a<=0b1101 then j=j(B,k.i(n))i,B=j,f[0b1000][1][f[0b1000][0b11]]a=l<D and(k.Xb[0x3dc0]or k:ac(0xdec3,0x3dc0))or(k.Xb[-0xc40]or k:ac(0xdefb,-0xc40))else a,u=k.Xb[-0x2299]or k:cc(3285222815,0x2e14582,0x12d80aa,-0x2299),B end elseif a<=0b10111 then if a<=0x16 then n,a,h=u,k.Xb[-0x4a9a]or k:bc(0x6b31e0df,1,2495744883,-0x4a9a),0x80 else a,t=k.Xb[-0x1504]or k:ac(0xde9e,-0x1504),"c"t,h=f[1][1][f[1][0b11]],t..j D,p,s=h,q[1][q[0b11]],r[1][r[0b11]]end else x,z,r=0b1010010,0xb5,_ r={[0b11]=0b10,[0b10]=r}r[1]=r q=1 q={[0b11]=0b10,[0b10]=q}q[1]=q i=0 A,b,c=i,1,0b100 a=c~=c and(k.Xb[-0x47cf]or k:cc(2243350492,0x2c34d6a1,0x1614f509,-0x47cf))or(k.Xb[0x28f0]or k:ac(0xde0c,0x28f0))end elseif a>0b100111 then a,A=k.Xb[0x4dab]or k:bc(0x2102caba,1,3667993919,0x4dab),i d=A elseif a<=0x26 then n=n+t a=t>0 and 0xf2-a or(k.Xb[-0x22ab]or k:ac(0xdebf,-0x22ab))else a=b<=0 and(k.Xb[-0xe89]or k:_c(0,0x96bc,0xaa,-0xe89))or(k.Xb[-0x8e7]or k:_c(0x26,0x96ac,0b101001,-0x8e7))end end end end,function(k)local q,W,v,l,H,g,C,V,P,fa,ea,d,S,Q,J,a,M,D,i,x,X,A,da,f,ca,s,B,w,G,h,aa,o,z,c,j,y,K,_,u,R,t,E,F,b,O,n,_a,I,e,N,p,r,ba,L,m,U R=k.Xb[0x2fac]or k:cc(3155541229,0x1678619,0x5a969c,0x2fac)while true do if R>=0x9f then if R>0xde then if R<=0xf0 then if R>=0xec then if R<0b11101110 then return J elseif R<=0xee then ca,s,A,l,S,ba,R,M,m,G,Q,fa,g,aa,u=0b11111,0x5e,0b10010001,0b10011,0x42,0b1101,k.Xb[0x57e0]or k:ac(0xde88,0x57e0),0b10000001,0b1011011,0x3d,0b111000,0x7a,0x47,0b1110001,0x79 else w,U,s,p,_a=0b10,0b1100110,0b1101110,0b1001,0b1010110 l[0x59],l[0b1010110],l[0b1010101],l[0x52],l[0x5a],l[0b1011111],l[0b1011101],l[0b1011110],l[0x60],l[0b1011011],l[0b1011000],l[0x53],l[0b1010111],l[0b1011100],l[0x51],l[0x54]=aa,u,M,g,fa,U,_a,w,p,ca,A,S,G,s,m,Q S,m,G,Q,u,g,A,M=0x39,0x3f,0x26,0b11000,0b1000010,0b1100101,0b1011000,0x5f R=a>=g and 0x20d0/R or R+-0b100 end elseif R<0b11100110 then p,U=0x32,0x4b l[0x42],l[0b1000111],l[0x4f],l[0x41],l[0b1001001],l[0b1001110],l[0x46],l[0b1001000],l[0b1000100],l[0x4c],l[0x45],l[0b1010000],l[0x4a],l[0b1001101],l[0b1000011],R,l[0x4b]=g,G,U,m,aa,w,u,A,Q,s,M,p,fa,_a,S,k.Xb[-0x48f2]or k:cc(2522422512,0x2bf43c,0x55aa05,-0x48f2),ca m,u,g,A,G,S,aa,Q,fa,M,ca=0x69,0b111,0x1a,0b1101011,0x1e,0x53,0x3e,0x25,0b1000100,0b1001100,0b10101 elseif R<=0xe6 then ca,aa,a,U,w,s,fa,O,_a=k:Ua(),k:Na(),0b11000101,k:za(),k:ja(),k:M(),k:ta(),0xb1,k:qb()ba[0b11000],ba[0x13],ba[0b10100],ba[0x1d],ba[0b10111],R,ba[0x1b],ba[0b11110],ba[0x15],ba[0b11111],ba[0b11010],ba[0x11],ba[0x20],ba[0x12],ba[0b10110],ba[0x1c],ba[0b11001]=G,g,S,s,u,0x178-R,fa,_a,Q,w,aa,l,U,m,M,ca,A g,m,Q,M,l,S=k:Ia(),k:F(),k:X(),k:rb(),k:wa(),k:yb()else V={[0b11]=0b10,[0b10]=V}V[1]=V W=y y=W[k.Xb[-0x6acc]or k:Yb(k.q"9eM8`fA0",k.q"iVJ=",-0x6acc)]y={[0b11]=0b10,[0b10]=y}y[1]=y e=W W=e[k.Xb[-0x58ce]or k:Yb(k.q"sXvdUBZv",k.q"{87L",-0x58ce)]W={[0b11]=0b10,[0b10]=W}W[1]=W E=k._[k.Xb[0x580]or k:Yb(k.q"^$s)d6ea",k.q"L3)M",0x580)]e=E[k.Xb[-0x7aaf]or k:Yb(k.q"(1XUrj@<",k.q"w(X?",-0x7aaf)]e={[0b11]=0b10,[0b10]=e}e[1]=e z=E E=z[k.Xb[0x5837]or k:Yb(k.q"%p=-A",k.q"TCM",0x5837)]E={[0b11]=0b10,[0b10]=E}E[1]=E x=z R=a<=O and(k.Xb[-0x5e50]or k:ac(0xde63,-0x5e50))or(k.Xb[0x15ff]or k:bc(0x23,0x3850c4f,2151764375,0x15ff))end elseif R<0b11111000 then if R<=0b11110100 then l=l+g R=g>0 and(k.Xb[0x4dab]or k:ac(0xded7,0x4dab))or(k.Xb[0b110010001]or k:bc(1,4146862253,0x387ab,0b110010001))else U,ca,w,s,a,_a=k:Ob(),k:Fa(),k:Ba(),k:ba(),0b1000,k:Eb()ba[0x5a],ba[0x5b],ba[0x5e],ba[0b1010010],ba[0b1010011],ba[0b1011111],ba[0b1011101],ba[0b1011100],ba[0x57],ba[0x54],ba[0x60],ba[0b1010001],ba[0b1011001],ba[0x55],ba[0x58],ba[0b1010110]=aa,fa,_a,m,g,w,s,ca,u,S,U,l,A,Q,G,M l,G,Q,M,m,S,g,u=k:lb(),k:K(),k:nb(),k:sa(),k:Tb(),k:sb(),k:ia(),k:V()R=f>=B and R+-0x4a or(k.Xb[-0x3eea]or k:bc(0x2f193d9f,1,0x5026c29f,-0x3eea))end elseif R<0b11111110 then s,w,U,_a=k:da(),k:Pb(),k:Q(),k:ya()ba[0b110],ba[0b1101],ba[0b101],ba[0b100],ba[0x10],ba[0b11],ba[0b1110],ba[0b1000],ba[0b1111],ba[1],ba[0b1011],ba[0b1010],ba[0b10],ba[0b111],ba[0b1001],ba[0b1100]=M,s,Q,S,U,g,_a,G,w,l,fa,aa,m,u,A,ca M,A,u,l,m,S,g,Q,G=k:H(),k:ga{r,n,C,x,E},k:Ma(),k:Ea(),k:Nb(),k:J(),k:ca(),k:xb(),k:ma()R=O>=f and(k.Xb[0x1309]or k:cc(4021649023,0x1d14c24,0xe2e5f00,0x1309))or 0x1de-R elseif R>0b11111110 then m,ba,g,l=#d,l,S,S R=m~=m and 0xeb14/R or 0x1a7-R else a,w,_a,ca,G,A,U,B,fa,s,O,p,aa=0x79,0x57,0x17,0b101010,0x6c,0x73,0b1011010,0x7e,0x28,0b1001101,0b11101000,0b1101,0x5b l[0x22],l[0x28],l[0b100011],l[0b101011],l[0x21],l[0b101101],l[0x2e],l[0x24],l[0x2c],l[0x27],l[0x25],l[0b101111],l[0x26],l[0b110000],l[0b101010],l[0x29]=g,A,S,ca,m,_a,w,Q,s,G,M,U,u,p,fa,aa m,g,S=0b11100,0b10100,0b1101111 R=b<=ca and(k.Xb[-0x6879]or k:cc(0x79c30f7,0x37f7080,0xce271b3,-0x6879))or R+-0x51 end elseif R<0b11000010 then if R<0xab then if R>=0b10101000 then if R>0xa8 then R=g<=0 and 0x171-R or 0b100010011-R else R=g>0 and(k.Xb[0x63b9]or k:cc(0x1f75dcfb,0x232a698f,3176504318,0x63b9))or 0b100001100-R end else a,O,t=0x3e,0b1111,h h=t[k.Xb[-0xb82]or k:Yb(k.q"*V@qC!2",k.q"uC)",-0xb82)]h={[0b11]=0b10,[0b10]=h}h[1]=h D=t t=D[k.Xb[0x4139]or k:Yb(k.q"=@?Y(4M+",k.q"JZps",0x4139)]t={[0b11]=0b10,[0b10]=t}t[1]=t X=k._[k.Xb[0x14be]or k:Yb(k.q"?uht>{{",k.q">6!",0x14be)]D=X[k.Xb[-0x2f3d]or k:Yb(k.q"Ou1LH",k.q")*%",-0x2f3d)]D={[0b11]=0b10,[0b10]=D}D[1]=D V=X X=V[k.Xb[0x6340]or k:Yb(k.q"w_&7f",k.q"0LK",0x6340)]R,X=k.Xb[-0x698e]or k:ac(0xde06,-0x698e),{[0b11]=0b10,[0b10]=X}X[1]=X y=V V=y[k.Xb[-0x7aaf]or k:Yb(k.q"8)TjjX@v",k.q"?h0-",-0x7aaf)]end elseif R<0b10101101 then fa,w,_a,s,U,aa,ca,A=k:Rb(),k:Kb(),k:Qa(),k:Ka(),k:Oa(),k:Ta(),k:cb(),k:Pa()ba[0b1100001],ba[0b1100101],ba[0x69],ba[0x68],ba[0b1100110],ba[0x63],ba[0x6e],ba[0x64],ba[0b1100111],ba[0x6a],ba[0x6c],ba[0b1100010],ba[0b1101111],ba[0x70],ba[0x6d],ba[0b1101011]=l,Q,A,G,M,g,_a,S,u,aa,ca,m,w,U,s,fa R,S,m,g,l=k.Xb[-0x47ba]or k:bc(2917363679,1,0x401880d7,-0x47ba),k:ua(),k:Fb(),k:Ca(),k:mb()ba[0b1110010],ba[0x73],ba[0x71],ba[0b1110100]=m,g,l,S elseif R<=0b10101101 then U,aa,fa,w,_a,G,M,Q,ca,u,p,A,s=0x3c,0b1000101,0b1001111,0x33,0x2d,0b11111,0b1001001,0b1100,0x13,0b1001110,0x6d,0b1000001,0x24 l[0b111001],l[0b111011],l[0b111100],l[0x3f],l[0x36],l[0b111010],l[0x33],l[0b1000000],l[0x32],l[0b111101],l[0x38],l[0b110111],l[0b110101],l[0b111110],l[0b110100],l[0x31]=aa,ca,s,U,u,fa,S,p,g,_a,A,G,M,w,Q,m R=F>=ca and R+-0b10101000 or(k.Xb[0x15ff]or k:ac(0xde68,0x15ff))else _a,ca,w,s,fa=0xae,0x17,0b1001111,0x44,0b110011 d[0x55],d[0x5e],d[0x60],d[0b1011101],d[0b1011111],d[0x5b],d[0b1010010],d[0x5c],d[0b1011010],d[0b1011000],d[0b1010110],d[0x59],d[0b1010011],d[0b1010111],d[0b1010001],R,d[0x54]=S,s,w,ca,_a,aa,l,fa,A,u,Q,G,m,M,ba,k.Xb[-0x220e]or k:ac(0xdec8,-0x220e),g M,u,Q,S,m,g,ba,l=0x96,0xb0,0b1000,0x7e,0x6f,0b1110,0x50,0b101100 end elseif R>=0b11010111 then if R>=0b11011011 then if R>0b11011011 then w,_a,U,p=0b11,0b100010,0x40,0b100111 l[0b1010],l[0b1000],l[0b110],l[0b100],l[0b11],l[0b1100],l[0b1001],l[0b1101],l[0b1111],l[0b111],l[0b10000],l[0b101],l[0b1110],l[0b1011],l[0b10],l[1]=fa,A,u,Q,S,s,aa,_a,U,G,p,M,w,ca,g,m m,Q,G,u,aa,A,g,S,M=0b1100010,0b1001010,0b110000,0b10000,0x48,0x3b,0x20,0b11011,0x43 R=a<=u and(k.Xb[-0x3255]or k:cc(3975751131,0x8f343c,0x27266e9,-0x3255))or(k.Xb[0x57e0]or k:ac(0xde88,0x57e0))else U,fa,ca,p,w,_a,s=0x12,0b1111,0b1110100,0x61,0x71,0b110110,0x3d l[0x13],l[0x12],l[0b11010],l[0x11],l[0x14],l[0x16],l[0x17],l[0b11111],l[0b11011],l[0b100000],l[0x19],l[0x15],l[0b11100],l[0x18],l[0x1e],l[0b11101]=S,g,fa,m,Q,u,G,U,ca,p,aa,M,s,A,w,_a g,m,M,Q,u,S=0b1000111,0b1101000,0b101011,0x37,0b1011,0b111010 R=O<u and(k.Xb[0x1309]or k:cc(4222848127,0x79b3b2,0x392c576,0x1309))or(k.Xb[0x3e37]or k:ac(0xde13,0x3e37))end else s,fa,d,A,G,R,ca,O,aa,m,g,Q,l,S,f,u,M=0b1011110,0b101110,ba,0x72,0x1d,k.Xb[-0x4dbe]or k:bc(0b10,0x246096f,2738915838,-0x4dbe),0x11,0b1001010,0b1100111,0b1101010,0x54,0x64,{},0x21,0x24,0x5d,0x70 end elseif R>0xc8 then aa,fa,u,m,ca,s,M,_a,Q,A,S,G,l,g=k:jb(),k:ib(),k:Hb(),k:Cb(),k:ab(),k:Ib{K},k:Sb(),k:pa(),k:ha(),k:_b{z,E,da},k:xa(),k:Qb(),k:na(),k:hb()R=a>O and R+-0x56 or R+0x25 elseif R<=0b11000010 then R=g<=0 and(k.Xb[0x27cb]or k:bc(0x78d34757,1,0x504b0ee,0x27cb))or(k.Xb[0x3dc0]or k:ac(0xdec3,0x3dc0))else R=l<m and(k.Xb[0x3524]or k:cc(3544879343,0x725674a,0x17ab66c,0x3524))or(k.Xb[-0xe2d]or k:cc(0x46417b6e,0x71b8cf,0x8ab2f76,-0xe2d))end elseif R<=0b1100100 then if R<=0b111001 then if R<=0b100101 then if R>=0b100011 then if R>0b100011 then G,fa,_a,w,aa,ca,s,A=0x24,0x15,0b11001010,0b1101001,0,0b1010110,0b100000,0x32 d[0x6a],d[0b1101000],d[0b1100001],d[0x6c],d[0b1100011],d[0x67],d[0b1101110],d[0b1100010],d[0x69],d[0b1100100],d[0b1110000],d[0b1101101],d[0x6f],d[0x6b],d[0b1100101],d[0b1100110]=A,u,ba,fa,m,M,s,l,G,g,w,ca,_a,aa,S,Q g,ba,m,l=0b10010000,0x9b,0b10001010,0b110 d[0b1110100],d[0b1110011],d[0x72],d[0b1110001]=g,m,l,ba R=B>w and 0x29a/R or(k.Xb[-0x3255]or k:ac(0xde36,-0x3255))else ca,fa,p,s,aa,U,w,_a=0b1000,0x29,0x63,0b110101,0b101,0x5c,0b101100,0b1110 l[0x6b],l[0b1110000],l[0b1101111],l[0x61],l[0b1101001],l[0x65],l[0x64],l[0b1101100],l[0b1100011],l[0x62],l[0x6d],l[0b1101110],l[0x6a],l[0x68],l[0b1100110],l[0x67]=ca,p,U,m,aa,M,Q,s,S,g,_a,w,fa,A,u,G g,m,Q,R,S=0b110,0b100,0b1010010,R+0b11011100,1 l[0b1110011],l[0b1110100],l[0b1110010],l[0x71]=S,Q,g,m end elseif R>0b101 then R,fa,Q,g,S,u,ca,A,G,aa,N,l,ba,m,M=k.Xb[0x6570]or k:ac(0xde15,0x6570),k:Jb(),k:Sa(),k:aa(),k:Wa(),k:Lb(),k:La(),k:wb(),k:U(),k:Ra(),d,k:tb(),{},k:oa(),k:Ha()else fa,s,u,Q,ca,m,g,G,aa,_a,w,M,S,A=0b111000,0x31,0x46,0x19,0x50,0b1010001,0x59,0x16,0b101111,0x23,0x34,0b1100000,0b1010101,0b1010 R=f>=u and R+0 or R+0xdb end elseif R<=0x2e then if R<=0x27 then A,ba,g,l,J,S,f,u,aa,d,fa,Q,G,m,M=0b10010011,0b11,0x2b,0x4a,k:L{v,K},1,0xc9,0b1111101,0b110100,{},0x67,0x61,0b1011101,0x25,0b11011110 R=a>A and R+0b10000100 or R+0x12 else Q=ba[l]Q,S=d[l],N[Q]o[1][o[0b11]][S]=Q R=O>=B and(k.Xb[0xee3]or k:bc(0x718dbafc,1,0xa0001f6,0xee3))or 0x8b-R end else w,ca,_a,F,s,a=0b101010,0b11100,0x27,0xc2,0x40,0b10001001 d[0b1011],d[0b1111],d[0b100],d[1],d[0b10000],d[0b1110],d[0b10],d[0b1101],d[0b1100],d[0b111],d[0b101],R,d[0b1010],d[0b1000],d[0b11],d[0b1001],d[0b110]=aa,_a,g,ba,w,s,l,ca,fa,M,S,0x19d4/R,A,u,m,G,Q M,G,l,S,g,Q,ba,u,m=0x76,0b11000,0b11110,0b101111,0b101,0x98,0x39,0b10011111,0b1001011 end elseif R>0x46 then if R>0b1011101 then R=g~=g and 0x1b58/R or 0x4bc8/R else f,G,g,w,s,aa,Q,ca,O,fa,_a,M,S,u,A=0b10001000,0x14,0b10,0x8e,0b101110,0b1000001,0x30,0x37,0x4d,0x3b,0x3f,0x4d,0x3a,0b1010,0xc0 d[0b111111],d[0x3d],d[0b110110],d[0b110111],d[0x32],d[0b111011],d[0b111010],d[0x3c],d[0b110001],d[0x35],d[0x33],d[0b111000],d[0x3e],d[0x34],d[0b111001],d[0x40]=_a,ca,Q,M,l,aa,A,fa,ba,S,m,u,s,g,G,w R=a<fa and 0b111010001/R or(k.Xb[-0x4e7e]or k:cc(3769179118,0x1846262,0x4821146,-0x4e7e))end elseif R<0x43 then R=l>m and 0b100100110-R or 0x264a/R elseif R>0x43 then R=l<m and(k.Xb[0x3524]or k:_c(0x68,0x964c,0x8c,0x3524))or(k.Xb[0x3dc0]or k:bc(1,2244861678,0x7022002e,0x3dc0))else R=l>m and(k.Xb[0x3524]or k:_c(0b10001000,0x962c,0x6c,0x3524))or R+0x21 end elseif R>=0b1110100 then if R>=0x85 then if R>=0x8e then if R<=0b10001110 then da,j=k.Xb[-0x17b1]or k:Yb(k.q"7ZL",k.q"VE",-0x17b1),{}j[k.Xb[0x725e]or k:Yb(k.q"<Up>}d!_",k.q"!ymf",0x725e)]=da H=j H={[0b11]=0b10,[0b10]=H}H[1]=H da=k._[k.Xb[-0x2fae]or k:Yb(k.q"jS`zk-2",k.q"d+z",-0x2fae)]j=da[k.Xb[-0x4304]or k:Yb(k.q"|MKq",k.q"od",-0x4304)]j={[0b11]=0b10,[0b10]=j}j[1]=j n=da da=n[k.Xb[-0x1c42]or k:Yb(k.q"c?NV0",k.q"ej5",-0x1c42)]da={[0b11]=0b10,[0b10]=da}da[1]=da h=n n=h[k.Xb[-0x7e1c]or k:Yb(k.q"*9qGU",k.q"Xte",-0x7e1c)]n={[0b11]=0b10,[0b10]=n}n[1]=n R=a<O and(k.Xb[-0x38db]or k:ac(0xde0d,-0x38db))or(k.Xb[-0x3eea]or k:ac(0xde72,-0x3eea))else B,A,u,U,w,b,aa,_a,s,fa,f,G,ca=0b10110010,k:zb(),k:Ya{r,n,ea,x,i,E},k:N(),k:I{z,E,da},0b10110110,k:Va(),k:W(),k:ea(),k:ra(),0xce,k:Y(),k:fa()ba[0b100010],ba[0b101100],ba[0b110000],ba[0b101110],ba[0x21],ba[0x23],ba[0b100110],ba[0b101010],ba[0b101101],R,ba[0x27],ba[0b100100],ba[0x28],ba[0b101011],ba[0b101111],ba[0x29],ba[0b100101]=m,ca,U,_a,l,g,M,aa,s,k.Xb[-0x534c]or k:cc(4026992095,0x46d93a1,0x7b32a35,-0x534c),u,S,G,fa,w,A,Q g,m,l=k:O(),k:Ga(),k:Ab{K}end else O,z,a=0b1000,x[k.Xb[-0x47d4]or k:Yb(k.q"ycoU$",k.q"aNh",-0x47d4)],0x92 z={[0b11]=0b10,[0b10]=z}z[1]=z v=x x=v[k.Xb[0x241c]or k:Yb(k.q"k4Yk&M=J",k.q"LnP<",0x241c)]x={[0b11]=0b10,[0b10]=x}x[1]=x v={[0b11]=0b10,[0b10]=v}v[1]=v v[1][v[0b11]],I=k:T{e,t,_,j,y,W,n,h},{}o=I o={[0b11]=0b10,[0b10]=o}o[1]=o I=k._ I={[0b11]=0b10,[0b10]=I}I[1]=I K=k:va{o,_,c,V,X,D,y,I,da,H}K={[0b11]=0b10,[0b10]=K}K[1]=K R=f<B and(k.Xb[-0x2ad1]or k:ac(0xdeca,-0x2ad1))or 0x132-R end elseif R<=0x74 then w,_a,A,aa,s,ca,fa,B=0b1001100,0x10,0x5a,0b10110,0b101001,0b1001001,0xd7,0b11010111 d[0x20],d[0x1f],d[0b10101],d[0x1b],d[0x1c],d[0x18],d[0x12],d[0b11010],d[0x19],d[0x17],d[0x1d],d[0x13],d[0x1e],d[0x11],d[0x16],d[0x14]=w,_a,S,aa,fa,u,l,A,G,M,ca,m,s,ba,Q,g m,g,ba,S,l,Q=0x26,0b1000101,0b1100,0b1011,0b10100110,0x64 R=O>=ca and(k.Xb[0x4c8d]or k:ac(0xdece,0x4c8d))or 0x31d8/R else U,Q,_a,M,aa,w,A,fa,s,u,G,ca,S=k:Da(),k:Mb(),k:Gb(),k:ob(),k:Bb(),k:G(),k:db(),k:qa(),k:kb(),k:_a(),k:ka(),k:Xa(),k:R()ba[0x37],ba[0b111110],ba[0x3b],ba[0b110101],R,ba[0b110001],ba[0b110110],ba[0b111100],ba[0x3f],ba[0b111010],ba[0x33],ba[0b110010],ba[0x40],ba[0b111000],ba[0x39],ba[0b111101],ba[0x34]=u,_a,fa,Q,0x149-R,l,M,ca,w,aa,g,m,U,G,A,s,S end elseif R>=0b1101101 then if R<0x6e then O,B,a,_,f=0b11011,0b11010001,0xb3,k,0b101 _={[0b11]=0b10,[0b10]=_}_[1]=_ R,r=k.Xb[-0x5e50]or k:_c(0x80,0x9606,0b110,-0x5e50),k._[k.Xb[0x7a93]or k:Yb(k.q"TWDW&",k.q"5ib",0x7a93)]r={[0b11]=0b10,[0b10]=r}r[1]=r q,C,P=k._[k.Xb[0x4bea]or k:Yb(k.q"Nn2P{RR",k.q"I5_",0x4bea)],k._[k.Xb[0x1498]or k:Yb(k.q"KN~1NCKe+&",k.q"N=9@`",0x1498)],k._[k.Xb[0x38d0]or k:Yb(k.q")`P*G!2",k.q"@v{",0x38d0)]C={[0b11]=0b10,[0b10]=C}C[1]=C i=k._[k.Xb[0x5bf5]or k:Yb(k.q"+BL%_*#",k.q"RH^",0x5bf5)]i={[0b11]=0b10,[0b10]=i}i[1]=i c,L=k._[k.Xb[-0x6036]or k:Yb(k.q"w;HIFpwOiYy_>1Q",k.q"q{aE%f5Z",-0x6036)],k._[k.Xb[0x32e9]or k:Yb(k.q"qgmIrU(W",k.q"yFAb",0x32e9)]c={[0b11]=0b10,[0b10]=c}c[1]=c ea=k._[k.Xb[-0x1799]or k:Yb(k.q"e=R3;c)oc&GJA2a",k.q"${iU~NEi",-0x1799)]ea={[0b11]=0b10,[0b10]=ea}ea[1]=ea elseif R<=0b1101110 then G,_a,aa,M,u,A,s,fa,w,ca=0b1100101,0x1b,0b1010111,0b1101101,0b1001,0b100,0b10001,0x59,0x54,0b1001000 d[0x21],d[0b101110],d[0b101001],d[0b101101],d[0b101011],d[0b100010],d[0x23],d[0b101100],d[0b110000],d[0x27],d[0x25],d[0x24],d[0b101111],d[0b100110],d[0x2a],d[0b101000]=ba,s,G,ca,aa,l,m,fa,w,M,S,g,_a,Q,A,u ba,l,m=0x1d,0x2d,0x1a R=f<M and 0b101001100-R or(k.Xb[-0x3f6c]or k:bc(1,3320523647,0x814405d,-0x3f6c))else U,R,w=k:Aa(),0x6e0f/R,k:Ja()ba[0b1001111],ba[0b1001000],ba[0x44],ba[0b1000101],ba[0b1001101],ba[0b1000010],ba[0x46],ba[0b1001110],ba[0b1000011],ba[0b1001100],ba[0b1001010],ba[0x41],ba[0b1010000],ba[0x49],ba[0b1000111],ba[0b1001011]=w,G,S,Q,s,m,M,_a,g,ca,aa,l,U,A,u,fa u,m,G,A,Q,g,aa,M,fa,l,S=k:S(),k:ub(),k:pb(),k:Db(),k:gb(),k:bb{K},k:fb(),k:la(),k:P(),k:eb(),k:vb()end elseif R<=0b1100101 then w,R,_a=0b10000011,R+0x4e,0x9a d[0b1001000],d[0b1000011],d[0b1000010],d[0b1000001],d[0b1000110],d[0b1010000],d[0x49],d[0x47],d[0x44],d[0x4d],d[0x4f],d[0x4e],d[0b1001100],d[0b1001011],d[0b1000101],d[0x4a]=u,m,l,ba,Q,w,G,M,g,ca,_a,s,fa,aa,S,A l,G,M,g,aa,S,Q,A,ba,m,u=0x22,0x6a,0b1100010,0b10010010,0x72,0xc7,0b1010001,0b111,0xb7,0xa9,0b1011000 else R=g~=g and 0b101010110-R or(k.Xb[0x3dc0]or k:ac(0xdec3,0x3dc0))end end end,bit32.bxor,function(k)return function(_,g,q,d,l,i,e)local a,b,c,j,m,o,n a=k.dc[-0x784f]or k:ec(0xb7,-0x784f)repeat if a<0xb7 then d[m]=j m,j,n,o=nil,_,e,nil return m,j,o,n else m,a,b=0b11011,k.dc[0x5ae0]or k:hc(0b10111,0b11100,0x5ae0),q[0x13]j,m,c=0b10110,q[0b1101],b-m b=m-j d[b]=c m,j=q[0x1e],0x35 b,o,j=m-j,0b11,q[0b110]m,j=j-o,d[b]end until false end end,function(k)return function(_,r,q,d,l,i,A)local g,t,a,p,s,y,b,j,o,z,n,c,u,e,h,m,w a=k.dc[0x5178]or k:fc(3942088189,4157831162,3805508998,0x5178)while true do if a<0x8c then if a>0x64 then if a>0b1110010 then t(g,s,p,y,w)s,g=0x1f,q[0b1000]p,g,t,s=nil,r,g-s,nil g,s,p=k.g(g,s,p)y,w=g(s,p)p=y a=p==nil and a+-0x20 or(k.dc[-0x3345]or k:hc(1,0x8b,-0x3345))elseif a<=0b1100110 then g,y,p,s=nil,A,nil,_ return g,s,p,y else b,u=q[0b1101],0b11010 u,j,c=q[0b110],0x3e,b-u o,j,b=0b1110,q[0b11110],u-j u,o=j-o,1 o,j=0,b-o a=b==o and(k.dc[-0x7bbf]or k:ec(0b1100,-0x7bbf))or(k.dc[-0x17eb]or k:fc(3086462263,2293350327,2159127763,-0x17eb))end elseif a>=0x2e then if a>0b101110 then a,n,o=0x11f8/a,i[0b10010],d[c]g,h,p,t=d,o,1,i[0x1a]p,s=c+j,c+p else a,t=0x112-a,k.h(t(g,s,p))end elseif a>0b1100 then a,t=k.dc[0x2382]or k:hc(0b1001,0xe7,0x2382),1 h=u-t else a,j=k.dc[-0x17eb]or k:ec(0x64,-0x17eb),A-c end elseif a>=0b11100100 then if a<=0xf1 then if a>0xf0 then m,z=w[1],w[0b11]m,e=nil,m[z]r[y]=m a,w[0b10]=0b110011000-a,e m=0b10 w[0b11]=m w[1]=w elseif a<=0b11100100 then a,h=0xe31c/a,k.h(h(k.i(t)))else a,s,g,t,y,w,p=k.Xb[0x39ad]or k:ac(0xde6b,0x39ad),1,n,i[0b10111],c,d,h end else n=n(k.i(h))h,t=n.n,0 a=u~=t and a+-0xd8 or(k.dc[0x1331]or k:ec(0xa6,0x1331))end elseif a>0xa6 then y,w=g(s,p)p=y a=p==nil and(k.dc[-0x7201]or k:fc(4290639615,4065843810,4061516284,-0x7201))or(k.dc[-0x3345]or k:fc(4237809855,0x6cf5bb5b,0x6c95978f,-0x3345))elseif a<=0b10001100 then e=w[0b11]a=e>=t and 0b101111101-a or 0b100110011-a else t,g=c+h,1 a,A=0x9ba0/a,t-g end end end end,function(a,...)a.o,a.m,a.q,a.t,a.v,a.y=a:o(),a:m(),a:q(),a:t(),a:v(),a:y()a.E=a:E()return a:k()(...)end,function(k)return function(_,g,q,d,l,i,e)local a,b,m,n,c,j,o a=k.dc[0x4d99]or k:fc(3489264375,0x3defdafd,0xde9d265,0x4d99)while true do if a<=0b10010000 then o,j=0b101111,q[0b110]m=j-o n,b,o=0b101000,d[m],q[0b11110]j=o-n m=d[j]j,c,m=0x30,b+m,q[0b1101]b=m-j d[b]=c a,m=k.Xb[-0x18d0]or k:bc(1,0x593dd2e5,2684355837,-0x18d0),q[0b101]else j=0b101111 o,b,j=0x3c,m-j,q[0b1000]m,j=j-o,d[b]d[m]=j n,o,j,m=e,nil,_,nil return m,j,o,n end end end end,function(k)return function(_,r,q,d,l,i,e)local b,g,n,s,t,j,h,a,u,c,o a=k.dc[0x1ae0]or k:ec(0x11,0x1ae0)while true do if a>=0x66 then if a>=0b1110100 then if a<=0x74 then a,o,n=k.dc[0x4baa]or k:ec(0b10011001,0x4baa),e-b,1 j=o+n else h,a,n,s,g,o=b,k.dc[-0xac8]or k:gc(0b1000001,0x61,-0xac8),d,1,b+j,i[0x17]t,s,g=g-s,d[c],u end else o=-1 a=j==o and(k.Xb[0x77e7]or k:ac(0xde99,0x77e7))or a+0x33 end elseif a>0b10001 then o(n,h,t,g,s)h,o,t,n=nil,nil,e,_ return o,n,h,t else u,b=0b111000,q[0b1101]u,c,j=q[0b110],b-u,0x3e j,a,o,b=q[0b1000],k.Xb[-0x57f6]or k:_c(0,0x96ec,0b1000110,-0x57f6),0x39,u-j n,h,u=q[0b11110],0b110,j-o n,o=1,n-h j=o-n end end end end,function(a,b,c,d)a.dc[d]=c+(b*0b10+(-a.d(a.d(c))+(a.a(a.a(b,0xffff),a.a(b,0xffff))*a.b(a.a(b,0xffff),a.a(b,0xffff))+a.a(a.d(a.a(b,0xffff)),a.a(b,0xffff))*a.a(a.d(a.a(0xffff,b)),a.a(0xffff,b))-a.a(0xffff,b)*a.a(0xffff,b))))+-a.d(c)+-a.a(a.a(b,4294967295),c)+a.d(b)return a.dc[d]end,function(k)return function(_,r,q,d,l,i,A)local B,h,t,w,c,y,g,j,a,n,m,e,v,s,b,u,p,x a=k.dc[-0x74f6]or k:ec(0b101111,-0x74f6)while true do if a<=0b10010110 then if a<0b10001001 then if a<0b101111 then a,t=k.Xb[-0x634d]or k:cc(2469531383,0x5d919b22,0x27079ae,-0x634d),1 h=u-t elseif a>0b101111 then a,t=a+0b1010001,k.h(t(g,s,p))else b,v,x,u=q[0b1101],1,0xcd,0b110100 u,c,j=q[0b110],b-u,0b101101 B,b,j=0b111100,u-j,q[0x1e]B,u=1,j-B j,B=b-B,0 a=b==B and(k.dc[0x682f]or k:gc(0b10011000,0b11000000,0x682f))or(k.Xb[0x53d2]or k:ac(0xde5b,0x53d2))end elseif a>0x93 then a,s,y,p,t,w,g=k.Xb[-0x48f2]or k:bc(3388539635,1,0x140295fc,-0x48f2),1,c,h,i[0b10111],d,n elseif a<=0x89 then g=s[p]s,p=g[1],g[0b11]y=s[p]d[t]=y m,w,y,e=A,_,nil,nil return y,w,e,m else a,h=0x7929/a,k.h(h(k.i(t)))end elseif a<0b11011000 then if a<=0b10110110 then a,n,B=k.Xb[0x2232]or k:ac(0xdeaf,0x2232),i[0x12],d[c]g,t,p,h=d,i[0x1a],1,B s,p=c+p,c+j else n=n(k.i(h))t,h=0,n.n a=u~=t and(k.dc[-0x7f38]or k:hc(0b1110,0b10100,-0x7f38))or(k.dc[0x5e89]or k:gc(0b11000100,0xa5,0x5e89))end elseif a>0xe5 then t(g,s,p,y,w)s,g=0b1101,q[0b1000]s,y,a,w,t=i[0x1d],q[0b101],0x8070/a,0x16,g-s p=y-w elseif a<=0xd8 then j=A-c a=x<v and(k.Xb[-0x18d0]or k:bc(1,4155843823,0x80a40f5,-0x18d0))or 0x18e-a else a,t,g=0b101111011-a,c+h,1 A=t-g end end end end,function(k)return function(_,r,q,d,l,i,e)local m,n,j,b,h,g,o,t,c,a a=k.dc[-0x787b]or k:fc(3221122775,0x3e8ba4bc,0x3e8a23b7,-0x787b)repeat if a>=0xb8 then if a<=0xb8 then g=e return n,h,t,g else j,o=q[0b110],0x31 m=j-o n,o,b=0b1111,q[0x1e],d[m]j=o-n m=d[j]j,a,c,m=0b101001,k.dc[0xccd]or k:fc(3942185469,0x59687fbb,0x48687937,0xccd),b+m,q[0b1101]b=m-j d[b]=c m=q[0b1000]end else j=0x24 n,b,j,h=q[0b101],m-j,i[0x1d],0b1110 o=n-h m=j[o]j,o=m[1],m[0b11]n=j[o]a,d[b]=k.Xb[0xcf9]or k:bc(0x13,0x6ccdf83,0x28c040bc,0xcf9),n n,h,t=nil,_,nil end until false end end,function(k)return function(_,r,q,d,l,i,e)local c,o,h,n,b,j,t,g,a,m a=k.dc[0x4baa]or k:fc(0x7e6ffbfe,3631045499,0x586d5ae1,0x4baa)repeat if a<=0b10011001 then m,b=0b101111,q[0b1101]c,o,m,n=b-m,q[0b110],i[0b11101],0x1a j=o-n b=m[j]m,j=b[1],b[0b11]a,o=k.Xb[0x7b2b]or k:cc(0x5ea94bf5,0x301c9d3,0x1e0f109f,0x7b2b),m[j]d[c]=o h,o=q[0x1e],q[0b1001]else t=0b100000 n=h-t d[n]=o h,t,g,n=_,nil,e,nil return n,h,t,g end until false end end,function(k)return function(_,r,q,d,l,i,e)local h,m,c,j,n,b,a,o a=k.Xb[-0x4dbe]or k:bc(0x5c8726df,1,2187876574,-0x4dbe)while true do if a<=0b11011110 then b,m=q[0b1101],1 a,m,c=k.Xb[0x6456]or k:ac(0xde1b,0x6456),{},b-m b=m d[c]=b j,o=q[0b110],0x28 m,n,h=j-o,q[0x1e],0b10111 n,o=1,n-h j=o==n else d[m]=j j,h,n,o=nil,e,nil,_ return j,o,n,h end end end end,function(k)return function(_,r,q,d,l,i,e)local a,h,n,b,m,j,c,o,t,g a=k.Xb[0xac]or k:cc(3849540863,0xea4e257,0x9e81242,0xac)while true do if a>0b11001100 then if a<=0b11011111 then b,m=q[0b1101],0b110110 m,j,b,c=nil,nil,r,b-m b,m,j=k.g(b,m,j)o,n=b(m,j)j=o a=j==nil and(k.Xb[0x5428]or k:cc(3389689851,0x11f31d6b,0x1e406fda,0x5428))or(k.Xb[0x250e]or k:cc(0x58156ef7,2318191935,0x1addefee,0x250e))else h=n[0b11]a=h>=c and 0x1af-a or(k.Xb[-0xe2d]or k:bc(2378057466,1,0x2040a96f,-0xe2d))end elseif a<0x7b then if a>0b111010 then o,n=b(m,j)j=o a=j==nil and 0b11100101-a or(k.Xb[0x250e]or k:bc(0x8173ffb,1,0x118040e7,0x250e))else t,g=nil,e return n,h,t,g end elseif a>0b1111011 then g,t=n[0b11],n[1]a,t,h=k.Xb[-0xe2d]or k:bc(0x325e687e,1,2350942187,-0xe2d),nil,t[g]r[o]=t n[0b10]=h t=0b10 n[0b11]=t n[1]=n else j,a,m=0b1101,0x1bde/a,q[0b110]b,h,n,j=m-j,0b1111,q[0x1e],i[0b11101]o=n-h m=j[o]j,o=m[1],m[0b11]n=j[o]d[b]=n h,n=_,nil end end end end,function(k)return function(_,r,q,d,l,i,v)local n,y,s,h,b,c,w,u,t,o,g,p,e,m,j,a a=k.Xb[-0x43b1]or k:cc(0x5e8e637d,0x55f4dde7,0x2b4cd8bb,-0x43b1)repeat if a<=0b1101000 then if a<=0b1001111 then if a<=0x3f then if a>=0b101111 then if a<=0x2f then p,w,t,y,a,s,g=h,d,i[0b10111],c,0b10100001-a,1,n else n=n(k.i(h))h,t=n.n,0 a=u~=t and(k.Xb[-0x50cc]or k:ac(0xde43,-0x50cc))or(k.Xb[0x3dc0]or k:_c(0,0x9680,0x2a,0x3dc0))end else t,g=c+h,1 a,v=a+1,t-g end else p,y=nil,v return g,s,p,y end elseif a>0x5c then e,b,m,u=0x31,q[0b1101],0b10111111,0b110101 c,u,j=b-u,q[0b110],0x23 b,o,j=u-j,0b111100,q[0b11110]u,o=j-o,1 o,j=0,b-o a=b==o and(k.Xb[0x7a29]or k:ac(0xdeb1,0x7a29))or(k.Xb[0x1309]or k:_c(0b10,0x96ee,0x6e,0x1309))else j=v-c a=e<m and 0x2788/a or 0x8b-a end elseif a>0xae then if a<=0xc8 then a,h=k.Xb[-0x5c6d]or k:cc(4259754623,0x919f,0x1083ea,-0x5c6d),k.h(h(k.i(t)))else a,t=0xad70/a,k.h(t(g,s,p))end elseif a<=0x72 then if a>0b1101110 then a=0b11000001-a t(g,s,p,y,w)g,s=q[0b1000],0b10001 t,g=g-s,nil d[t]=g g,s=nil,_ else a,n,o=0x5f64/a,i[0x12],d[c]h,p,t,g=o,1,i[0b11010],d s,p=c+p,c+j end else a,t=0x1ff2/a,1 h=u-t end until false end end,function(a,b,c,d,e)a.ic[e]=a.a(c,c)+(a.b(a.a(0xffff,d),a.a(d,0xffff))*a.a(a.a(0xffff,d),a.a(d,0xffff))+a.a(a.a(0xffff,d),a.d(a.a(d,0xffff)))*a.a(a.a(0xffff,d),a.d(a.a(0xffff,d)))-a.a(0xffff,d)*a.a(0xffff,d)+(b+(-a.a(c,d)+-c)))return a.ic[e]end,{},function(k)return function(_,r,q,d,l,i,e)local n,o,j,t,h,m,c,b,g,a a=k.Xb[-0x73f8]or k:cc(0xf5b39bb,0x606e06fc,0x5f95591e,-0x73f8)repeat if a>0b10000 then m=j[o]j,o=m[1],m[0b11]n=j[o]d[b]=n g,n,t,h=e,nil,nil,_ return n,h,t,g else j,m,c=0b1100,q[0b1101],q[0b1001]j,b=i[0b11],m-j m=j[c]d[b]=m a,m,j=k.Xb[-0x40ca]or k:cc(0x3baebdea,0x71a16253,0xe5fb352,-0x40ca),q[0b110],0x23 n,h,b,j=q[0b11110],0b110011,m-j,i[0x1d]o=n-h end until false end end,function(k)return function(_,g,q,d,l,i,e)local n,a,j,m,b,c,o a=k.dc[-0x7b5e]or k:gc(0x45,0x47,-0x7b5e)while true do if a>=0b1000111 then c,a,j,m=q[0b1001],k.Xb[-0x2ad1]or k:bc(1,3841901799,0x11012a37,-0x2ad1),0b1000,q[0b1101]j,b=i[0b11],m-j m=j[c]d[b]=m j,m=0b111100,q[0x1e]o,b,j=0x3d,m-j,q[0b110]m,j=j-o,d[b]else d[m]=j j,m,n,o=_,nil,e,nil return m,j,o,n end end end end,function(k,f)return function(_,r,q)local s,m,x,o,u,e,v,C,p,c,n,l,h,A,a,b,D,y,t,z,d,B,i,w,j a=0x47 repeat if a<=0x77 then if a<0b111001 then if a<0b11101 then if a>=0b1101 then if a<=0x17 then if a>0b1111 then if a<=0x15 then a=e<=0 and 0b100011 or 0b11001001 else a=e~=e and 0b11100110-a or 0x58 end elseif a<0b1110 then a=y>0 and 0b10001110 or 0b11011010-a elseif a>0b1110 then m(z,x,v,o,l)a,o,v,z,x,l=0x35,0b1011,0b111,p,0b11,0b1111 else a=e<=0 and a+0b10101001 or 0xa4 end elseif a<0b11011 then a=h<=0 and 0b10011101 or 1 elseif a>0b11011 then a=y<w and a+0x46 or 0xfa else a=h~=h and 0b1111001-a or 0b11010011 end elseif a<0b1000 then if a>0b10 then s=s+y a=y>0 and 0x1fe-a or 0x372 elseif a>1 then B=B+h a=h>0 and 0b100010 or 0b11011-a else a=h~=h and 0xfc/a or a+0b101101 end elseif a<0b1011 then if a>0b1000 then a=0b111001 m(z,x,v,o,l)v,o,x,l,z=0b1000,0b1001,0b11,0b1110,p else a=e~=e and 0b1000000 or 0xae end elseif a>0b1011 then a=e~=e and a+0x17 or 0b10101 else s,p=1,0b10000 y=s a=p~=p and 0b11000101 or 0b1101 end elseif a<0x2b then if a>=0b100011 then if a<=0x26 then if a>0x24 then a,D=a+0b11000100,D(s,p)n,B=1,t..D elseif a<=0b100011 then a=y<w and 0xb59/a or 0x1b7b/a else a=e>0 and 0b1110011 or 0x33c/a end else u=#_ a=b<=u and a+0x25 or 0x8c-a end elseif a<0b100001 then if a<=0b11101 then a,m,e,w=0b1101110,D[s],t[s],f[1][1][f[1][0b11]]else a=e<=0 and 0x1c or 0x1f40/a end elseif a>0b100001 then a=B>n and 0x2178/a or a+-0b1001 else a,m,v,x=0x7b,f[0b1010][1][f[0b1010][0b11]],p[y],s[y]x,z=4294967295,x+v end elseif a<0x33 then if a>0x2e then a=e~=e and a+0b10101101 or 0x41 elseif a>0x2c then t=c[B]a,j=a+-0b101100,j..t elseif a<=0b101011 then a=y>w and 0x2825/a or 0b1110 else z=0b100 m,z=y+z,i[y]a,s[m]=0xe9,z end elseif a<=0b110101 then if a<0b110100 then a=y>w and a+0x20 or a+-0x27 elseif a<=0x34 then a=y>w and 0xef or a+-0b101100 else a=0x37 m(z,x,v,o,l)x,z,v=0b100,p,0b1000 end else a,o,l=0x26e3/a,0b1100,0b10000 end elseif a>=0x59 then if a>0x65 then if a<0x70 then if a<=0x6e then if a<=0b1101010 then a,D=0x4a1e/a,k.h(D(s,p,y))else a,w=a+-0x69,w(e,m)t[s]=w end else return d end elseif a<=0x74 then if a<0b1110011 then a=e>0 and 0xa3-a or 0b1100 elseif a>0b1110011 then a,u=0xd8,r else a=y>w and 0b1001100 or 0b10001010-a end else a=y>w and 0xd4 or a+0b1001000 end elseif a<=0x61 then if a>0x5e then if a>0x60 then a=y<w and 0x5054/a or 0xa1 else a=y<w and a+-0b10100 or 0x7e end elseif a>0x5c then a=B<n and 0b11111100 or 0b101110 elseif a<=0b1011001 then a=y>w and 0b1001100 or 0b10000001 else a,z=0x1a3c/a,0b1101 z,m=A[y],y+z s[m]=z end elseif a>0b1100100 then a=e~=e and 0x87 or 0x4ee8/a elseif a<0x63 then y=s a,D=0b1101101-a,y elseif a<=0x63 then y=y+e a=e>0 and a+-0b111000 or 0b1110 else B,n,j=1,#c,""h=B a=n~=n and 0x6270/a or 0xff end elseif a<0b1001100 then if a>=0x41 then if a<=0x47 then if a<=0x43 then if a<=0x41 then a=e<=0 and 0b100100000-a or 0x2c else p=s a,u=0x4f,p end else a,i,C,b,c,A=0xf5,f[0b1001][1][f[0b1001][0b11]],0,q,"<I4I4I4I4I4I4I4I4",f[0b100][1][f[0b100][0b11]]end else y=y+e a=e>0 and 0x1961/a or 0x81 end elseif a>0x3b then a=y<w and 0b11101111 or 0b10100110 elseif a>=0b111010 then if a<=0x3a then a=a+0b101001 m(z,x,v,o,l)else y,a,w,e,p=s,0xea28/a,1,h,f[0b10][1][f[0b10][0b11]]end else a=a+0b10001110 m(z,x,v,o,l)z=p end elseif a>0x51 then if a<0b1010111 then y,w=1,0b1010 e=y a=w~=w and 0b101000010-a or 0b10100000 elseif a<=0b1010111 then a=B>n and 0b101010011-a or 0x1b else a=e<=0 and 0xcf or 0b1011100 end elseif a>0b1001110 then if a<=0x4f then B,a,j,n=c,0x28b,f[0b1000][1][f[0b1000][0b11]],u else y=y+e a=e>0 and 0b11101100 or a+0b10101010 end elseif a>0b1001101 then v,l,a,o=0b111,0b1101,0b1011000-a,0b1100 elseif a>0b1001100 then j,B,n=C,_,b D=#B D,t=1,D-n t,h=0x40,t+D a=h<t and 0x99 or a+0b10011101 else w,y=0x10,1 e=y a=w~=w and 0b1010011 or 0b1110000 end elseif a<=0xc7 then if a<=0x9f then if a<0x8e then if a>=0b10000010 then if a>=0x87 then if a<=0b10000111 then a=y<w and 0xe9-a or 0b100001 else a,l=0b1111,0b1110 end elseif a>0b10000010 then a=e>0 and 0b10010100 or 0b110010 else a=0b10001000 m(z,x,v,o,l)o,x,v,z=0b1010,0b10,0b110,p end elseif a>=0b1111110 then if a<=0x7e then a=e~=e and 0x4c or 0b1011100 else a=e<=0 and 0b1100000 or 0b1111110 end elseif a<=0x7b then m=m(z,x)a,s[y]=0xb4,m else a,d=0x3633/a,u end elseif a<=0b10011001 then if a<0x94 then if a<=0x8e then a=s>p and 0b11000101 or 0b11001101 else a=y<w and 0x53 or 0b10101101 end elseif a<=0x96 then if a>0b10010100 then a=y>w and 0xf8-a or 0x65 else a=y>w and 0x168-a or 0x32 end else a,D,s,t=a+0b110,B,n,f[0b10][1][f[0b10][0b11]]end elseif a>=0b10011101 then if a<=0b10011101 then a=B<n and a+0x5f or a+-0x9c else t=t(D,s)s,D,p="\0",f[0b111][1][f[0b111][0b11]],0x40 a,p=0x26,p-h end else a=e>0 and 0x96 or 0x65 end elseif a>0xb4 then if a>=0b10111111 then if a>=0xc5 then if a<=0b11000101 then w,s,a,y,p=t,f[0b11][1][f[0b11][0b11]],0x138,f[0b101][1][f[0b101][0b11]],"<I4I4I4I4I4I4I4I4I4I4I4I4I4I4I4I4"else l,v,o,a,x=0b1111,0b101,0b1010,0b100000001-a,0b100 end elseif a<=0xbf then a=e<=0 and 0b1100001 or 0x160-a else a=y<=0 and 0b11011001 or 0x1617/a end elseif a<=0b10110111 then if a>0xb5 then a=y<w and 0b11101111 or a+-0b10011 else a=0b11111001 m(z,x,v,o,l)z,l,x,v,o=p,0b10000,1,0b110,0b1011 end else a,A=0x28,A(k.i(c))b={}c,b=b,1 end elseif a<0xad then if a>=0xa4 then if a>0b10100100 then o,l,x,m,a,v,z=0b1001,0b1101,1,f[0b110][1][f[0b110][0b11]],0b10000010,0b101,p else a=e~=e and 0xef or 0b101001010-a end elseif a>0b10100000 then a=e~=e and a+0x33 or 0x2c else a=e>0 and 0x34 or a+-0x98 end elseif a>0xb3 then y=y+e a=e>0 and 0b110010100-a or 0b100000 elseif a<=0xae then if a>0b10101101 then a=e<=0 and 0x40 or 0b10100110 else a=e~=e and a+-0b1011010 or 0xc9 end else a,t=0xda,t(k.i(D))p,y,s=f[0b1011][1][f[0b1011][0b11]],3918980893,f[0b1100][1][f[0b1100][0b11]]end elseif a>0b11101111 then if a>0x1bd then if a>=0x2e4 then if a<0x372 then s=s(p,k.i(y))p=0x40 a=h<p and 0x31f-a or 0xc1ac/a elseif a>0x372 then a,p=a+-0x3b5,p(y,w,e)s=p else a=y<=0 and 0x260 or 0x1bd end elseif a>0x260 then j(B,n)j=0b1000000 a,b,j=0x65b8/a,b+j,1 C=C+j elseif a>0x1f9 then a=s<p and 0xc5 or 0b110111101 else a=s>p and 0x1849d/a or 0x56b-a end elseif a<0xfc then if a<0xfa then if a>0xf5 then m(z,x,v,o,l)z,a,x=p,0x4bde/a,0b10 else a,A=0xdc,k.h(A(c,b))end elseif a>0b11111010 then a=e<=0 and 0b10010010 or 0xad else a=e~=e and 0x62 or a+-0b11011001 end elseif a>=0b100111000 then if a<=0x138 then a,y=a+0b110101100,k.h(y(w))else a=y~=y and 0b11000101 or 0b111011010-a end elseif a>0b11111100 then a=h>0 and 0x56a9/a or 0x1b else B=j a,u=0b1111101,B end elseif a<=0xda then if a>=0b11010011 then if a>=0xd8 then if a>0b11011001 then s[1],e,w,m=y,0x56291763,2570821679,3358749012 s[0b10]=w s[0b11]=e s[0b100]=m y,w=1,0b1000 e=y a=w~=w and 0b11010100 or 0b10000110 elseif a<=0b11011000 then a,c=0b10111000,k.h(c(b,u))else a=s<p and 0b11000101 or 0x1d end elseif a<=0xd3 then a=h<=0 and 0x5e or 0b101110 else s[0b1101]=j y,w=1,0b11 e=y a=w~=w and a+-0b10001000 or 0b100100 end elseif a<=0b11001101 then if a<=0xc9 then if a<=0b11001000 then a=e<=0 and 0x87 or 0b100001 else a,m=0b100011010-a,s[y]p[y]=m end else a=y~=y and 0b11011001 or 0xc3 end else a=y<w and 0x4c or a+-0b1110011 end elseif a>0b11101001 then if a>0b11101100 then w,y=0b10000,1 e=y a=w~=w and a+-0b10001101 or 0x9c elseif a<=0xea then a,t,p,s,D,y=0b1101010,f[0b1001][1][f[0b1001][0b11]],B,"<I4I4I4I4I4I4I4I4I4I4I4I4I4I4I4I4",f[0b100][1][f[0b100][0b11]],n else a=y>w and 0x4c84/a or a+0b1111 end elseif a>0b11100000 then y=y+e a=e>0 and 0x6c4f/a or 0xadd7/a elseif a<0b11011111 then a,i=a+-0b1101000,i(k.i(A))c,b,A=f[0b100][1][f[0b100][0b11]],"<I4I4I4",f[0b1001][1][f[0b1001][0b11]]elseif a<=0b11011111 then a=y<w and 0xd4 or 0x10b-a else a=y>w and 0b1100010 or 0x20 end until false end end,function(k)return function(_,r,q,d,l,i,e)local m,t,n,a,b,c,j,g,h,o a=k.dc[-0x4078]or k:hc(0b1000,0x32,-0x4078)while true do if a>0xf2 then a,o=0x1c6f/a,1 j=m-o elseif a>=0b111010 then if a<=0x3a then b,m=q[0b1101],0b10001 c,b=b-m,nil d[c]=b m,j=q[0b110],1 b,j,o=m-j,q[0b11110],0b11101 o,m,j=0,j-o,nil a=m==o and(k.dc[0x6193]or k:ec(0xf2,0x6193))or(k.Xb[-0x2bb2]or k:bc(1,0x797b3ff,2554348795,-0x2bb2))else n,a,o=1,k.dc[-0x287b]or k:gc(0,0b11101,-0x287b),e-b j=o+n end else h,g,o,n,t=b,j,true,_,e return o,n,h,t,g end end end end,function(k)local g,c,l,h,_,i,a,d,e a=0b100 while true do if a<=0b10101101 then if a>0b100 then c=k:u{e,l,_,h,d,i,g}return c else c=string c,h,_,g=bit32,c.byte,c.unpack,c.sub l,d,c=c.band,c.rshift,table a,i=0b11101011,c.concat end else c={}a,e=0b110011000-a,c _={[0b11]=0b10,[0b10]=_}_[1]=_ g={[0b11]=0b10,[0b10]=g}g[1]=g h={[0b11]=0b10,[0b10]=h}h[1]=h d={[0b11]=0b10,[0b10]=d}d[1]=d l={[0b11]=0b10,[0b10]=l}l[1]=l i={[0b11]=0b10,[0b10]=i}i[1]=i e={[0b11]=0b10,[0b10]=e}e[1]=e end end end,function(k)return function(_,r,q,d,l,i,e)local h,m,n,c,b,j,p,a,o a=k.Xb[0x15ba]or k:cc(3388935028,0x1b7bf1bf,0x885d3c1,0x15ba)repeat if a<=0b110100 then m,b=0x1d,q[0b1101]c,o,n,m=b-m,q[0b110],0b1010,i[0x1d]a,j=k.Xb[-0x2a4a]or k:cc(3382211327,0x65832,0x1a52b4,-0x2a4a),o-n b=m[j]j,m=b[0b11],b[1]o=m[j]d[c]=o n,o=_,nil else h,p=nil,e return o,n,h,p end until false end end,function(k)return function(_,r,q,d,l,i,e)local a,n,h,m,o,j,s,b,g,c a=k.Xb[-0x399]or k:cc(3909662910,0x111531e0,0x3316631,-0x399)while true do if a<0x41 then if a>0b11010 then _,j=_+j,nil o,h,n=_,e,nil return j,o,n,h else b,m=q[0b1101],0x2a m,j,c=q[0x16],0b101011,b-m b,o,j=m-j,0b101001,q[0b1011]m,j=j-o,d[c]a=j and(k.dc[0x6bb6]or k:ec(0x41,0x6bb6))or(k.Xb[0x77e7]or k:ac(0xde99,0x77e7))end elseif a>0x74 then j=b a=g<s and a+-0b1111011 or 0x2b2a/a elseif a>0x41 then s,g=0b11010010,0x45 a=j and 0x154c/a or 0x4d08/a else a,j=k.Xb[0x77e7]or k:bc(1,0x6b69f4fd,2157316980,0x77e7),m end end end end,function(k,f)return function(_)local c,q,h,v,j,o,p,a,r,l,d,u,g,b,t,s,i,n a=0xdd repeat if a>0b10110110 then if a<=0xe4 then if a>0xdd then i=#_ a=q<=i and a+-0x52 or 0b110011010-a elseif a<0b11001000 then n,o=1,#d j=o+n d[j]=u j,n,o=f[0b111][1][f[0b111][0b11]],-0x800,l..u j=j(o,n)a,l=1,j elseif a>0xc8 then q=f[1][1][f[1][0b11]]r=q[_]a=r and 0x91 or 0b11101100 else o,n,j=i,1,f[0b101][1][f[0b101][0b11]]j=j(o,n)i=j a=u and 0x186-a or 0b11001000/a end elseif a<=0xec then l,a,q={},0b111010000-a,1 l,d="",l else o,j,n,h=">I2",f[0b11][1][f[0b11][0b11]],_,q j=j(o,n,h)o=0b10 n,g,h,t,q=#l,0b101,f[0b101][1][f[0b101][0b11]],j,q+o h=h(t,g)g,o,t,h=0x1f,n-h,j,f[0b10][1][f[0b10][0b11]]h=h(t,g)t=0b11 h,t,a,g,n=f[0b111][1][f[0b111][0b11]],l,0xbd10/a,o,h+t s,p=o+n,1 s=s-p h=h(t,g,s)u=h end elseif a>=0x2d then if a>0b10010010 then i,v=f[0b110][1][f[0b110][0b11]],d i=i(v)v=f[1][1][f[1][0b11]]v[_]=i return i elseif a<=0x91 then if a>0x2d then return r else n,h,o,j=q,q,_,f[0b111][1][f[0b111][0b11]]a,j=0x2328/a,j(o,n,h)j,u=1,j q=q+j end else c,i,v=q,f[0b100][1][f[0b100][0b11]],_ i=i(v,c)v=1 c,b,q=0b1000,v,q+v a=(c~=c or(b>0 and v>c or(b<=0 or b~=b)and v<c))and 0x176-a or 0x1918/a end elseif a>=0b100011 then if a>0x23 then n,o,u,j=1,i,nil,f[0b10][1][f[0b10][0b11]]j=j(o,n)o=0 a=j~=o and 0x47-a or 0x604/a else o=1 o,j=#_,q+o a=j<=o and 0x2116/a or 0xc8 end elseif a>1 then j=#_ a=q<=j and 0x48-a or 0b11001000 else v=v+b a=(b>0 and v>c or b<=0 and v<c or b~=b)and a+0xe3 or 0b101100/a end until false end end,function(a,b,c)a.dc[c]=b return a.dc[c]end,function(k,f)return function(_)local h,q,d,i,n,j,a,r,l,b,o,p,e,c,m a=0b1100101 while true do if a>=0b10010010 then if a>0b11000100 then if a<0xd7 then if a<0b11001101 then a,o=0b1010011,o(n,h)h,n,p=q,f[0b10][1][f[0b10][0b11]],0b11111111 elseif a>0b11001101 then a=0xcd else l=l(i,e,c,b,m,j,o,k.i(n))_=_..l return _ end elseif a>0b11011000 then a,e=a+-0b10001100,e(c,b)c=0xff elseif a<=0xd7 then a,j=0x114-a,0x28 else a,m=a+-0x26,m(j,o)end elseif a<=0b10110011 then if a>0xac then if a>0b10110010 then i=e%c d=l-i a=d~=l and 0b10010010 or 0xa2 else a,j=0b11100101-a,0xff end elseif a<0b10100010 then e,a,l,i=d,0xb5,f[1][1][f[1][0b11]],"\0"elseif a<=0xa2 then l,c,i,a,b,e=f[0b100][1][f[0b100][0b11]],q,f[0b10][1][f[0b10][0b11]],0b11100100,0x38,f[0b11][1][f[0b11][0b11]]else a,j=a+-0x8a,j(o,n)n,o=f[0b11][1][f[0b11][0b11]],f[0b10][1][f[0b10][0b11]]end elseif a<0xc3 then l=l(i,e)a,_=0b10100010,_..l elseif a<=0b11000011 then c=c(b,m)a,b=0x2a,0xff else c=c(b,m)o,m,a,j,b=0x20,f[0b11][1][f[0b11][0b11]],0xd8,q,f[0b10][1][f[0b10][0b11]]end elseif a<=0b111101 then if a>=0b101001 then if a>=0b110011 then if a>0x33 then a,b=0b11000100,b(m,j)m=0b11111111 else b=b(m,j)j,m,o,a,n=f[0b11][1][f[0b11][0b11]],f[0b10][1][f[0b10][0b11]],q,0b1011001,0b11000 end elseif a<=0x29 then a,n=0b11001011,n(h,p)h=0b11111111 else e=e(c,b)c,a,m,b=f[0b10][1][f[0b10][0b11]],0xd7,q,f[0b11][1][f[0b11][0b11]]end elseif a<0b100010 then a,m=0x9b-a,m(j,o)elseif a<=0x22 then p,a,h=0b1000,0x572/a,q else o=o(n,h)a,n=0xd0-a,0xff end elseif a<=0b1100000 then if a<=0b1011001 then if a>=0b1011000 then if a>0x58 then a,j=0x63-a,j(o,n)o=0xff else i=i(e,c)a,e=0b1100000,f[0b10][1][f[0b10][0b11]]end else a,n=0b11010110,k.h(n(h,p))end else a,b,c,m=0xc3,q,f[0b11][1][f[0b11][0b11]],0x30 end elseif a<=0b1100101 then r,a,d=#_,0b10110011,0b1000 d,q="\128",r*d c,l,_=0b1001,0b1000000,_..d c,e=l,r+c else a,o,j,h,n=0b100100,f[0b11][1][f[0b11][0b11]],f[0b10][1][f[0b10][0b11]],0x10,q end end end end,l=function(k,g,q,...)local o,_,a,i,m,e,l,c,d,j,b,n a=0xd5 while true do if a>0b10010101 then if a<0b11010100 then if a<=0xa2 then if a<=0b10100000 then a=l<i and a+0b110100 or 0x6e else a,m,c=0b10101110,l+j,g[b]b=_[m]_[c]=b end else l=l+e a=e>0 and 0b1100 or a+-0b1101111 end elseif a>=0b11011100 then if a<=0xdc then a=e<=0 and 0b11011111 or 0b1101111 else a=l<i and a+-0b1011 or a+-0b1110000 end elseif a<=0xd4 then e,l,a,i=k.h(...),_[q],0b1101010,_ else d,_,c,l=#g,k,1,0 i,e=d-c,c a=i~=i and 0b11010100 or 0x95 end elseif a<=0x6e then if a>0x4f then if a>0b1101010 then a=e~=e and 0x142-a or a+1 else l=k.h(l(i,k.i(e)))return k.i(l)end elseif a<0x3f then a=l>i and 0b11010100 or 0x2f4/a elseif a<=0x3f then a=e<=0 and 0xa0 or 0xad-a else a=e~=e and 0x44d1/a or 0xdc end elseif a>=0x7c then if a>0b1111100 then a=e>0 and 0x482c/a or a+-0b1000110 else a=l>i and 0b101010000-a or 0b1001111 end else n=0x18761 n,o=0x9cfb,n*l a,j=0b10100010,o+n m,j=j%d,1 b=m+j end end end,function(k)return function(_,g,q,d,l,i,e)local m,c,o,b,j,n b,m=q[0b1101],0x1e m,c={},b-m b=m d[c]=b n,j,o,m=e,_,nil,nil return m,j,o,n end end,function(k)return function(_,r,q,d,l,i,e)local o,b,a,c,h,g,t,s,u,n,j a=k.Xb[-0x15e8]or k:bc(0x670de68f,1,0x802182f,-0x15e8)while true do if a>0x68 then o=0x1a o,u,t,h=i[0b11101],j-o,0b111,q[0b101]n=h-t a,j=0xfc-a,o[n]o,n=j[1],j[0b11]h=o[n]d[u]=h g,t,h=nil,_,nil elseif a<=0b1111 then j,a,u=0x32,k.Xb[0x6f1e]or k:_c(0b100,0x968c,0b10010100,0x6f1e),q[0b11110]b=u-j o,c,j=0b1101,d[b],q[0b110]u=j-o b,o,j=d[u],0b100001,q[0b1101]u,j=j-o,b/c d[u]=j j=q[0b1000]else s=e return h,t,g,s end end end end,function(k)return function(_,g,p,d,l,i,e)local o,j,c,b,m j,m=0b11011,p[0b110]b=m-j j,m,c=0x22,p[0b1101],d[b]b,m=m-j,not c d[b]=m m,o,b,j=_,e,nil,nil return b,m,j,o end end,function(k)return function(_,r,q,d,l,i,v)local p,a,t,b,c,h,o,g,u,s,j,e,x,w,n a=k.Xb[0x2e00]or k:bc(0x7308bbb,1,0x2806109d,0x2e00)while true do if a<=0b10110011 then if a>0b10000110 then if a<=0x99 then b,u=q[0b1101],0x2e j,c,o=q[0b110],b-u,0b11010 u,j=j-o,1 b=u==j d[c]=b j,a,u=0b1010,k.Xb[0x2fad]or k:_c(0,0x96cd,0b11000100,0x2fad),q[0x1e]b,o,j=u-j,0b1011,q[0b1000]else h=h(k.i(t))g,t=0,h.n a=j~=g and(k.Xb[0xea8]or k:cc(0x58af43fe,0x11a65cf,0x4260046,0xea8))or 0b100111001-a end elseif a>=0x4a then if a<=0x4a then a,g=a+-0x2b,1 t=j-g else g,a,s=b+t,0xa5-a,1 v=g-s end elseif a<=0b10 then a,o=a+0b11010011,v-b else a,w,s,g,x,e,p=0b11110101-a,b,h,i[0x17],t,d,1 end elseif a>=0b11010101 then if a<=0b11010110 then if a>0xd5 then g(s,p,x,w,e)s,x,g,p=_,v,nil,nil return g,s,p,x else a,n,h=a+-1,d[b],i[0x12]t,s,x,g=n,d,1,i[0b11010]x,p=b+o,b+x end else a,t=a+-0x3a,k.h(t(k.i(g)))end elseif a<=0xc5 then u,n,o=j-o,0b10011,q[0b101]n,j=1,o-n n,o=0,u-n a=u==n and(k.Xb[0x3c60]or k:_c(0,0x968c,0b10,0x3c60))or(k.Xb[-0x4637]or k:_c(0,0x9649,0x50,-0x4637))else a,g=0xc444/a,k.h(g(s,p,x))end end end end,function(b,f)return function(_,g)local c,h,a,d,i a=0b111001 repeat if a<=0b10001111 then if a>0x39 then h=h(d)_,h=h,f[0b10][1][f[0b10][0b11]]c,a,i,d=g,a+0x21,true,_ else h,a,d=f[1][1][f[1][0b11]],0b10001111,_ end else h=h(d,c,i)return h end until false end end,function(k)return function(_,r,q,d,l,i,v)local n,u,p,o,h,b,j,m,s,g,w,c,a,t a=k.Xb[0x557b]or k:bc(1,4075472809,0x8112085,0x557b)repeat if a<=0x64 then if a>=0b1000010 then if a<=0b1100001 then if a>0x42 then a,t=0x25e4/a,k.h(t(g,s,p))else n=n(k.i(h))h,t=n.n,0 a=u~=t and 0x4e6/a or 0b1001100-a end else a,h=k.Xb[0x2232]or k:cc(3007242459,0x11f6d87f,0x2e8adfad,0x2232),k.h(h(k.i(t)))end elseif a>0b1010 then a,t=k.Xb[0x2fac]or k:cc(2212016125,0x3f86debd,0x3479ccf8,0x2fac),1 h=u-t elseif a>0b101 then g,t=1,c+h a,v=k.Xb[0x2fac]or k:cc(0x6d70ec6d,0x73d4a8ad,0xc32cc16,0x2fac),t-g else o,n=d[c],i[0x12]p,a,h,g,t=1,a+0b1011100,o,d,i[0x1a]s,p=c+p,c+j end elseif a>0x81 then a,j=k.Xb[-0x29de]or k:bc(3747856647,1,0x201826bd,-0x29de),v-c elseif a<0x7b then w,a,t,g,p,m,s=d,k.Xb[0x5428]or k:_c(0,0x96a5,0x7a,0x5428),i[0b10111],n,h,c,1 elseif a>0x7b then u,b=0b111000,q[0b1101]u,j,c=q[0b110],0x20,b-u o,b,j=0x22,u-j,q[0x1e]o,u=1,j-o j,o=b-o,0 a=b==o and(k.Xb[-0x416b]or k:bc(1,0x6c63e89d,0x101400bd,-0x416b))or(k.Xb[-0x29de]or k:cc(3342001861,0x1d2732c8,0xadc322d,-0x29de))else t(g,s,p,m,w)s,p,t,g=nil,v,nil,_ return t,g,s,p end until false end end,function(a,b,c,d)a.ic[d]=a.m(b,c)return a.ic[d]end,function(k)return function(_,r,q,d,l,i,e)local o,h,n,m,c,b,p,j,a a=k.Xb[-0x1f8f]or k:_c(0x58,0x9694,0x88,-0x1f8f)repeat if a<0xd8 then h=0x29 o=n-h j,o=d[o],q[0b1000]n=not j d[o]=n o,p,n,h=nil,e,_,nil return o,n,h,p else m,b=0b11010,q[0x1e]c,j,m=b-m,0x19,q[0b1101]b,o,j=m-j,0b111,q[0b110]m=j-o o,n=d[m],d[c]j=o[n]a,d[b]=k.Xb[-0x24d3]or k:cc(3497237471,0xe93058d,0x156c1874,-0x24d3),j n=q[0b101]end until false end end,function(a,b,c,d,e)a.dc[e]=-a.d(d)+(c+d*-0b10)+(a.a(a.a(b,0xffff),a.a(d,0xffff))*a.b(a.a(0xffff,b),a.a(d,0xffff))+a.a(a.d(a.a(0xffff,b)),a.a(0xffff,d))*a.a(a.a(0xffff,b),a.d(a.a(0xffff,d)))-a.a(0xffff,b)*a.a(0xffff,d))+a.a(c,b)+a.c(a.c(d,d),a.d(c))return a.dc[e]end,function(k)return function(_,r,q,d,l,i,e)local p,j,n,m,b,c,o,a,h a=k.Xb[-0x464c]or k:bc(0x14ba57f,1,2318406247,-0x464c)repeat if a<0xee then if a>0x3b then b,m=q[0b1101],0x15 j,m,c=0x1f,q[0b110],b-m j,b,m=0,m-j,nil a=b==j and(k.Xb[0xa76]or k:_c(0b10,0x9695,0b110001,0xa76))or(k.Xb[-0x4e7e]or k:_c(0x28,0x96ec,0b10101110,-0x4e7e))else a,j,o=k.Xb[-0x1274]or k:_c(0x10,0x96cf,0b10100011,-0x1274),e-c,1 m=j+o end elseif a>0b11101110 then h,n,o,p,j=e,c,_,m,true return j,o,n,h,p else j=1 a,m=a+0b101,b-j end until false end end,function(k)return function(_,r,q,d,l,i,e)local a,o,n,j,p,b,h,c,m a=k.Xb[0x4c99]or k:ac(0xde3b,0x4c99)repeat if a>=0b11010110 then m,b=0b10,q[0b1101]j,a,o,c=q[0b110],k.Xb[-0xe89]or k:bc(0x485df3be,1,3020030138,-0xe89),0b1101,b-m j,m=1,j-o b=m==j d[c]=b j,m=0b1111,q[0b101]n,o,b=0x13,q[0b1000],m-j else j=o-n p,j,h,m=0x2c,d[b],q[0b11110],d[j]n=h-p o=d[n]o[m]=j o,n,p,h=nil,_,e,nil return o,n,h,p end until false end end,function(a,b,c,d)a.Xb[d]=a.o(b,c)return a.Xb[d]end,function(k)return function(_,r,q,d,l,i,v)local a,t,h,w,c,y,j,u,n,o,g,s,z,m,e,b,p a=0x45 repeat if a<=0x78 then if a>=0b1000101 then if a>0x45 then b,a,c=h,0x97,o else b,a,c=-1,0b10010111,1 end else w,p,s,y,g=1,n,l,n+t,i y=y-w g=k.h(g(s,p,y))return k.i(g)end else j,o,h,t,u,n,g=nil,nil,nil,nil,v[c],nil,1 s,c=u[0x18],c+g g,e,s,p,w,z,y,m=r[s],_,c,q,l,b,u,d g,s,p,y,w=g(s,p,y,w,e,m,z)o,h,n,j,t=s,y,p,g,w a=j and 0b11000101-a or a+-0x1f end until false end end,function(k,f)return function(_,r,q,d,l,i,A)local s,w,a,x,u,j,b,h,c,e,n,t,p,o,y,g,z a=k.Xb[-0x1743]or k:ac(0xdedd,-0x1743)repeat if a>0x8b then if a>0xc1 then if a<0b11101111 then if a>0xc3 then h=o a,_=a+-0x2d,h else n,o,a,h=b,f[1][1][f[1][0b11]],k.dc[-0x7b5e]or k:fc(3924623291,0x5c66fff7,0x4864ff6c,-0x7b5e),u end elseif a>0b11101111 then h=h+g a=g>0 and(k.dc[-0x55a5]or k:fc(0x5f7359ff,0x6e339897,0x4e3317ed,-0x55a5))or 0xb0d0/a else e={}e[0b11]=y e[1]=d w=e r[y]=w a=z<x and 0x5228/a or(k.dc[0x1051]or k:ec(0xaf,0x1051))end elseif a<0xb8 then if a>=0b10101010 then if a>0b10101010 then h,o,n,j=A,_,nil,nil return j,o,n,h else a=h>t and(k.Xb[0x400f]or k:cc(2573194492,0xe127bba,0x13ed736e,0x400f))or(k.dc[0x2615]or k:fc(0x7a7dedfd,0x6e571ad3,0x6a550819,0x2615))end else y=s[0b110]e,w=nil,r[y]a=w==e and(k.Xb[-0x4bdc]or k:cc(0xafb72ef,0x22a36f80,2388460469,-0x4bdc))or 0b11100101-a end elseif a<=0xbb then if a>0xb8 then a=h>t and(k.dc[-0x7774]or k:hc(0x73,0x69,-0x7774))or 0x2ec0/a else a=g<=0 and 0x5080/a or 0x12b-a end else s,p,z,x=j[o],1,0x23,0xbe y,o,p=1,o+p,s[0b1101]a=p==y and 0x6a4d/a or(k.dc[-0x2c30]or k:hc(0b1000,0b101,-0x2c30))end elseif a>0x47 then if a<0x70 then if a<=0x58 then a,u[h]=k.dc[0x62d]or k:ec(0xf6,0x62d),w else a=g>0 and(k.Xb[0x3c9c]or k:ac(0xde56,0x3c9c))or a+-0b101001 end elseif a>0x73 then a=g<=0 and(k.dc[0x3f72]or k:hc(0,0b10110,0x3f72))or(k.dc[0x3ba4]or k:ec(0xc1,0x3ba4))elseif a>0b1110000 then a=g~=g and(k.dc[-0x7774]or k:gc(0x50,0b11001100,-0x7774))or(k.Xb[-0x66c2]or k:cc(3338347213,0xeb99c4,0x37191cb3,-0x66c2))else a=h<t and(k.Xb[0x400f]or k:ac(0xde31,0x400f))or 0x3250/a end elseif a<=0x30 then if a<=0b101100 then if a>=0b10110 then if a<=0x16 then a=h<t and(k.dc[-0x7774]or k:hc(0xa1,0b111011,-0x7774))or(k.Xb[-0x66c2]or k:cc(3642276565,0x194865c,0x50dd94d,-0x66c2))else a,u=k.dc[0x2d2e]or k:gc(0b11,0b11000011,0x2d2e),u(j)n,o=0b10100,q[0b1101]j=o-n end else w=s[0b110]a,y=k.dc[0x62d]or k:gc(0xb0,0x56,0x62d),n[w]u[h]=y end else u,b=1,q[0b110]c,n,o,a,u=b-u,0b110010,q[0b11110],k.Xb[-0x72bd]or k:cc(3728714302,0x35e066a,0x1da1294d,-0x72bd),i[0b1100]j=o-n j,b,u=c,u[j],i[0b1111]end elseif a<=0x40 then a=g~=g and(k.dc[0x3f72]or k:fc(4294763951,2943336297,2943132947,0x3f72))or(k.Xb[-0x89e]or k:bc(4023722987,1,0x2a108f,-0x89e))else o=o(n,h)d[j]=o n,j,t,h,o=i[0x1d],i[0x19],c,1,_ g=h a=t~=t and(k.Xb[0x400f]or k:ac(0xde31,0x400f))or(k.Xb[0x48fd]or k:cc(3405077631,0xc87005a,0x1780b359,0x48fd))end until false end end,function(k,f)return function(_,r)local b,p,o,n,A,q,j,m,x,l,a,d,h,y,z,t,v,u,B,D,e,s,C,w,c,i a=0b1110 repeat if a>0x94 then if a<=0xdf then if a<=0b10110111 then if a<=0b10101001 then if a<0x9d then if a<=0b10011000 then if a>0b10010111 then a,m=a+-0x98,4294967295 elseif a<=0x95 then z,a,A,m,c,C,i,e=4294967295,0x386,i,s+w,e,d,C,f[0b101][1][f[0b101][0b11]]else a=0x3e end elseif a>0x9b then a,e,m=0x286,d,f[0b1000][1][f[0b1000][0b11]]x,z=0b1101,e else a,w=0x191-a,c end elseif a<=0b10100011 then if a<=0xa1 then if a<=0b10011111 then if a<=0b10011101 then a,v=0x1e3,0b10011 else a,n=0b10000000,n(h,t)end else a,p,y=a+-0b100111,c,f[0b1000][1][f[0b1000][0b11]]e,w=0b1011,p end else a,j=0b10000111,j(B,n)end elseif a>0b10101000 then a=d<C and 0b11111100 or 0x2b else n=n(h,t)a,b=a+-0x56,n end elseif a>0xb1 then if a<0xb4 then if a<=0xb2 then a,m=0x7a6/a,0b10101 else a,e=0b101000000-a,x end elseif a<=0xb4 then t,h,a,n=0b1101,j,0b110011011-a,f[0b100][1][f[0b100][0b11]]else a,h=a+-0b10011101,h(t,D)end elseif a<=0b10101110 then if a>0xac then w=w(e,m)y,e,p=f[0b101][1][f[0b101][0b11]],r[0b1000],w a,w=0b1111,e+j elseif a<=0xaa then w=w(e,m)a,w,m,t=a+-0b10010,f[0b101][1][f[0b101][0b11]],r[0b101],w e=m+c else a,e=0b10111000,0b11010 end elseif a<=0xaf then a=h<=0 and 0x2d or 0xef else a,e=0b11010011,e(m,z)m,x,z=f[0b100][1][f[0b100][0b11]],0x1e,w end elseif a<0xcf then if a>0b10111111 then if a<0b11001010 then if a>0b11000000 then m,e=f[0b1000][1][f[0b1000][0b11]],d a,x,z=a+0b11111011,0x16,e else a,s=a+-0x25,s(p,y)y,p=f[0b11][1][f[0b11][0b11]],f[0b101][1][f[0b101][0b11]]end elseif a>0b11001010 then w=w(e,m)n,w,m=w,f[0b101][1][f[0b101][0b11]],r[0b11]a,m,e=a+-0b10000000,4294967295,m+i else a=0xd2-a end elseif a<0b10111100 then if a>0b10111000 then t=0x10 h=d-t n=q[h]a,B,t=0x2e4/a,n+A,0b111 h=d-t n=q[h]j=B+n u=j+c else y=y(w,e)e,a,m,w,z=f[0b1001][1][f[0b1001][0b11]],0b1001000,p,f[0b101][1][f[0b101][0b11]],y end elseif a>=0b10111101 then if a>0xbd then a,w=0xc3,x else a=i~=i and 0x1b9-a or 0x2b end else a,B=0b10110111,B(n,h)D,t,n,h=B,j,f[0b101][1][f[0b101][0b11]],f[0b1001][1][f[0b1001][0b11]]end elseif a<=0b11010110 then if a<0b11010011 then if a>0b11001111 then y=k.h(y(w,e))return B,n,h,t,D,s,p,k.i(y)else t,B=1,_ t,a,h=0b100,a+-0xb3,d-t n,h=h*t,0b11 n=n+h end elseif a>0b11010101 then a,e=0xee-a,k.h(e(m,z))elseif a>0xd3 then w=w(e,m)u,j,z,m,a,e,b=b,u,4294967295,A+s,0x2ef,f[0b101][1][f[0b101][0b11]],c else m=m(z,x)a,z=0x94,f[0b101][1][f[0b101][0b11]]end elseif a<0xde then if a<=0b11011000 then a,B=a+-0b10111011,B(n,h)c=B else a=0b1101011 end elseif a<=0xde then b,u,n,A,c=f[0b10][1][f[0b10][0b11]],_,1,f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]]B,n=d-n,0b100 a,j,B=0x77,B*n,1 else j=j(B,n)a,B=0b11110000,f[0b100][1][f[0b100][0b11]]end elseif a<=0b111000101 then if a>0b11110110 then if a>=0xfd then if a>0b110100110 then if a<=0b110111110 then m=m(z,x)z,a,x=f[0b100][1][f[0b100][0b11]],0b10010011,e else a,b=0xfd,b(u,j)q[d]=b end elseif a<0b100101011 then d=d+i a=i>0 and a+-0b11000100 or 0x6f elseif a<=0x12b then a,m=0x2a7,k.h(m(z,x))else a,x=0x13ada/a,x(v,o)end elseif a>=0xfb then if a>0xfb then a,d,C=a+-0b1110001,f[0b110][1][f[0b110][0b11]],r else a,w,m=0b110100,f[0b101][1][f[0b101][0b11]],r[1]e,m=m+d,4294967295 end elseif a<=0xf8 then b=b(u,j)a,u=0x1b,0x18 else a,m=0xd6,m(z,x)z=4294967295 end elseif a<0b11101100 then if a<0b11100111 then if a>0xe3 then p,y=c,f[0b1000][1][f[0b1000][0b11]]a,e,w=0x2b20/a,0x19,p else a,s=0b11100110,e end elseif a>0xe9 then a,t=0x81cc/a,t(D,s)elseif a<=0xe7 then a,n=a+0b11,n(h,t)s,D,h,t=n,B,f[0b101][1][f[0b101][0b11]],f[0b1001][1][f[0b1001][0b11]]else a,c=0b10111001,c(b,u,k.i(j))b=f[0b101][1][f[0b101][0b11]]end elseif a<=0xf0 then if a<0xef then a,z=0x468-a,i elseif a>0xef then n,a,h=u,0x14a-a,0b1111 else s,p,t=c,f[0b1000][1][f[0b1000][0b11]],f[0b111][1][f[0b111][0b11]]y,a,w=s,a+-0b1111101,0b110 end elseif a>0b11110010 then y=y(w)a,w=a+-0b10111010,u else a,h=0x46e6/a,h(t,D)u=h end elseif a>0x2e6 then if a<=0x386 then if a>=0x37c then if a<=0x380 then if a>0x37c then v=v(o,l)a,o=0x2c5,4294967295 else a,e=0x411d4/a,e(m,z)x,m,z=i,f[0b101][1][f[0b101][0b11]],C end else e=e(m,z)a,d=0x64,e end elseif a<=0x2ef then a,e=0b10010101,e(m,z)else a=B<n and 0b11111011 or 0x3b6 end elseif a>0x3d8 then a,j=0xe9,k.h(j(B,n))elseif a<=0x3b6 then a=h~=h and 0b11111011 or 0x4a5-a else z=z(x,v)a,y=0x474-a,z end elseif a>=0x286 then if a>0x2c5 then if a>0x2da then a,p=0x85,p(y,w,k.i(e))m,e,y,w=C,d,f[0b111][1][f[0b111][0b11]],f[0b101][1][f[0b101][0b11]]else v=v(o,l)a,o=0x1a6,4294967295 end elseif a<=0x2a7 then if a<=0x286 then m=m(z,x)x,a,z=e,0x323-a,f[0b100][1][f[0b100][0b11]]else y=y(w,e,k.i(m))a,w,e=0x5239/a,f[0b101][1][f[0b101][0b11]],p+y end else a,x=a+-0x212,k.h(x(v,o))end elseif a<0b111111100 then if a<=0b111010100 then x=x(v,o)a,v=0x3d8,4294967295 else z=z(x,v)a,l,v,x,o=0x4bd-a,z,f[0b1001][1][f[0b1001][0b11]],f[0b101][1][f[0b101][0b11]],m end elseif a>0x234 then a=h<=0 and a+0b11010111 or 0x3b6 elseif a>0x1fc then a,z=0x380,z(x,v)v,x,o,l=f[0b1001][1][f[0b1001][0b11]],f[0b101][1][f[0b101][0b11]],m,z else a=B>n and 0xfb or 0x46b-a end elseif a<=0x42 then if a>=0b11111 then if a>=0x33 then if a>=0b111010 then if a>0x3c then if a<=0b111110 then n=n(h,t)a,b=0b1011110-a,n else a,m,z,e=0xb1,w,0b10,f[0b1000][1][f[0b1000][0b11]]end elseif a>=0b111011 then if a<=0x3b then a,m=0xcd,4294967295 else a,p=a+-0b1010,k.h(p(y,w))end else m,a,w=r[0b100],0b10101010,f[0b101][1][f[0b101][0b11]]e,m=m+A,4294967295 end elseif a>=0x35 then if a>0b110110 then a=d>C and 0xfc or 0b10101000-a elseif a<=0b110101 then a,w=0xf9,w(e,m)x,m,e,z=w,f[0b1001][1][f[0b1001][0b11]],f[0b101][1][f[0b101][0b11]],y else j=j(B,n)a,t,h,B,n=0x218a/a,j,u,f[0b101][1][f[0b101][0b11]],f[0b1001][1][f[0b1001][0b11]]end elseif a<=0x33 then h=0b100 n,a,B=0b10,0x90,n*h B=B+n else a,w=0b111011,w(e,m)B,w,m=w,f[0b101][1][f[0b101][0b11]],r[0b10]e=m+C end elseif a<=0x2b then if a<0b100010 then if a>0x20 then A=A(c,b,k.i(u))a,c=0b10010,f[0b111][1][f[0b111][0b11]]elseif a<=0b11111 then a,m=0b11010101,4294967295 else n=0b10 B=d-n B,j=f[0b1000][1][f[0b1000][0b11]],q[B]a,h,n=0b1011100,0b10011,j end elseif a<=0b100111 then if a>0b100010 then a,u=0xe52/a,u(j,B)else a=B>n and 0xfb or 0b1111001 end else A=0x10 a=d<=A and a+0xb3 or 0x59 end elseif a<0x30 then if a>0x2c then a=B<n and 0xfb or 0x11c-a else u=u(j,B)B,j,t=_,f[0b10][1][f[0b10][0b11]],1 t,a,h=0b100,0xca,d-t h,n=t,h*t n=n+h end elseif a>0b110000 then a,D=0x7f,D(s,k.i(p))s,e=f[0b101][1][f[0b101][0b11]],j+t w,m=e+D,f[1][1][f[1][0b11]]else y=y(w,e)a,w,e=a+-0b100100,f[0b100][1][f[0b100][0b11]],p end elseif a<0b1111 then if a<0b1000 then if a>0b11 then a,j=0x1c9-a,4294967295 elseif a>0b10 then a=i<=0 and 0b10101001 or 0b101011 elseif a<=0 then w=w(e,m)m,D,w=r[0b110],w,f[0b101][1][f[0b101][0b11]]e,a,m=m+b,0b10000010,4294967295 else a,m=0x14,m(z,x)z=4294967295 end elseif a>=0b1011 then if a>=0b1100 then if a>0b1100 then d={}C,q,d=0b1000000,d,1 i=d a=C~=C and 0xfc or 0x44 else a,m=0x27c/a,0b111 end else a,w=0b10,w(e,m)z,m,x,e=y,f[0b1001][1][f[0b1001][0b11]],w,f[0b101][1][f[0b101][0b11]]end elseif a>0b1000 then a,m,w=0xae,r[0b111],f[0b101][1][f[0b101][0b11]]m,e=4294967295,m+u else a,j=0x278/a,k.h(j(B,n))end elseif a>=0x19 then if a>=0b11011 then if a>=0b11100 then if a>0x1c then B=0b1111 a,j=0x1277/a,d-B u,j=q[j],f[0b1000][1][f[0b1000][0b11]]n,B=0b10010,u else a,j=0x61,j(B,n)B=0b1000 end else a,c=0b110011,c(b,u)j,u,b,h=_,f[0b10][1][f[0b10][0b11]],f[0b100][1][f[0b100][0b11]],1 n=d-h end elseif a<=0x19 then a,D=0b10100001,w else a,t=0xa8,4294967295 end elseif a>0x12 then if a>0x14 then a,p=0x14a0/a,e else a,e=0x11bc/a,e(m,z)end elseif a<=0x10 then if a>0b1111 then a,w=a+0b1001,w(e,m)else a,e=0xd2,4294967295 end else B=0b10 j=d-B a,j,u=0b11011111,f[0b1000][1][f[0b1000][0b11]],q[j]B,n=u,0x11 end elseif a<=0x70 then if a<0b1011010 then if a<=0b1001101 then if a<=0b1001011 then if a>=0b1001000 then if a<=0b1001000 then e=e(m,z)a,m=a+-0x38,4294967295 else h,a,j=0b10,0x3f3,f[0b1000][1][f[0b1000][0b11]]n=d-h n,B=0b1010,q[n]end else a=i>0 and 0x62 or 0b1010000 end elseif a>0b1001100 then w=w(e,m)a,h=0b111010,w else a=h>0 and 0xa18/a or 0xc5-a end elseif a>=0b1010010 then if a<=0b1010010 then u,n=f[0b1000][1][f[0b1000][0b11]],0b1111 a,B=0x81,d-n B,j=0b11,q[B]else A,j=f[0b111][1][f[0b111][0b11]],0b1111 u=d-j a,b,u=0b100111,q[u],f[0b1000][1][f[0b1000][0b11]]B,j=0b111,b end elseif a<=0b1001111 then a,A=0xfd,A(c,b,u,k.i(j))q[d]=A else a=i~=i and a+0x59 or 0b11 end elseif a<0b1100100 then if a<0x5e then if a<=0x5a then a,B=0xe2-a,B(n,h)h,t,n,D=f[0b1001][1][f[0b1001][0b11]],j,f[0b101][1][f[0b101][0b11]],B else a,B=0x40b0/a,B(n,h)end elseif a>0b1100001 then a=d>C and 0b11111100 or 0xb2-a elseif a>0x5e then a=0x2c else j,n,a,B=f[0b100][1][f[0b100][0b11]],0b11001,0x36,b end elseif a<=0x6b then if a<0x66 then B=B+h a=h>0 and 0x260-a or 0xf35c/a elseif a<=0x66 then s=s(p,y)p,a,w=f[0b111][1][f[0b111][0b11]],a+-0b100100,d else t=t(D,s,k.i(p))p,D,a,s,y=c,f[0b111][1][f[0b111][0b11]],0b11000000,f[0b101][1][f[0b101][0b11]],b end elseif a<=0b1101111 then a=i<=0 and 0x31dd/a or 0b10111101 else a,b=0b11001111,b(u,j)u,j=f[0b100][1][f[0b100][0b11]],f[0b10][1][f[0b10][0b11]]end elseif a>0x85 then if a>0x8e then if a<=0b10010011 then if a<=0x90 then a,u=a+-0x20,u(j,B)j=0x10 else a,v=0x2c7-a,0b1010 end else a,x,v,o=a+0x140,f[0b1001][1][f[0b1001][0b11]],e,m end elseif a<0x8b then if a>0x87 then a,h=0x97,h(t,D)t=4294967295 else h,n,a,B=0b1110,u,0x6324/a,f[0b100][1][f[0b100][0b11]]end elseif a>=0b10001101 then if a>0b10001101 then a,D=0x863c/a,4294967295 else a=0x2e6 end else d,C,i,A,c,b,u,j=d(C)B,n=1,0b1000000 h=B a=n~=n and 0xfb or 0xd7-a end elseif a>0x7f then if a<=0x82 then if a<=0b10000001 then if a>0b10000000 then a,u=0b100001,k.h(u(j,B))else a,h=0x6c00/a,4294967295 end else w=w(e,m)a,s=0b1001,w end else a,w=0x171-a,w(e,m)e,m=f[0b101][1][f[0b101][0b11]],d end elseif a>=0b1111001 then if a>=0x7a then if a<=0x7a then y=y(w,e)a,w,e=a+0x38,f[0b100][1][f[0b100][0b11]],p else e=m[B]y,a,w=w+e,0xe5-a,q[B]y,p=4294967295,y+w end else a=h~=h and 0b101101 or 0xaf end elseif a<0x73 then a,p=0xac,p(y,w)y,w=f[0b100][1][f[0b100][0b11]],s elseif a<=0b1110011 then a=d<C and 0x16f-a or 0xbd else a,j=a+0x81,j+B end until false end end,function(k)return function(_,r,q,d,l,i,e)local c,h,b,o,j,p,m,n,a a=k.Xb[-0x72c4]or k:cc(3576637427,0x1c9b3eb1,0xbf47534,-0x72c4)while true do if a>=0b10100110 then if a>0xb9 then a=j and 0b101101010-a or 0xaf9b/a elseif a<=0b10100110 then j=o<n a=j and a+-0x9e or 0b110011001-a else a,j=k.Xb[-0x6ff7]or k:ac(0xde9a,-0x6ff7),c end elseif a<=0b1110111 then if a<=0b1000 then a,j=0b11111011-a,m else j,_=nil,_+j h,o,n=e,_,nil return j,o,n,h end else m,b=0x25,q[0x16]c,j,m=b-m,0x1a,q[0b110]o,j,b=0b101011,q[0b1011],m-j m,h,a,p=j-o,q[0b1101],k.Xb[0x51a4]or k:bc(1,0x23323cfe,3230221222,0x51a4),0x3c n=h-p o,n=d[n],d[b]end end end end,(function()local q,i,s=type,getmetatable,pairs return function(u,v,w)if q(u)~="function"then local p=i(u)if p~=nil and p.__iter~=nil then return p.__iter(u)elseif(p and p.__call)==nil and q(u)=="table"then return s(u)end end return u,v,w end end)(),function(k)return function(_,r,q,d,l,i,e)local m,j,c,o,n,h,b,a a=k.Xb[0x7186]or k:bc(0x551934d7,1,0x8e0cb7f,0x7186)while true do if a<0x57 then o,h,n=_,e,nil return j,o,n,h else b,m=q[0b1101],0b101100 c,o,j=b-m,0x1d,q[0b110]m=j-o n,b,o=0b100,d[m],q[0x1e]j=o-n m=d[j]j=b*m a,d[c]=k.Xb[-0x22ab]or k:ac(0xdebf,-0x22ab),j j=nil end end end end,function(k)return function(_,r,q,d,l,i,e)local o,m,b,n,h,j,c,p,a a=k.Xb[0x2fad]or k:bc(1,2890216189,0x40820dc7,0x2fad)while true do if a>0b10111000 then if a<=0b11000101 then m,b=0b1000,q[0b1101]j,c,a,m=0b10110,b-m,k.Xb[0xcf9]or k:ac(0xde55,0xcf9),q[0b10110]o,b,j=0b100100,m-j,q[0b110]m,o,n=j-o,q[0b1011],0b11000 n,h,j=d[c],d[m],o-n else o,_=nil,_+o p,h,n=e,nil,_ return o,n,h,p end elseif a>0b10001011 then o=n>h a=o and(k.Xb[-0x89e]or k:ac(0xde66,-0x89e))or 0x3d18/a elseif a>=0b1010101 then if a<=0x55 then a=o and 0x4510/a or 0xbf4/a else a,o=0b11100000-a,j end else a,o=k.Xb[-0xb0d]or k:cc(0x1da99fd7,2351128079,0x361e8d2b,-0xb0d),b end end end end,function(k)return function(_,r,q,d,l,i,e)local o,n,p,h,a,m,c,j,b a=k.Xb[-0x5d94]or k:_c(0,0x96c4,0x38,-0x5d94)repeat if a<0x78 then h,p=nil,e return o,n,h,p else b,m=q[0b1101],0x26 c,m=b-m,{}b=m d[c]=b o,a,j=0b11100,k.Xb[0x65b4]or k:_c(0b100001,0x968d,0x34,0x65b4),q[0b110]o,m={},j-o j=o d[m]=j n,o=_,nil end until false end end,function(k)return function(_,r,q,d,l,i,v)local c,a,w,b,s,t,g,p,o,j,n,h,u a=k.Xb[0x46cf]or k:ac(0xde1a,0x46cf)while true do if a<=0x91 then if a>0x63 then p=v return t,g,s,p else t,g,o=q[0b1000],0b1101,n-h h=t-g p,s,h,n=0x27,q[0b11110],d[o],d[h]g=s-p t=d[g]t[n]=h g,t,s=_,nil,nil a=w>p and(k.Xb[0x43c0]or k:_c(0,0x960d,0b10001,0x43c0))or a+0x94 end else w,u,b=0x62,0b10010,q[0b1101]n,o,u,c=0b111111,q[0b110],i[0x1d],b-u j=o-n b=u[j]u,j=b[1],b[0b11]a,o=k.Xb[0x7ee0]or k:bc(0x110d82ff,1,2818724963,0x7ee0),u[j]d[c]=o h,n=0x3b,q[0b101]end end end end,function(k)return function(_,r,q,d,l,i,e)local h,b,n,t,a,o,c,j,g,m a=k.Xb[0x51a4]or k:bc(1,0x34fabe6,0x10b040b6,0x51a4)while true do if a>=0xa6 then c,m,j=q[0b1001],q[0b1101],0b100011 b=m-j d[b]=c m,j=q[0b110],0b111011 n,a,h,j,b=q[0b11110],k.Xb[0x40ed]or k:_c(0,0x968d,0b1001,0x40ed),0b10000,i[0x1d],m-j o=n-h m=j[o]j=m[1]else o=m[0b11]n=j[o]d[b]=n t,h,n,g=nil,_,nil,e return n,h,t,g end end end end,function(b)local h,_,d,g d=string _,g,d=d.char,d.byte,bit32 h=d.bxor _={[0b11]=0b10,[0b10]=_}_[1]=_ g={[0b11]=0b10,[0b10]=g}g[1]=g h={[0b11]=0b10,[0b10]=h}h[1]=h d=b:p{_,g,h}return d end,function(k)return function(_,g,p,d,l,i,e)local o,b,c,j,m c,m,j=p[0b1001],p[0b1101],0x29 b,j=m-j,i[0b11]m=j[c]d[b]=m j,m,b,o=nil,_,nil,e return b,m,j,o end end,function(k)return function(_,r,q,d,l,i,e)local c,j,o,b,m,n,a,h a=k.dc[0x4baa]or k:ec(0b10011001,0x4baa)repeat if a<0x99 then o,n=q[0x1e],0b110 j,n,h=o-n,d[b],d[m]o=n-h d[j]=o j,n,h,o=nil,nil,e,_ return j,o,n,h else m,b=0b11101,q[0b110]j,a,c,m=0x38,k.Xb[0xea8]or k:bc(1,4291354474,0x37205e,0xea8),b-m,q[0b1101]m,b=d[c],m-j d[b]=m j,m=0b10010,q[0b1000]o,j,b=0b1101,q[0b101],m-j m=j-o end until false end end,function(k)return function(_,r,q,d,l,i,e)local c,a,o,m,j,h,n,b a=k.Xb[-0x18d0]or k:cc(3895037677,0x80e3a4a,0xb032a75,-0x18d0)while true do if a>=0b11100101 then m,j,c=q[0b1101],0x20,q[0b1001]b,n,a,o=m-j,0b1111,k.Xb[-0x464c]or k:bc(0x4be6dce7,1,0x24110177,-0x464c),q[0b110]j=o-n o,m=1,d[j]j=b+o d[j]=m j=m[c]d[b]=j j=nil else o,n,h=_,nil,e return j,o,n,h end end end end,function(k)return function(_,g,q,d,l,i,e)local c,b,n,m,o,j j,c,o=q[0b110],q[0b1001],0b1011 m=j-o n,o,b=0b10000,q[0b1101],d[m]j=o-n m=d[j]m[c]=b m,o,j,n=nil,nil,_,e return m,j,o,n end end,function(k)return function(_,r,q,d,l,i,v)local t,a,g,j,s,n,u,c,h,b,o,p a=k.dc[-0x44c6]or k:hc(0b10010000,0x18,-0x44c6)repeat if a>0xa8 then if a<=0xc4 then n=0b110101 h,n,j=0x27,q[0b101],o-n n,o,h=nil,n-h,0 a=o==h and(k.dc[0x57a9]or k:gc(0b100,0xc8,0x57a9))or 0x13f-a else h,t=v-j,1 a,n=k.dc[-0x7748]or k:hc(0b111000,0b111,-0x7748),h+t end elseif a>0x7b then b,u=q[0x1e],0x25 o,j,c=0b111000,q[0b110],b-u u=j-o h,u,b,n=0b10,d[c],d[u],q[0b1101]a,o=k.Xb[-0x4450]or k:_c(0x80,0x96c8,0xc0,-0x4450),n-h j=d[o]j[b]=u o=q[0b1000]elseif a<=0x3f then p,s,g,t,h=n,v,j,_,true return h,t,g,s,p else h=1 a,n=0x1e45/a,o-h end until false end end,function(k)return function(_,r,q,d,l,i,A)local e,c,t,z,b,p,j,g,s,w,m,B,v,a,u,y,n,h a=k.dc[0x2abc]or k:gc(0b100,0b100000,0x2abc)repeat if a<=0b1111000 then if a>0x42 then if a>=0b1100111 then if a>=0x6f then if a>0x6f then p,s,a,y=j,u,k.dc[-0x6e69]or k:fc(4294413486,0x6fefceb6,0x6fe78bd1,-0x6e69),B else p=0b11 s=c+p d[s]=n p=0b100 a,s=k.dc[-0x13ef]or k:fc(4026345380,4293014692,4024443965,-0x13ef),c+p d[s]=h p=0b101 s=c+p d[s]=t p=0b110 s=c+p d[s]=g end else p=0b10 s=c+p d[s]=n p=nil s=n==p a=s and(k.Xb[-0x380f]or k:ac(0xdee6,-0x380f))or(k.Xb[-0x1743]or k:bc(1,0x721fae73,2178941368,-0x1743))end elseif a<=0b1000111 then s=s(k.i(p))a,y,w,e,p,z=0x1984/a,s,1,b,i[0b10111],0b11 m,z=c+z,d else a=k.dc[-0x4cc4]or k:fc(0x740db5fb,4121933373,0x740db34f,-0x4cc4)p(y,w,e,m,z)end elseif a>0x24 then if a>0b110000 then g,t,v,s,h=nil,nil,0b10000000,0b100,nil a=b<=s and(k.Xb[-0x5d94]or k:cc(0x7da59d7d,0x1264807,0xf3baad,-0x5d94))or(k.Xb[0x7ad2]or k:cc(3950181159,0x44b0c80,0xc341f26,0x7ad2))else v=0b10 a=s and(k.dc[-0x3577]or k:hc(0b101010,0b1101001,-0x3577))or a+0b1010100 end elseif a<=0x20 then if a>0b1011 then y,a,p,s,w=j,0x1f80/a,u,i[0x12],B elseif a<=0b100 then p=0b11 s=c+p a,d[s]=0b110011100/a,n p=0b100 s=c+p d[s]=h else y,p=0b101100,q[0x16]s=p-y a=v<y and(k.dc[0x2abc]or k:hc(0b100100,0,0x2abc))or(k.Xb[-0x1743]or k:bc(0b101011,0x3f1d74,4033087794,-0x1743))end else u,b=0x2a,q[0b1101]j,c,u=0b111010,b-u,q[0b110]u,b,h=d[c],u-j,1 n=c+h j,h=d[n],0b10 a,n=k.Xb[0x2232]or k:ac(0xdeaf,0x2232),c+h B,n=d[n],nil end elseif a<=0xd5 then if a>0x98 then if a>0x9e then s,p,y,w=s(p,y)s,g,t,h,n=0b11,w,y,p,s a=b==s and(k.dc[-0x7add]or k:fc(4160158030,2549284677,2549282988,-0x7add))or a+-0x37 else s=0b10 a=b==s and(k.dc[0x3dae]or k:hc(0b10,0b10,0x3dae))or 0b110011000-a end elseif a<0x93 then p,y=q[0b1011],0b1100 s=p-y a=v>y and 0b11110011-a or a+0b1111 elseif a<=0b10010011 then s,_=nil,_+s w,p,y=A,_,nil return s,p,y,w else p=0b11 s=c+p d[s]=n a,p=k.Xb[-0x464c]or k:bc(0x40cc9fff,1,0xb036067,-0x464c),0b100 s=c+p d[s]=h p=0b101 s=c+p d[s]=t end elseif a>=0b11111010 then if a<=0xfa then s=0b100 a=b==s and(k.Xb[-0x4680]or k:_c(0b1010,0x9682,0x6b,-0x4680))or 0xe86c/a else a,p=k.Xb[-0x492d]or k:_c(0,0x9688,0x47,-0x492d),k.h(p(y,w))end elseif a<=0b11101010 then a,n=0x5e26/a,s[1]else p=0b11 a,s=0x155-a,c+p d[s]=n end until false end end,function(k)return function(_,r,q,d,l,i,e)local a,c,n,b,o,m,h,j,p a=k.Xb[-0x6efc]or k:ac(0xde6f,-0x6efc)while true do if a>=0b10000010 then c,j,o=q[0b1001],q[0b110],0b111100 m=j-o a,b,n,o=k.Xb[-0x247b]or k:ac(0xdec7,-0x247b),d[m],0b110001,q[0b1101]j=o-n m=d[j]m[c]=b o,j=0x1a,q[0x1e]m,o=j-o,{}else j=o d[m]=j n,h,o,p=_,nil,nil,e return o,n,h,p end end end end,function(a,b,c,d,e)a.Xb[e]=a.b(b,a.b(a.a(4294967295,b*c),a.a(c*b,4294967295)))+(a.d(a.b(a.d(a.a(4294967295,b*c)),a.d(d)))+-a.a(b*c,4294967295)+-a.a(a.d(a.a(4294967295,b*c)),a.a(4294967295,b)))return a.Xb[e]end,function(a,b,c,d)a.ic[d]=a.d(a.a(a.d(c),a.d(b)))+(-c+(-a.c(a.d(b),a.b(c,b))+(a.b(a.a(c,b),a.c(b,4294967295))+b+(a.b(a.a(0xffff,c),a.a(0xffff,c))*a.a(a.a(c,0xffff),a.a(0xffff,c))+a.a(a.a(0xffff,c),a.d(a.a(c,0xffff)))*a.a(a.a(0xffff,c),a.d(a.a(c,0xffff)))-a.a(0xffff,c)*a.a(c,0xffff)))))return a.ic[d]end,function(a,b,c,d,e)a.Xb[e]=a.a(a.a(0xffff,b),a.a(a.c(c,0x968c),0xffff))*a.b(a.a(0xffff,a.c(c,0x968c)),a.a(0xffff,b))+a.a(a.d(a.a(b,0xffff)),a.a(a.c(c,0x968c),0xffff))*a.a(a.d(a.a(0xffff,a.c(c,0x968c))),a.a(b,0xffff))-a.a(b,0xffff)*a.a(a.c(c,0x968c),0xffff)+a.d(a.a(a.d(a.b(a.c(c,0x968c),b)),a.d(d)))return a.Xb[e]end,function(k)return function(_,r,q,d,l,i,e)local c,h,a,t,g,o,m,j,n,b a=k.Xb[0x71ae]or k:cc(3374261691,0x1c61df5f,0xa1f6062,0x71ae)while true do if a<0xb3 then m=j[o]o,j=m[0b11],m[1]n=j[o]d[b]=n g,n,t,h=e,nil,nil,_ return n,h,t,g else m,b=0x32,q[0b1101]o,c,j=0x37,b-m,q[0b110]j,m=1,j-o b=m==j d[c]=b n,h,a,b,j=q[0b1000],0b1000,k.Xb[-0x1504]or k:bc(1,3488897523,0x200a2273,-0x1504),q[0b11110],i[0b11101]o=n-h end end end end,function(k)return function(_,g,q,d,l,i,e)local c,o,a,b,j,n,m a=k.Xb[0x589e]or k:ac(0xdeb6,0x589e)repeat if a<0x5b then o,n,j=nil,e,_ return m,j,o,n else j,m=0b100011,q[0b11110]b=m-j o,c,j=0b111010,d[b],q[0b110]m=j-o j,o,a,b=q[0b1101],0b10101,k.dc[0x738c]or k:ec(0x37,0x738c),d[m]j,m=b/c,j-o d[m]=j m=nil end until false end end,function(k)return function(_,r,q,d,l,i,e)local p,a,o,h,b,n,t,g,u,j,c a=k.Xb[-0x6efc]or k:bc(2993484682,1,0x48020486,-0x6efc)repeat if a<=0b1101001 then if a<0x36 then if a<0b1100 then a=n and a+0b110011 or 0x101-a elseif a>0b1100 then a,o=k.Xb[-0x6de2]or k:ac(0xdedb,-0x6de2),j<=u else o=not n a=o and(k.Xb[-0x6129]or k:_c(1,0x969c,0b10000100,-0x6129))or(k.Xb[0x77e7]or k:ac(0xde99,0x77e7))end elseif a<=0x38 then if a<=0x36 then n,p=o,0xfa a=n and(k.Xb[-0x2a66]or k:_c(0,0x961c,0x72,-0x2a66))or 0b111011-a else _,n=_+n,nil h,g,t=_,e,nil return n,h,t,g end else n=0 o=b>n a=o and 0xb7c/a or 0x1626/a end elseif a<=0x95 then if a>0x82 then a,o=0b100001001-a,u<=j elseif a<=0x74 then a=o and 0b10101010-a or a+-0b1011 else b,a,u=q[0b1101],k.Xb[0x48d]or k:bc(1,0x6b5bf22d,2491416924,0x48d),0b11011 c,j=b-u,0b10 u=c+j b,o=d[u],1 j=c+o o,u=d[c],d[j]j=o+b d[c]=j h=0 n=b>h end elseif a<=0b11110010 then a,h,t=k.Xb[-0x29de]or k:cc(0x5674b1dd,0x61b048e1,0x2751a6dc,-0x29de),q[0b1011],0b1000 n=h-t else h,t=q[0x16],0b111000 n=h-t a=p>t and 0x3720/a or 0x675c/a end until false end end,function(e,f,...)local h={...}local d=select("#",...)for i=1,d do e[f+i-1]=h[i]end end,function(k)return function(_,r,q,d,l,i,e)local o,j,n,b,p,a,c,h,m a=k.Xb[0x669d]or k:bc(2409170607,1,0x200231e4,0x669d)while true do if a<0b10100100 then if a<0x4a then a,o=0b11100100-a,j elseif a>0x4a then _,o=_+o,nil p,h,n=e,nil,_ return o,n,h,p else a,o=k.dc[-0x12dc]or k:hc(0x18,0x36,-0x12dc),b end elseif a>=0b10111011 then if a<=0b10111011 then o=n==h a=o and(k.Xb[-0x29d0]or k:ac(0xdee0,-0x29d0))or a+0b11100 else a=o and(k.dc[-0x12dc]or k:ec(0x4e,-0x12dc))or 0x3e26/a end else b,m=q[0b1101],0b1011 m,c,j=q[0x16],b-m,0b110101 o,b,j=0x16,m-j,q[0b110]m,o,n=j-o,q[0b1011],0x38 a,h,n,j=k.dc[-0x374a]or k:fc(0x75dc2a77,3868769014,0x649829bb,-0x374a),d[m],d[c],o-n end end end end,function(k)return function(_,g,q,d,l,i,e)local a,n,m,b,c,j,o a=k.Xb[-0x4e7e]or k:bc(0x1e,0x594c299,0x88020ff,-0x4e7e)while true do if a>=0xee then o,j=0x1d,q[0b110]m=j-o o,n,b=q[0b11110],0b111001,d[m]j=o-n a,m=k.Xb[-0x4fbe]or k:bc(2864482459,1,0x510273ca,-0x4fbe),d[j]c,m,j=b<=m,q[0b1101],0b101000 b=m-j d[b]=c b=nil else o,j,m=e,nil,_ return b,m,j,o end end end end,function(k)return function(_,g,q,d,l,i,e)local n,b,a,m,j,c,o a=k.Xb[-0x4680]or k:cc(0x7768edff,0xc24bc,0x638f9,-0x4680)while true do if a<0x6f then n,o,j=e,nil,_ return m,j,o,n else m,b=0x12,q[0b110]m,c,j=q[0b11110],b-m,0b1001 b,o,j=m-j,0x10,q[0b1101]n,m,o=d[b],j-o,d[c]j=o>n a,d[m]=k.dc[-0x74c]or k:gc(0x12,0x51,-0x74c),j m=nil end end end end,function(k)return function(_,r,q,d,l,i,e)local c,a,h,o,b,j,m,n a=k.Xb[-0x4680]or k:bc(3667634671,1,0x40147f,-0x4680)repeat if a>0b1101111 then o,h,n=_,e,nil return j,o,n,h else j,c,m=0x34,q[0b1001],q[0b1101]b,j=m-j,i[0b11]m=j[c]d[b]=m m,j=q[0b110],0x29 j,b={},m-j a,m=k.Xb[-0x1274]or k:_c(0b1000000,0x96dc,0b11110011,-0x1274),j d[b]=m j=nil end until false end end,function(k)local i,e,n,c,b,_,j,m,q,o,a,d,l,g a=0b10001011 repeat if a>0xee then i,e=c.insert,c.pack a,l=0b11,{[0b11]=0b10,[0b10]=l}l[1]=l i={[0b11]=0b10,[0b10]=i}i[1]=i e={[0b11]=0b10,[0b10]=e}e[1]=e n=bit32 o,j,m,c,b=n.rshift,n.lshift,n.bor,n.bxor,n.band elseif a>0b10001011 then n=n()return n elseif a>0b11 then l=string q,d,_,g=l.unpack,l.rep,l.sub,l.pack _={[0b11]=0b10,[0b10]=_}_[1]=_ g={[0b11]=0b10,[0b10]=g}g[1]=g q={[0b11]=0b10,[0b10]=q}q[1]=q d={[0b11]=0b10,[0b10]=d}d[1]=d c=table a,l=0xfa,c.unpack else c={[0b11]=0b10,[0b10]=c}c[1]=c b={[0b11]=0b10,[0b10]=b}a,b[1]=a+0b11101011,b m={[0b11]=0b10,[0b10]=m}m[1]=m j={[0b11]=0b10,[0b10]=j}j[1]=j o={[0b11]=0b10,[0b10]=o}o[1]=o n=k:w{b,c,m,j,o,_,d,e,q,g,l,i}end until false end,function(k)return function(_,g,q,d,l,i,e)local j,c,b,o,m,n j,m,c=0x1d,q[0b1101],q[0b1001]b=m-j d[b]=c j,m=0x18,q[0b110]b,m=m-j,nil d[b]=m o,n,j,m=nil,e,_,nil return m,j,o,n end end,function(a,b,c)a.Xb[c]=a.c(b,0xdeed)return a.Xb[c]end,function(k)return function(_,r,q,d,l,i,e)local c,n,t,a,h,g,b,j,m,o a=k.Xb[-0x72c4]or k:ac(0xde4e,-0x72c4)while true do if a<=0xa3 then a,m,b=k.Xb[0x6456]or k:ac(0xde1b,0x6456),0b110,q[0b1101]m,o,n,c=i[0b11101],q[0b110],0b10011,b-m j=o-n b=m[j]j,m=b[0b11],b[1]o=m[j]d[c]=o h,t=q[0b1000],0b1011 else n=h-t t,o,h=0b100100,d[n],q[0x1e]h,n=not o,h-t d[n]=h n,h,t,g=nil,_,nil,e return n,h,t,g end end end end,function(_,a)return function()local c c=function(ra,ga,ia,ka,ma)local na,oa,pa,qa=ra[ga],ra[ia],ra[ka],ra[ma]local ea na=a[1][1][a[1][0b11]](na+oa,4294967295)ea=a[0b10][1][a[0b10][0b11]](qa,na)qa=a[1][1][a[1][0b11]](a[0b11][1][a[0b11][0b11]](a[0b100][1][a[0b100][0b11]](ea,0b10000),a[0b101][1][a[0b101][0b11]](ea,0x10)),4294967295)pa=a[1][1][a[1][0b11]](pa+qa,4294967295)ea=a[0b10][1][a[0b10][0b11]](oa,pa)oa=a[1][1][a[1][0b11]](a[0b11][1][a[0b11][0b11]](a[0b100][1][a[0b100][0b11]](ea,0b1100),a[0b101][1][a[0b101][0b11]](ea,0b10100)),4294967295)na=a[1][1][a[1][0b11]](na+oa,4294967295)ea=a[0b10][1][a[0b10][0b11]](qa,na)qa=a[1][1][a[1][0b11]](a[0b11][1][a[0b11][0b11]](a[0b100][1][a[0b100][0b11]](ea,0b1000),a[0b101][1][a[0b101][0b11]](ea,0x18)),4294967295)pa=a[1][1][a[1][0b11]](pa+qa,4294967295)ea=a[0b10][1][a[0b10][0b11]](oa,pa)oa=a[1][1][a[1][0b11]](a[0b11][1][a[0b11][0b11]](a[0b100][1][a[0b100][0b11]](ea,0b111),a[0b101][1][a[0b101][0b11]](ea,0b11001)),4294967295)ra[ga],ra[ia],ra[ka],ra[ma]=na,oa,pa,qa return ra end do c={[0b11]=0b10,[0b10]=c}c[1]=c end local sa={0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0}do sa={[0b11]=0b10,[0b10]=sa}sa[1]=sa end local ta={0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0}do ta={[0b11]=0b10,[0b10]=ta}ta[1]=ta end return _:x{a[0b10],a[0b110],a[0b1010],a[0b1001],a[0b1011],c,a[0b111],a[0b1100],a[0b1000],a[1],ta,sa}end end,function(k,f)return function(_,r,q,d,l,i,v)local t,a,o,y,b,u,w,j,p,c,g,s,h,e,n a=k.dc[0x375b]or k:fc(4290375541,3288976319,3288976016,0x375b)while true do if a<0b10010010 then if a<=0x52 then if a<=0b110111 then if a>=0x31 then if a>0x31 then a=h>t and a+-0x11 or(k.Xb[-0xb0d]or k:ac(0xde3d,-0xb0d))else e={}e[0b11]=y a,e[1]=k.dc[-0x727b]or k:ec(0b10011100,-0x727b),d w=e r[y]=w end elseif a>0b101 then h=o a,_=k.Xb[-0x5894]or k:cc(0x890af3d,0x2112d9db,2769996840,-0x5894),h else u=u(j)n,a,o=0x34,0b1110011-a,q[0b1101]j=o-n end elseif a>0b111001 then o=o(n,h)d[j]=o o,n,j,h,t=_,i[0x1d],i[0b11001],1,c g=h a=t~=t and 0b1111000-a or(k.Xb[-0x2bb2]or k:_c(0,0x96ee,0xbb,-0x2bb2))else n,o=0x21,q[0b101]h,n,j=0b1110,q[0b1000],o-n n,o=d[j],n-h d[o]=n t,h,n,o=v,nil,_,nil return o,n,h,t end elseif a>0b1101001 then a,n,h,o=a+-0x1c,b,u,f[1][1][f[1][0b11]]elseif a<=0x57 then if a<=0x53 then a=g<=0 and a+0x3f or 0b100110110-a else h=h+g a=g>0 and(k.Xb[-0x66c2]or k:_c(0,0x96cc,0xc1,-0x66c2))or 0x1c35/a end else y=s[0b110]e,w=nil,r[y]a=w==e and 0x9a-a or 0x3ffc/a end elseif a>=0xa6 then if a<0xd4 then if a>=0b11000001 then if a<=0xc1 then a=h>t and 0x1ca6/a or(k.Xb[-0x4a9a]or k:cc(0x765a61df,0x21d2,0x3425b,-0x4a9a))else a=g~=g and a+0b100 or(k.Xb[-0x7e77]or k:bc(0x6b7edaf3,1,2214601898,-0x7e77))end else p,s=1,j[o]o,p,y=o+p,s[0b1101],1 a=p==y and 0x4416/a or 0x13f-a end elseif a>=0xe3 then if a>0xe3 then a=g>0 and 0x35ed/a or(k.dc[-0x49e]or k:gc(0b1000000,0b10010000,-0x49e))else a=g~=g and a+-0b10111101 or(k.dc[0x1331]or k:gc(0x86,0xa4,0x1331))end else a=h<t and(k.Xb[-0x4102]or k:_c(0b100,0x96ac,0b110,-0x4102))or(k.dc[0x1331]or k:hc(0x3e,0x68,0x1331))end elseif a>0b10011100 then if a<=0xa2 then a=g<=0 and(k.dc[0x283e]or k:fc(4151834367,2807725626,2807199078,0x283e))or(k.Xb[0x51a4]or k:bc(1,4112039143,0x22000b6,0x51a4))else b,u=q[0b110],0b110110 u,a,o,n,c=i[0b1100],k.dc[0x3c1f]or k:gc(0b101,0b100,0x3c1f),q[0x1e],0b10100,b-u j=o-n u,j,b=i[0b1111],c,u[j]end elseif a>=0x99 then if a>0x99 then a,u[h]=0b11110011-a,w else w=s[0b110]a,y=a+-0x42,n[w]u[h]=y end else a=h<t and(k.dc[0x51f9]or k:hc(0b11111,0b111,0x51f9))or(k.Xb[0x250e]or k:_c(0b10100000,0x962c,0xe3,0x250e))end end end end,function(k)return function(_,g,q,d,l,i,e)local n,m,c,o,a,j,b a=k.Xb[-0x4637]or k:cc(3683174109,0x7bad931,0x1c6be4fc,-0x4637)while true do if a>=0xd5 then o,j=0b11111,q[0b110]m=j-o o,n,b=q[0x1e],0x3b,d[m]j=o-n m=d[j]j,c,m=0b1101,b+m,q[0b1101]b=m-j d[b]=c a,b=k.Xb[0x1a98]or k:cc(3440264830,0x1f1d99cb,0x14315d5,0x1a98),nil else o,j,m=e,nil,_ return b,m,j,o end end end end,function(a,b,c,d)a.ic[d]=-a.b(a.c(a.c(b,0x6425),c),a.c(c,c))+(0b10*a.d(c)+(a.b(a.a(a.c(b,0x6425),0xffff),a.a(c,0xffff))*a.a(a.a(a.c(b,0x6425),0xffff),a.a(0xffff,c))+a.a(a.a(a.c(b,0x6425),0xffff),a.d(a.a(0xffff,c)))*a.a(a.d(a.a(a.c(b,0x6425),0xffff)),a.a(0xffff,c))-a.a(0xffff,a.c(b,0x6425))*a.a(0xffff,c)+-a.d(a.a(a.c(b,0x6425),c))+-a.c(a.c(a.c(b,0x6425),4294967295),c))+c*0b10)return a.ic[d]end,function(k)return function(_,g,p,d,l,i,e)local j,o,c,m,b m,b=0b11011,p[0b1101]c,b=b-m,nil d[c]=b b,o,j,m=nil,e,nil,_ return b,m,j,o end end,function(k)return function(_,r,q,d,l,i,e)local h,b,o,n,c,m,a,j a=k.Xb[-0x534c]or k:_c(0x80,0x968c,0x80,-0x534c)while true do if a>=0b10000000 then b,m=q[0x1e],0b111 m,c,j=q[0b1101],b-m,0b111010 o,j,b=0b11001,q[0b110],m-j m=j-o o,n=d[m],d[c]a,j=k.Xb[-0xc40]or k:bc(2783079262,1,0x5a1c0496,-0xc40),o[n]d[b]=j j=nil else n,h,o=nil,e,_ return j,o,n,h end end end end,function(k,f)return function(_)local m,g,c,j,b,i,l,a,o,p,d,e,n a=0x5d repeat if a>=0x61 then if a>0b1100001 then l,d,i,p=g,f[0b11][1][f[0b11][0b11]],0b11000,f[1][1][f[1][0b11]]d=d(l,i)i,e,c,l=f[0b11][1][f[0b11][0b11]],g,0b10000,f[0b10][1][f[0b10][0b11]]i=i(e,c)e=0b11111111 l=l(i,e)c,i,b,e=g,f[0b10][1][f[0b10][0b11]],0b1000,f[0b11][1][f[0b11][0b11]]e=e(c,b)c=0b11111111 i=i(e,c)e,b,c=f[0b10][1][f[0b10][0b11]],0b11111111,g e=k.h(e(c,b))p=k.h(p(d,l,i,k.i(e)))return k.i(p)else c=0x55 o,j,e,c,n,m=p,_,g*c,"0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!#$%&()*+-;<=>?@^_`{|}~",p,_.sub m=m(j,o,n)c,j,b,o=c.find,1,c,true c=c(b,m,j,o)e,a,i=1,0b111001,e+c g=i-e end elseif a>0b111001 then g,d,p=0,0b101,1 l=p a=(d~=d or(l>0 and p>d or(l<=0 or l~=l)and p<d))and 0b11010000 or 0b1100001 else p=p+l a=(l>0 and p>d or l<=0 and p<d or l~=l)and 0x2e50/a or 0b1100001 end until false end end,function(k,f)return function(_,g)local e,j,b,a,l,i,m,d,c,n,o,q a=0b10100111 repeat if a>0x56 then if a>=0xbd then if a<=0b11001001 then if a<=0xbe then if a>0xbd then a,c=0b100001110-a,k.h(c(b,k.i(m)))else a=d>l and 0x375f/a or 0xd6 end else c,j,b,m,e=f[0b11][1][f[0b11][0b11]],1,f[0b10][1][f[0b10][0b11]],_,f[1][1][f[1][0b11]]a,j=0x21,d+j end else a=i<=0 and 0b101001110-a or 0b1100010 end elseif a<0b1111000 then if a>0x5f then a=i~=i and 0b1001011 or 0x4cf2/a else a=d>l and 0b1001011 or a+-0b111010 end elseif a<=0b1111000 then a=d<l and 0b1001011 or 0b1100010 else q,e,c,d="",#_,1,0 l,i=e-c,c a=l~=l and 0x4b or 0x53 end elseif a>=0b111100 then if a>0x50 then if a>0b1010011 then a=d<l and a+-0b1011 or 0b11001001 else a=i>0 and 0xb2-a or 0x78-a end elseif a<0b1001011 then a,m=0b11111010-a,k.h(m(j,o))elseif a<=0b1001011 then return q else a,e=0b10000100-a,e(k.i(c))q=q..e end elseif a>=0x25 then if a>0b110100 then n=#g a,n,o=a+1,1,d%n o=o+n elseif a>0b100101 then d=d+i a=i>0 and 0xbd or 0x2b78/a else a=i~=i and 0x56 or 0b101001101/a end elseif a<=0b1001 then a=i<=0 and 0b1010110 or a+0b11000000 else a,b=0x79b/a,b(m,j)m,j=f[0b10][1][f[0b10][0b11]],g end until false end end,function(k)return function(_,r,q,d,l,i,e)local p,m,c,h,j,n,o,a,b a=k.dc[-0xcfd]or k:fc(0x31ff49e2,0x765adb2b,0x305a48af,-0xcfd)repeat if a>0x73 then n=0b10101 h,j,n=0b10010,o-n,q[0b1000]n,o=d[j],n-h d[o]=n n,o,p,h=_,nil,e,nil return o,n,h,p else a,b,m=k.Xb[0x39ad]or k:cc(3861259142,0xeae5ad2,0x19189ae,0x39ad),q[0b1101],0b1111 o,c,j=0b1110,b-m,q[0b110]m=j-o b,n,o=d[m],0b11000,q[0b11110]j=o-n m=d[j]j=b*m d[c]=j o=q[0b101]end until false end end,function(k)return function(_,r,q,d,l,i,e)local b,p,h,c,j,u,o,s,n,a,t a=k.dc[-0x199e]or k:gc(0b1000,0b1001100,-0x199e)repeat if a<=0x75 then if a>0b1001100 then o=n~=h a=o and a+0x35 or(k.dc[-0x23e8]or k:hc(0b1101,0b111011,-0x23e8))elseif a<=0b1001000 then if a>0x23 then s,p=0b1010,0b11111110 a=o and(k.Xb[-0x534c]or k:bc(0x579dc680,1,2151819519,-0x534c))or(k.Xb[0x4c8d]or k:bc(1,0x2a09bf7b,2166489255,0x4c8d))else o=u a=s<=p and a+0x5d or 0x46-a end else u,b=0x35,q[0b110]j,u,c=0b1011,q[0b1101],b-u b,a,o,j=u-j,k.dc[-0x4665]or k:ec(0x75,-0x4665),0x1b,q[0b10110]o,u,n=q[0b1011],j-o,0b11100 h,n,j=d[c],d[b],o-n end elseif a>0b10000000 then a,o=k.Xb[-0x7d3]or k:_c(0,0x968c,0b1001000,-0x7d3),j else _,o=_+o,nil n,t,h=_,e,nil return o,n,h,t end until false end end,function(k)return function(_,r,q,d,l,i,v)local a,b,p,j,u,e,x,t,w,s,h,n,g,o,c a=k.Xb[-0x3255]or k:bc(0x6c1f12db,1,2459977179,-0x3255)repeat if a<0b1110011 then if a>0x1d then if a<=0x2e then a,s,g=0b1001011-a,1,b+t v=g-s else n,h=d[b],i[0b10010]x,t,a,g,s=1,n,k.Xb[-0x3085]or k:cc(3897549819,0x1f472,0xefb45,-0x3085),i[0x1a],d p,x=b+x,b+o end elseif a<0x1c then n,o,u=0x2b,q[0b101],j-o j,n=o-n,1 n,o=0,u-n a=u==n and a+0xad or(k.Xb[-0x2ea6]or k:_c(0x22,0x968e,0b111100,-0x2ea6))elseif a<=0b11100 then a,g=k.Xb[-0x33f4]or k:bc(0x597503dd,1,0x282703f,-0x33f4),1 t=j-g else s,a,x,p,g,e,w=h,a+0x60,t,1,i[0b10111],d,b end elseif a<0b10101110 then if a<=0x7d then if a<=0b1110011 then a,t=0x3ca5/a,k.h(t(k.i(g)))else g(s,p,x,w,e)s,g,x,p=_,nil,v,nil return g,s,p,x end else h=h(k.i(t))g,t=0,h.n a=j~=g and a+-0b1101011 or(k.Xb[0x3dc0]or k:ac(0xdec3,0x3dc0))end elseif a<=0b11011011 then if a<=0b10101110 then a,o=k.Xb[-0x2ea6]or k:cc(0x3a5b2eff,0x15cca46e,0x2e58779a,-0x2ea6),v-b else u,b=0x24,q[0b110]j,c,u=0x39,b-u,q[0b1101]b,j=u-j,d[c]u=#j a,d[b]=k.Xb[0x24d4]or k:bc(3811788139,1,0x1c489a95,0x24d4),u j,u=0x2f,q[0x1e]o,b,j=0x33,u-j,q[0b1000]end else a,g=k.Xb[-0x1504]or k:ac(0xde9e,-0x1504),k.h(g(s,p,x))end until false end end,function(k)return function(_,g,q,d,l,i,e)local b,m,c,o,n,j c,j,m=q[0b1001],0b11101,q[0b110]b,o,j=m-j,0b10,q[0b1101]m,o=j-o,d[b]j=o[c]d[m]=j m,n,j,o=nil,e,_,nil return m,j,o,n end end,function(k)return function(_,g,q,d,l,i,e)local m,j,n,b,c,o b,m=q[0b1101],0x12 c,b=b-m,nil d[c]=b j,m=0b1000,q[0b110]m,b=nil,m-j d[b]=m m,j,o,n=nil,_,nil,e return m,j,o,n end end,function(k)return function(_,r,q,d,l,i,e)local c,n,p,h,o,u,b,t,a,s,j a=k.dc[0x24c5]or k:gc(0b110000,0b110110,0x24c5)while true do if a<=0b10100101 then if a>0b110110 then o,_=nil,_+o h,n,t=nil,_,e return o,n,h,t elseif a>0x16 then p,b,s,u=0b11100111,q[0b1101],0b1101011,0b110100 c,j,u=b-u,0b1110,q[0b1011]o,j,b=0b10,q[0b110],u-j j,n,u=q[0b10110],d[c],j-o h=d[u]o=n<=h a=o and(k.Xb[0x6a3a]or k:bc(1,2341769983,0x422cff,0x6a3a))or(k.dc[0x3f72]or k:gc(0x16,0b100,0x3f72))else a=o and(k.Xb[-0x4352]or k:cc(3319074733,0x2122b04,0xd39d7,-0x4352))or(k.dc[0x62d]or k:gc(0b10110110,0xd6,0x62d))end elseif a<=0xf6 then a,o=k.dc[0x375b]or k:gc(0x25,0b10000100,0x375b),j else o=b a=s<p and a+-0b11101001 or 0xf50a/a end end end end,function(k,f)return function()local z,l,C,x,b,h,E,r,p,J,s,o,G,_,g,y,H,F,n,I,q,v,j,i,t,D,d,w,B,u,a,A,e,c a=k.ic[0x144e]or k:kc(0b1010,0b1000101,0x144e)repeat if a<=0x2aa then if a<0x142 then if a>=0xa8 then if a>0b11100110 then if a<0b100000110 then if a<0xf5 then if a<0b11101101 then if a<=0xea then if a<0xe9 then C=0 i,F,c=C,0b100,1 a=F~=F and a+-0b11000100 or 0x32f-a elseif a<=0b11101001 then i=i+c a=c>0 and(k.ic[0x5d1]or k:jc(0x39bf1a50,0x44000461,0x5d1))or 0xc62-a else j,o=0x6a,0b1111001 a=b<=j and(k.ic[0xb9e]or k:kc(0x300,0x287,0xb9e))or 0x309de/a end elseif a<=0xeb then w,E,y,a,e="B",f[0b10][1][f[0b10][0b11]],f[0b1001][1][f[0b1001][0b11]],k.dc[0x1d8b]or k:gc(0x80b,0b111111100,0x1d8b),f[0b100][1][f[0b100][0b11]]else j=0b1101001 H=j a=o<=j and(k.dc[0x6a91]or k:gc(0,0x50,0x6a91))or(k.Xb[0x6610]or k:cc(3537487671,0x2cc65cb,0x2539aab4,0x6610))end elseif a>0b11110001 then if a<=0b11110010 then j=0x22 a=b>j and 0x3265a/a or 0x2b9-a else d,g,C,J,v,u,x=0b10011010,0xff,0,0xc3,0b10101001,0xf7,0xb7 i,F,c=C,0b100,1 a=F~=F and 0b101110001-a or a+0xe06 end elseif a<0xf0 then if a<=0xed then j=0b11100 a=b<=j and 0x40e-a or(k.dc[0x6355]or k:hc(0b101000,0b101011000,0x6355))else j=0b10110100 a,H=0x20f7b/a,j end elseif a>0xf0 then a,B,n=0xd74-a,b,0b10000000 else j=0b1010000 a=b<=j and(k.dc[0x5c28]or k:ec(0b100011,0x5c28))or(k.Xb[-0x130c]or k:ac(0xde09,-0x130c))end elseif a<0b11111011 then if a<=0b11111000 then if a<=0xf6 then if a<=0xf5 then j=0b1000001 a=b<=j and(k.dc[0x5ba5]or k:ec(0b111100101,0x5ba5))or 0x1a32e/a else b=1 a=F==b and(k.Xb[0x15ba]or k:cc(0x597f2634,0x619ad18f,0x40e614b9,0x15ba))or a+-0x4e end else a,c=a+-0x48,b end elseif a>0b11111001 then j=0x1b a=b>=j and 0x39e-a or(k.ic[0x7381]or k:lc(4022803193,4293343215,4022820855,0x7381))else a,y,t,s,p,h,D=k.ic[-0x3153]or k:kc(0x200,0x428,-0x3153),0b1111111,b,f[0b1011][1][f[0b1011][0b11]],n,f[0b111][1][f[0b111][0b11]],f[0b1100][1][f[0b1100][0b11]]end elseif a>0xff then if a>0x102 then a,B=k.Xb[0x2fdb]or k:bc(1,0x65f649db,0x1a0817fb,0x2fdb),n else B=0b1100001 a=H<=B and a+0b1011010 or 0x32c-a end elseif a>0xfe then j=0b1100111 a=b>j and(k.dc[0x4745]or k:gc(0b10,0x2b,0x4745))or 0b100100000-a elseif a<0b11111100 then a,t=0x27285/a,0 elseif a<=0xfc then o,I,g,c=0b10011000,0b1001011,0b11011110,F a,i=0x3b10/a,c else C[0b111]=r F={}i=F C[1]=i G=C return G end elseif a>=0b100011111 then if a>=0x131 then if a<=0x134 then if a>=0b100110011 then if a<=0x133 then j=0b11 H=j a=I<j and a+0x228 or 0x2a58f/a else H=j a=I>=g and(k.ic[-0x6b6c]or k:jc(0x23043db,3250946527,-0x6b6c))or(k.ic[0xdde]or k:kc(0b10000000,0b1010011,0xdde))end elseif a>0x131 then j=0b1001111 a=b<=j and(k.dc[0x56d5]or k:gc(0x288,0x140,0x56d5))or(k.dc[-0x1687]or k:ec(0x28a,-0x1687))else B=0b1111111 a=H<=B and(k.Xb[-0x62ba]or k:bc(0x5631afbe,1,2311586135,-0x62ba))or 0x377-a end elseif a<=0b100111001 then a,j[0b1101]=0xa0c78/a,B h,t,D,s=f[0b1001][1][f[0b1001][0b11]],"B",f[0b100][1][f[0b100][0b11]],f[0b10][1][f[0b10][0b11]]else a,n=a+0xb8,t end elseif a<0x12a then if a>0x125 then a,n=0x2979c/a,t elseif a>0x11f then j=0x2a a,H=k.Xb[0x6610]or k:_c(0b100000,0x94ac,0x35,0x6610),j else a,B=k.ic[0xe38]or k:kc(0x2a0,0x269,0xe38),n end elseif a<0b100101111 then j[0x16]=B a,t,s,h,D=k.dc[0x254a]or k:ec(0xf4e,0x254a),"B",f[0b10][1][f[0b10][0b11]],f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]]elseif a>0x12f then j=0b11110000 H=j a=o<=j and 0x365-a or a+0x297 else a,j=0x29cbb/a,0x7f H=j end elseif a>0x110 then if a>=0b100011011 then if a>0b100011101 then j=0x38 H=j a=o<j and(k.Xb[-0x3b26]or k:ac(0xdfe7,-0x3b26))or(k.ic[0b110100101]or k:mc(0xddc15bb,0xddc1f54,0b111101010,0x1a5))elseif a>0b100011011 then n,t,h,B,a,x,v="B",f[0b10][1][f[0b10][0b11]],f[0b100][1][f[0b100][0b11]],f[0b1001][1][f[0b1001][0b11]],k.dc[0x3907]or k:ec(0x3ed,0x3907),0xa0,0b1111110 else j=j+n a=n>0 and(k.dc[-0x3823]or k:fc(0x5d6fef4e,0x367e2eac,0x146e2aba,-0x3823))or(k.ic[-0x54bd]or k:kc(0x809,0x4a1,-0x54bd))end elseif a>0x116 then j,o=0b1001,0b11011011 a=b<j and(k.ic[-0x40f6]or k:mc(4171854113,4171856665,0x2cd,-0x40f6))or 0x338-a else a,h,D,n,t=0x24c94/a,k.Xb[0x34e3]or k:Yb(k.q"oyd~",k.q"p#",0x34e3),f[0b10][1][f[0b10][0b11]],f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]]end elseif a<0b100001100 then if a>=0b100001010 then if a<=0x10a then j=0xf0 a,H=0x24b12/a,j else B=0x27 a=H>=B and 0x350fa/a or 0x3b5-a end else j=0x69 H=j a=I>j and(k.ic[0x33f0]or k:mc(0x5695b27e,0x5695b8c6,0b1001,0x33f0))or a+0b100101111 end elseif a>0b100001111 then i=i+c a=c>0 and 0xb77-a or 0xde870/a elseif a<=0x10c then j=0b110 a=b<=j and a+0x12 or(k.ic[0x5297]or k:jc(0x1cad8fd3,0x60520797,0x5297))else a,D=k.dc[-0x607a]or k:fc(3744430067,0x1a72b11a,0x1a223038,-0x607a),s end elseif a>0b11001010 then if a<0b11011000 then if a<=0xd2 then if a>=0xd0 then if a<=0xd1 then if a>0b11010000 then a,j[0x1e]=k.dc[-0x62a7]or k:gc(0x19c,0b101111101,-0x62a7),B else j=0x6a a=b>=j and 0b110111010-a or 0x36f-a end else j=0x27 a,H=0x1cf7a/a,j end elseif a>0b11001100 then j=0xc0 a=b<=j and(k.Xb[-0x634d]or k:_c(0b10,0x969c,0b10000110,-0x634d))or(k.ic[0xe87]or k:jc(3417323480,0x344d0932,0xe87))elseif a>0xcb then n=0 a=B==n and(k.ic[0x5e5f]or k:mc(2624359177,2624356753,0b11,0x5e5f))or 0xfb-a else a,t=k.Xb[-0x3692]or k:ac(0xdd61,-0x3692),D end elseif a>0b11010101 then if a<=0b11010110 then o,j=0xdd,0b10011000 a=b>j and(k.dc[0x3dae]or k:hc(0b10,0b10,0x3dae))or(k.dc[0x682f]or k:fc(3992665850,2831728539,2831695298,0x682f))else j=0x37 a=b<=j and(k.ic[0x75ec]or k:jc(4008052634,0x1198add,0x75ec))or(k.dc[0x514c]or k:hc(0x70,0x1c1,0x514c))end elseif a<0b11010100 then B,j=G,1 n=j a=B~=B and 0x24c-a or(k.dc[-0xbd2]or k:fc(3551784703,4064787167,3523452968,-0xbd2))elseif a>0xd4 then j=0b10100110 a=b<=j and 0x22bcc/a or(k.ic[0x6c63]or k:lc(3224603593,3744988959,3237186551,0x6c63))else j=0b10011 a=b<j and 0x16edc/a or(k.dc[-0x25a9]or k:fc(4278163291,4023753831,4006973998,-0x25a9))end elseif a<=0b11011111 then if a<=0b11011011 then if a>0b11011010 then j=0xf0 a,H=k.ic[0x1a5]or k:lc(2219827711,2228215754,3211788254,0x1a5),j elseif a>=0xd9 then if a<=0b11011001 then a,x,b=k.dc[0x1442]or k:hc(0x6d,0x3f,0x1442),0b1001011,H else p,s,y,w,E,a,e=B,f[0b111][1][f[0b111][0b11]],f[0b1100][1][f[0b1100][0b11]],f[0b1011][1][f[0b1011][0b11]],0b1111111,k.Xb[0x3d2a]or k:_c(0x208,0x968c,0x72e,0x3d2a),D end else j=0x8a a=b<=j and 0b11011111-a or a+-0xd3 end elseif a>0b11011100 then G=0 a=q==G and(k.Xb[0xea8]or k:ac(0xdea7,0xea8))or(k.Xb[-0x72bd]or k:cc(0x4339182e,0x380e13d7,2222286432,-0x72bd))else p,a,s,D,t=f[0b10][1][f[0b10][0b11]],k.Xb[0x47db]or k:cc(0x482dde7f,0x15d0df,0xfaf292,0x47db),f[0b100][1][f[0b100][0b11]],"B",f[0b1001][1][f[0b1001][0b11]]end elseif a>=0xe3 then if a<=0b11100100 then if a>0xe3 then j=0b1010111 a=b>=j and(k.dc[0x7bc3]or k:gc(0b10001,0x233,0x7bc3))or(k.ic[0x36cb]or k:lc(0x6ef4a74,0x66ffc8f3,2666490874,0x36cb))else a,j=k.ic[0b110100101]or k:lc(0x5ccd56e0,0x7ccd7def,3757954219,0b110100101),0x34 H=j end else j=0b1110 a=b<j and(k.Xb[0x63b9]or k:_c(1,0x968d,0x43,0x63b9))or(k.Xb[-0x5fdd]or k:ac(0xde24,-0x5fdd))end elseif a>0b11100000 then a,G=k.Xb[0x2fac]or k:_c(0b1000,0x968d,0b1100100,0x2fac),C else n=0 D,h,t=1,n,0b100 a=t~=t and 0x23e0/a or 0x5ff-a end elseif a>0b10111010 then if a>=0xc4 then if a<0xc8 then if a>=0b11000101 then if a<=0xc5 then j=0b1110 a=b>j and(k.Xb[-0x751c]or k:bc(1,3694264303,0x2000275,-0x751c))or(k.ic[-0x6a6e]or k:jc(3348502270,0x20210fd0,-0x6a6e))else c=c+H a=H>0 and 0x61428/a or 0x8d6-a end else a,b=0xc7-a,H end elseif a>=0xc9 then if a<=0xc9 then j=0x17 a=b<j and 0xa674/a or 0xba15/a else a,B=k.ic[-0x2920]or k:kc(0x204,0x229,-0x2920),n end else b,c=0b10,nil a=F==b and(k.Xb[-0x1504]or k:_c(0x32,0x969e,0b1000001,-0x1504))or a+-0b10011010 end elseif a>0b10111101 then if a<=0xbf then a,B=0x1721/a,j H=B else C,a,i=f[0b1010][1][f[0b1010][0b11]],k.Xb[0x1b6e]or k:_c(0x442,0x92cc,0b100000010,0x1b6e),G end elseif a<=0xbc then if a<=0b10111011 then j=0x5a a=b>j and 0x1ba-a or(k.ic[-0x7c57]or k:jc(2917766103,0x521600f0,-0x7c57))else n,h,a,B,j=f[0b100][1][f[0b100][0b11]],f[0b10][1][f[0b10][0b11]],0x45b-a,"B",f[0b1001][1][f[0b1001][0b11]]end else j=0b100 a=b>j and(k.dc[0x488a]or k:fc(3211708031,4252815083,3178021637,0x488a))or 0x267-a end elseif a>=0b10110000 then if a<0b10110111 then if a<0b10110010 then a=0x5d80/a elseif a<=0b10110010 then j=0xa9 a=b>j and 0x34a-a or 0x18a3e/a else a,j=0x73e2/a,B end elseif a>=0xb9 then if a>0xb9 then r=0x75 a=_~=r and(k.Xb[0x479e]or k:bc(1,3456534457,0x218920bd,0x479e))or(k.Xb[-0x2ad1]or k:bc(0b11011,0x6bcfe25,0xa013227,-0x2ad1))else G=0 i,F,C=0b100,1,G a=i~=i and(k.dc[0x2eef]or k:fc(0x6dff7f1f,2725967771,0x207a7677,0x2eef))or 0x2f2-a end elseif a>0xb7 then j=0x38 a,H=k.dc[0x68c6]or k:hc(0x22,0x213,0x68c6),j else a,B=a+0x1a0,n end elseif a>=0xac then if a>=0xad then if a>0b10101101 then a,b,I=k.dc[-0x2f10]or k:ec(0x10,-0x2f10),H,0b11100101 else a,t,h=k.Xb[0x3389]or k:_c(0xc00,0x9ccc,0x9fc,0x3389),0x80,j end else a,h,j,H,B,t,n=0x849c8/a,b,C,f[0b111][1][f[0b111][0b11]],f[0b1100][1][f[0b1100][0b11]],0x7f,f[0b1011][1][f[0b1011][0b11]]end elseif a<=0b10101001 then if a<=0xa8 then b=0b110 a=F==b and 0xcd-a or(k.Xb[0x4c7d]or k:cc(3801603834,0x836f01,0x849dc1,0x4c7d))else a,C=k.ic[0x5b09]or k:jc(0x1505af96,3768582200,0x5b09),i end else n,t,h,a,D=f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]],"B",k.dc[0x15c9]or k:ec(0x7f9,0x15c9),f[0b10][1][f[0b10][0b11]]end elseif a<=0x51 then if a<0x2a then if a>=0b10100 then if a>0b100011 then if a>0b100110 then if a>0x27 then h=n B=h a=x<=v and 0x3d1-a or(k.Xb[-0x47e7]or k:_c(0b1000,0x9688,0xcc,-0x47e7))else q=0 i,C,G=1,0b100,q a=C~=C and 0b1000101-a or(k.Xb[0x552]or k:_c(0x180,0x9698,0x361,0x552))end elseif a>=0b100101 then if a<=0x25 then b,j=f[1][1][f[1][0b11]],0 B,h,n=j,1,0b100 a=n~=n and(k.dc[-0x58d6]or k:hc(0b1100110,0x59,-0x58d6))or(k.dc[-0x786d]or k:ec(0x79c,-0x786d))else j,I=0b1011,0x53 a=b>=j and(k.ic[0x6bfd]or k:kc(0x20a,0x42,0x6bfd))or 0x13d-a end else i=C a,G=k.Xb[0x39ad]or k:ac(0xde6b,0x39ad),i end elseif a<0x1f then if a>=0b11101 then if a<=0b11101 then a,H,j=a+0x924,F,0x80 else o,a,G,x,I,v=0b100110,0b10100011-a,q,0x1d,0b1001111,0x9e r=G end else e,a,w=0x80,a+0xb1a,s end elseif a>0x21 then o,j=0b1001010,0b1001100 a=b<=j and(k.ic[-0x1bce]or k:mc(0x40c5606c,0x40c56aef,0x182,-0x1bce))or(k.Xb[0x112d]or k:bc(0x26,0x4e8afaf,0x4064a133,0x112d))elseif a>0x20 then j=0x62 a=b<j and 0x34d-a or(k.Xb[-0x24d3]or k:_c(0b1000,0x968d,0b10010011,-0x24d3))elseif a>0x1f then G=G+i a=i>0 and(k.Xb[0x4197]or k:_c(0x41,0x958d,0b111000001,0x4197))or a+0x69e else a,c=a+0b1101001,b[H]end elseif a<0b111 then if a<0b11 then if a<=1 then a,b,j,H,B=k.dc[-0x56e]or k:fc(3757544811,0x7a3b8dbf,0x5a337f75,-0x56e),f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]],"B",f[0b10][1][f[0b10][0b11]]else I,j,o=0xd8,0x33,0xaa a=b>j and(k.ic[0x4c0a]or k:lc(0x7bf4a65b,0x7ff7adbf,4227134972,0x4c0a))or 0xa0/a end elseif a<0b100 then n,B,h,a,H,j,t=f[0b1011][1][f[0b1011][0b11]],f[0b1100][1][f[0b1100][0b11]],b,0x1dbe/a,f[0b111][1][f[0b111][0b11]],C,0b1111111 elseif a<=0b100 then j=0b10110000 a=b>=j and 0x21c/a or(k.ic[-0x3cb8]or k:lc(0x62a5b5ce,3807885051,0x7badfdfd,-0x3cb8))else j,o=0b10010010,0xd7 a=b<=j and 0x3fc-a or(k.Xb[0x75bb]or k:bc(1,0x45208b7e,3097191423,0x75bb))end elseif a<=0b1111 then if a<0b1010 then if a>0b111 then a,s=a+0b111000,p else j=0b1111110 a=b<j and(k.ic[0x162a]or k:kc(0xc0,0x10a,0x162a))or(k.Xb[-0x23e9]or k:cc(2483599161,0x2eb452aa,0x199f42bd,-0x23e9))end elseif a>0b1010 then a=a+0b1111001 else G=G+i a=i>0 and(k.Xb[0x7f44]or k:cc(0x7b7ceff9,0x6ef15dcb,0x11915ef0,0x7f44))or(k.Xb[-0x1286]or k:cc(0x43e43f6b,0x169703b9,0x197bdd46,-0x1286))end elseif a>0b10000 then a,n=k.dc[-0x112]or k:hc(0b1110101,0x84,-0b100010010),h else j=0b1000111 a=b>j and(k.dc[0x7e91]or k:hc(0x7d,0b1110,0x7e91))or(k.dc[-0x12dc]or k:ec(0x4e,-0x12dc))end elseif a>=0b111011 then if a<=0x4a then if a<=0b1000000 then if a<0x3f then if a>0x3b then c,J,A,a,F=i,0x7a,0xa8,k.ic[0x14de]or k:jc(3726334687,0x20808afc,0x14de),f[0b1010][1][f[0b1010][0b11]]else B,H,a,j,n=f[0b100][1][f[0b100][0b11]],f[0b1001][1][f[0b1001][0b11]],k.Xb[-0xc2c]or k:bc(0x38d8e9fa,1,2248611810,-0xc2c),"B",f[0b10][1][f[0b10][0b11]]end elseif a>0b111111 then E,y,a,p,z,w,e=s,n,0x19c40/a,f[0b111][1][f[0b111][0b11]],0b1111111,f[0b1100][1][f[0b1100][0b11]],f[0b1011][1][f[0b1011][0b11]]else a,n=0x37b-a,""j=n end elseif a<0b1000101 then o,j=0b10111101,0b111 a=b<=j and 0b100000000-a or 0x69-a elseif a>0b1000101 then G=""a,r=0x4310/a,G else c=0/0 a=g<J and 0x1c3-a or(k.ic[-0x4863]or k:mc(2347548891,2347551342,0b1110111,-0x4863))end elseif a<0x4f then if a>0b1001011 then A,j=0b1010,0x20 a=b<j and 0x134-a or a+-0b1001100 else b=0b101 a=F==b and a+0b110110 or 0x19c8/a end elseif a>=0x50 then if a>0b1010000 then a,s,D=k.dc[0x6b73]or k:ec(0x412,0x6b73),0b10000000,n else j=0x2b a=b<j and(k.dc[0x24c5]or k:hc(0b1011,0b101011,0x24c5))or(k.ic[0x796a]or k:lc(0x18637bd8,4260887419,0x1a6b7fbb,0x796a))end else a,G,i,C,q=k.dc[-0x2d3f]or k:gc(0b101000000,0x11b,-0x2d3f),"B",f[0b10][1][f[0b10][0b11]],f[0b100][1][f[0b100][0b11]],f[0b1001][1][f[0b1001][0b11]]end elseif a>=0b101111 then if a>0x34 then if a>0x36 then H,j,n,a,B=f[0b1001][1][f[0b1001][0b11]],k.Xb[-0xe4b]or k:Yb(k.q"a3}",k.q"Oa",-0xe4b),f[0b10][1][f[0b10][0b11]],0xd37-a,f[0b100][1][f[0b100][0b11]]else j=0x26 a=b<j and 0x2d9-a or(k.Xb[-0x739f]or k:bc(2422736750,1,0x8944bfb,-0x739f))end elseif a<=0b110011 then if a>0b110000 then F=c a=x>=v and(k.dc[-0x1576]or k:ec(0x25e,-0x1576))or(k.dc[-0x15ea]or k:hc(0x76,0b1010010,-0x15ea))elseif a<=0b101111 then D="c"D,t=f[0b1001][1][f[0b1001][0b11]],D..B s,a,y,p=t,k.ic[0x619b]or k:mc(2749080879,2749083279,0xcdf,0x619b),f[0b10][1][f[0b10][0b11]],f[0b100][1][f[0b100][0b11]]else a,q=k.dc[-0xac8]or k:hc(0b1010,0x57,-0xac8),C end else j,n,a,h,B=f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]],a+0x642,f[0b10][1][f[0b10][0b11]],"B"end elseif a<0b101100 then if a>0b101010 then j=0x6f a=b>=j and a+0x251 or a+0xa5 else a,b=k.Xb[0x682e]or k:cc(3759635327,0x3b41ad5,0x1330dfe,0x682e),H end elseif a<=0b101101 then if a<=0x2c then F="c"F,i=f[0b1001][1][f[0b1001][0b11]],F..q b,a,H,c=f[0b100][1][f[0b100][0b11]],k.Xb[0x13b6]or k:_c(0xc00,0x98ac,0xcb0,0x13b6),f[0b10][1][f[0b10][0b11]],i else F,a,x=c,a+0x6a,0b10001101 end else b=0b11 a=F==b and 0xa3e/a or(k.dc[-0x29b]or k:hc(0x16,0b110101,-0x29b))end elseif a<0b10000111 then if a>=0b1110000 then if a<=0x7f then if a<=0x78 then if a>=0b1110101 then if a<=0x75 then C=C+F a=F>0 and 0xb6e-a or 0x129fc/a else j,a,h,B,n=f[0b1001][1][f[0b1001][0b11]],a+0xe2a,f[0b10][1][f[0b10][0b11]],"B",f[0b100][1][f[0b100][0b11]]end elseif a<=0b1110000 then _,x,a,v=r,0x19,0x5160/a,0b1101111 else a,c=0x3d18/a,1/-0 end elseif a>0b1111110 then i=i+c a=c>0 and(k.ic[0x6908]or k:kc(0x20,0xc49,0x6908))or(k.Xb[0x747a]or k:bc(1,3168471839,0x43203b3c,0x747a))else a,i=a+0x45,C G=i end elseif a>0b10000010 then if a<=0b10000101 then q,a,G=f[0b1010][1][f[0b1010][0b11]],k.dc[0x7772]or k:fc(3205459933,3203239367,3188526067,0x7772),r else C=0 a=G==C and(k.dc[-0x3345]or k:ec(0x8c,-0x3345))or(k.dc[0x3abe]or k:fc(3614433215,0x26cf8279,0x64f81a7,0x3abe))end elseif a<0b10000001 then j=0b11 a,H=k.ic[0x1a5]or k:kc(0x215,0x34,0x1a5),j elseif a>0b10000001 then B,o,I=0b111000,0xc2,0b1110011 a=H>=B and(k.Xb[-0x1911]or k:cc(0x7f679a4d,0x39d407,0x5ec977,-0x1911))or 0x397-a else a,c=k.dc[-0x4350]or k:hc(0x3a,0x4e,-0x4350),1/0 end elseif a<=0x5e then if a<=0b1011001 then if a<0x58 then if a<=0x54 then j=0b111001 a=b>=j and(k.dc[0x5052]or k:hc(0xed,0x22d,0x5052))or 0x468c/a else a,B,n=a+0xba8,b,0b10000000 end elseif a<=0x58 then b,J,g=0b100,0b11011,0xf8 a=F==b and(k.dc[-0x18b2]or k:hc(0b1000000,0b101,-0x18b2))or(k.ic[0x13cc]or k:jc(4206338515,0x80aff,0x13cc))else n,B,a,h,j=f[0b100][1][f[0b100][0b11]],"B",k.dc[0x5367]or k:ec(0x8c3,0x5367),f[0b10][1][f[0b10][0b11]],f[0b1001][1][f[0b1001][0b11]]end elseif a>0x5b then a,c=k.Xb[-0x1ae3]or k:_c(0x21,0x960e,0x87,-0x1ae3),b else b=0 B,j,H=1,0b100,b a=j~=j and 0xfb-a or 0x33f16/a end elseif a<0b1101001 then if a>0b1100001 then F=0 c,H,b=F,1,0b100 a=b~=b and(k.dc[-0x609c]or k:hc(0b11110100,0b1000,-0x609c))or 0x2bab7/a else F,C={},{}i=F C[0b11001]=i i=0 C[0x1b]=i C[0x11]=q a,F=k.dc[0x2bdc]or k:hc(0xac,0x52,0x2bdc),{}i=F C[0b1100]=i i=0 C[0b1010]=i C[0b1110]=i end elseif a<0x6d then B,a,j=0b10000000,k.dc[-0x416f]or k:ec(0x5b3,-0x416f),c elseif a<=0x6d then r=G a=x<v and(k.Xb[-0x7723]or k:cc(3979653610,0x9c98866,0x700a750,-0x7723))or(k.Xb[0x6456]or k:cc(0x3ec67efe,0x277f96,0xee9a,0x6456))else B,j,n,h,a,o="B",f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]],f[0b10][1][f[0b10][0b11]],a+0xd58,0xd0 end elseif a>=0x97 then if a>=0b10100001 then if a>0b10100100 then if a<=0xa5 then a=i<=0 and(k.Xb[-0x7977]or k:ac(0xdcaf,-0x7977))or(k.dc[0xc14]or k:fc(0x5fed7ff9,3878532261,0x472d34a0,0xc14))else j,n,b,a,B,H,h=f[0b1100][1][f[0b1100][0b11]],c,f[0b111][1][f[0b111][0b11]],0x680-a,f[0b1011][1][f[0b1011][0b11]],G,0x7f end elseif a>=0b10100011 then if a>0b10100011 then a,C=k.dc[0x7142]or k:hc(0x6d,0x72,0x7142),G q=C else t,n,h,B,D,a,s=f[0b1011][1][f[0b1011][0b11]],F,f[0b1100][1][f[0b1100][0b11]],f[0b111][1][f[0b111][0b11]],j,k.Xb[-0x79e4]or k:cc(4154148859,0x19c478,0x2792a5,-0x79e4),0b1111111 end elseif a<=0xa1 then a,b=a+-0b1100,H else j=0x42 a=b>j and(k.Xb[-0x7a84]or k:cc(2469702655,0x3e84201d,0x2a3c8628,-0x7a84))or 0xd3fe/a end elseif a>=0b10011101 then if a<0b10011111 then j=0b101111 a=b<j and 0x2f3-a or(k.Xb[0x28fb]or k:cc(2936016603,0x5af197a,0x4b2f6e2f,0x28fb))elseif a<=0x9f then j,o=0b111111,0b10011010 a=b<j and(k.ic[0x4c9b]or k:jc(0x1d8ef0d8,2718968660,0x4c9b))or a+0b11 else H=b a,c=a+-0b1000111,H end elseif a<0b10011011 then j,b,a,B,c,n,H=f[0b1011][1][f[0b1011][0b11]],q,0xb41-a,F,f[0b111][1][f[0b111][0b11]],0x7f,f[0b1100][1][f[0b1100][0b11]]elseif a>0x9b then j=0b11 a,H=0x1584c/a,j else I,j=0b101010,0x65 a=b>j and 0x418-a or a+0b111000010 end elseif a<=0x8c then if a<0b10001010 then if a>=0x88 then if a>0x88 then a,H,B,j,b=k.Xb[-0x53a0]or k:ac(0xdda0,-0x53a0),"B",f[0b10][1][f[0b10][0b11]],f[0b100][1][f[0b100][0b11]],f[0b1001][1][f[0b1001][0b11]]else q[G]=c a=o>I and(k.ic[-0x34a]or k:jc(3643539282,0x20400397,-0x34a))or(k.dc[0x5a39]or k:ec(0x20,0x5a39))end else j=0b11000111 a=b<=j and(k.ic[-0x1548]or k:kc(0b10000101,0b1001010,-0x1548))or(k.ic[0x2031]or k:kc(0x3a6,0x22e,0x2031))end elseif a<0x8b then j=0x38 a,H=k.ic[0x1a5]or k:jc(2875567634,0x10820635,0b110100101),j elseif a>0x8b then a,C=a+-0b101011,""q=C else j,I=0x72,0b1010110 a=b>j and 0x7432/a or(k.ic[0x2458]or k:jc(0x75a9509a,0x85482bb,0x2458))end elseif a>0x92 then if a<=0x95 then j=k.dc[0x28b7]or k:nc(k.q"`K$",k.q"#Q",0x28b7)j,H=f[0b1001][1][f[0b1001][0b11]],j..b n,h,a,B=f[0b100][1][f[0b100][0b11]],f[0b10][1][f[0b10][0b11]],k.dc[-0x6f6d]or k:fc(0x7efae7bb,0x38e5633f,0x38e0555f,-0x6f6d),H else j=0xb7 a=b<j and(k.dc[-0x61ec]or k:ec(0x200,-0x61ec))or 0xdf3e/a end elseif a<=0b10010000 then if a>0b10001101 then j[0x16]=B n,t,a,h,D=f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]],0xefc-a,k.ic[-0x759f]or k:oc(k.q"b|ZK",k.q"N&",-0x759f),f[0b10][1][f[0b10][0b11]]else a,s,p,y,w=k.ic[-0x2769]or k:mc(4153075234,4153076403,0x2a9,-0x2769),f[0b1001][1][f[0b1001][0b11]],"B",f[0b100][1][f[0b100][0b11]],f[0b10][1][f[0b10][0b11]]end else c="c"F,c=c..G,f[0b1001][1][f[0b1001][0b11]]j,H,a,b=f[0b10][1][f[0b10][0b11]],f[0b100][1][f[0b100][0b11]],k.dc[-0x7ad5]or k:hc(0x59d,0b101101,-0x7ad5),F end elseif a<=0x209 then if a>0x1a1 then if a<0b111010101 then if a<=0x1bc then if a>=0x1ac then if a>=0x1b6 then if a>=0b110111011 then if a<=0b110111011 then j=0x10 a=b<=j and a+-0xf6 or(k.dc[-0x7771]or k:fc(3034119662,0x6eec8d88,0x24c88a14,-0x7771))else a,j=k.ic[0x1a5]or k:mc(0x23f32db8,0x23f3261b,0x12e,0x1a5),0b10111011 H=j end else j=0b111000 a,H=0x3eb-a,j end elseif a>0x1af then j[0b1000]=B h,t,D,a,s=f[0b1001][1][f[0b1001][0b11]],"B",f[0b100][1][f[0b100][0b11]],k.Xb[0x1c65]or k:_c(0b11000101,0x948c,0b110010111,0x1c65),f[0b10][1][f[0b10][0b11]]elseif a<=0b110101100 then a,j=a+0x89,0b11 H=j else j=0b100111 H=j a=J<j and a+0x249 or(k.ic[0b110100101]or k:kc(0,0x235,0b110100101))end elseif a>=0x1a8 then if a>=0x1a9 then if a>0x1a9 then j=0b10 a=b>j and(k.dc[-0x2b07]or k:fc(2946366463,3086875334,2812147499,-0x2b07))or 0x28aa6/a else j=0x4a a=b>j and(k.Xb[-0x2868]or k:_c(0x200,0x94ec,0b11101000,-0x2868))or 0x4f45c/a end else a,j[0b1101]=k.ic[-0x149d]or k:jc(3861992922,0x194e8bfd,-0x149d),B end elseif a<0x1a5 then a,n=a+0x1a4,t elseif a>0b110100101 then j[0b1101],I,o=B,0x46,0x77 n,t,a,D,h=f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]],k.Xb[-0x25a9]or k:cc(3890486494,0x35f4944,0x4a286e1,-0x25a9),f[0b10][1][f[0b10][0b11]],k.dc[-0x2247]or k:nc(k.q"8gCQ",k.q"CI",-0x2247)else a,j=a+0x90,0x34 H=j end elseif a>=0b111000111 then if a>=0x1cc then if a<=0x1d1 then if a>0b111001100 then j=0b1111111 a,H=k.ic[0x1a5]or k:lc(0x6678659,0x2fffade4,0x667842c,0b110100101),j else j=0b11 a,H=k.ic[0b110100101]or k:mc(0x38577e87,0x385775f8,0b1011010,0x1a5),j end else q=q(G)G,C=1,r i=G a=C~=C and(k.dc[-0x56c2]or k:fc(0x767eb7d7,2954778277,0x301e1592,-0x56c2))or(k.dc[-0x14f0]or k:fc(4260658751,4222051050,4188298976,-0x14f0))end elseif a>0x1c7 then j=0b1111010 a=b>=j and(k.dc[-0x5b0a]or k:hc(0b111010001,0x1a,-0x5b0a))or 0x429-a else j=0b100000 a=b>j and 0x65c0c/a or a+-0x38 end elseif a>=0x1c1 then if a<=0b111000011 then if a<=0x1c1 then D=h[0x10]t=q[D]a=J<=A and(k.dc[0x7ea7]or k:fc(0x3dbbc3fb,3190221055,0x3c22be69,0x7ea7))or 0x5fb29/a else j=0b1101001 a,H=k.dc[0x68c6]or k:fc(0x5dfbdfb8,3395836177,0x486856db,0x68c6),j end else j=0x59 a=b<=j and 0x372-a or(k.Xb[-0x6bc8]or k:bc(0xd4d92ff,1,0x129026c6,-0x6bc8))end elseif a<=0b110111110 then j=0b10000011 a=b>j and 0x48c-a or 0x428-a else j=0b1101001 a,H=k.dc[0x68c6]or k:fc(3883920215,2354508799,2220286242,0x68c6),j end elseif a>0b111100111 then if a>=0x1fd then if a>=0x202 then if a>0x208 then a,j=a+0b101100,0b111000 H=j elseif a<=0x202 then a,j[0b110]=k.ic[-0x149d]or k:mc(3404840979,3404843976,0x7e,-0x149d),B else a,w=0x801-a,k.h(w(e,E))end elseif a<=0b111111110 then if a<=0b111111101 then a=0x21cd0/a else a,B=k.ic[0x78b7]or k:kc(0b110100000,0x128,0x78b7),n end else a,j=k.dc[0x68c6]or k:ec(0x235,0x68c6),0b100111 H=j end elseif a>=0x1f2 then if a>=0b111110011 then if a>0b111110011 then j=0b111000 a,H=a+0b111110,j else B=n a=o>=I and(k.Xb[0x5f17]or k:cc(2211657021,0x58cd20b,0xa7c01ba,0x5f17))or(k.dc[-0x12c0]or k:gc(0,0b111000000,-0x12c0))end else a,B=0x527-a,n end elseif a<=0b111101011 then j=0x7a a=b>j and(k.Xb[-0xc94]or k:_c(0b100000000,0x968c,0x39c,-0xc94))or 0x438-a else B=n a=o>=I and(k.Xb[-0x633a]or k:cc(0x34ac87d5,0x3607b39e,0xb4aea85,-0x633a))or(k.dc[0x3a1a]or k:hc(0b111010000,0x1aa,0x3a1a))end elseif a>0x1e0 then if a>0x1e5 then if a<=0b111100110 then j=0b101010 a,H=k.Xb[0x6610]or k:cc(3880059447,0x588ff8e,0x2f84c79,0x6610),j else a,j=k.ic[0x1a5]or k:jc(2220124824,0x40203237,0b110100101),0b111000 H=j end elseif a<0b111100100 then H=H(j,B,n)j,B=n,1 j=j+B a,j,f[0b10][1][f[0b10][0b11]]=0xb0fc/a,H,j b=j elseif a<=0x1e4 then j=0b111111 a=b>j and 0x4dc-a or a+0x1c2 else j=0x69 H=j a=I<j and(k.ic[0x28d1]or k:kc(0b1000001,0x2a2,0x28d1))or(k.ic[0b110100101]or k:lc(0x59ce3a1f,3656351739,0x5fde37ea,0b110100101))end elseif a>=0x1db then if a>=0x1de then if a>0b111011110 then a,j=k.Xb[0x6610]or k:cc(0x43798efd,0x10bcee16,0x73c65e5b,0x6610),0b11110000 H=j else j=0x83 H=j a=I>j and(k.ic[0b110100101]or k:jc(4122316696,0x635,0b110100101))or 0x4b9-a end elseif a<=0x1db then a,j[0b110]=k.dc[0x6914]or k:fc(3949722103,0xf12775f,0xb0263f0,0x6914),B h,D,t,n=k.dc[-0x2247]or k:nc(k.q"uiBv",k.q"lK",-0x2247),f[0b10][1][f[0b10][0b11]],f[0b100][1][f[0b100][0b11]],f[0b1001][1][f[0b1001][0b11]]else j[0b1001]=B a=o<=I and(k.dc[0x4095]or k:ec(0b10000111,0x4095))or 0x3d9-a end elseif a<=0x1d6 then if a>0x1d5 then j=0x27 a,H=k.ic[0x1a5]or k:kc(0x200,0x35,0x1a5),j else a,j=k.Xb[0x6610]or k:bc(0b11,0x3d475cd5,0x40288235,0x6610),0b1101001 H=j end else j=0x38 H=j a=o>j and a+0x5d or 0x39b-a end elseif a<=0x172 then if a>0b101011100 then if a<0b101101011 then if a>=0x164 then if a<0x165 then a,B=a+0b10100111,n elseif a>0b101100101 then j=0b1110001 a=b>j and 0x34d-a or 0x3c3-a else B=n a=o>=A and(k.ic[-0x7158]or k:jc(3666014038,0x24196355,-0x7158))or(k.dc[-0x1c37]or k:gc(0x94,0x56,-0x1c37))end elseif a>0b101100000 then a=F~=F and(k.dc[-0x14d3]or k:gc(0xf2,0x242,-0x14d3))or(k.dc[0x2c60]or k:ec(0x3fb,0x2c60))else j=0x9f a=b>j and(k.ic[-0x70ee]or k:jc(0x5a1fa96,3931522007,-0x70ee))or(k.dc[0x1cfc]or k:hc(0x4b,0b111111,0x1cfc))end elseif a<=0b101101110 then if a<0x16d then if a>0x16b then n=n+t a=t>0 and(k.Xb[-0x6fdf]or k:cc(0x2b0f2f1d,0x8e0921,0x616429,-0x6fdf))or(k.dc[-0x4b03]or k:gc(0x130,0x595,-0x4b03))else a,B=0x22eae/a,n end elseif a>0b101101101 then B=n a=I<A and a+0x154 or 0x4a136/a else j=0b1101001 H=j a=o<j and(k.Xb[0x6610]or k:ac(0xdcd8,0x6610))or 0x4e1-a end elseif a>0b101110001 then H=H+B a=B>0 and(k.Xb[0x62b2]or k:_c(0x810,0x9c8c,0xfc0,0x62b2))or a+0xcd7 else j[0x13]=B a,D,n,t,h=k.dc[-0x2d53]or k:fc(2952773463,2751463292,2751446014,-0x2d53),f[0b10][1][f[0b10][0b11]],f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]],k.Xb[0x34e3]or k:Yb(k.q"ek*V",k.q"LI",0x34e3)end elseif a>=0b101010001 then if a<0x155 then if a<0x152 then h,a,D,t,s=f[0b1001][1][f[0b1001][0b11]],k.ic[0x74c3]or k:jc(2224585182,0x7221ed27,0x74c3),f[0b100][1][f[0b100][0b11]],"B",f[0b10][1][f[0b10][0b11]]elseif a<=0b101010010 then j=0b10000011 H=j a=I<j and 0x387-a or(k.dc[0x1f64]or k:gc(0b11111000,0xa0,0x1f64))else a,j=a+0b11100010,0b1101001 H=j end elseif a>0x15b then h,t,D,a,s=f[0b1001][1][f[0b1001][0b11]],"B",f[0b100][1][f[0b100][0b11]],k.Xb[-0x6c74]or k:bc(1,4131936127,0x1008deb,-0x6c74),f[0b10][1][f[0b10][0b11]]elseif a<=0x158 then if a<=0b101010101 then j=0x38 a,H=0x38a-a,j else t,h,a,D,s="B",f[0b1001][1][f[0b1001][0b11]],a+0xd43,f[0b100][1][f[0b100][0b11]],f[0b10][1][f[0b10][0b11]]end else q=q(G,C,i)a,C,G=0b111001011-a,1,i G=G+C G,f[0b10][1][f[0b10][0b11]]=q,G r=G end elseif a<=0x14b then if a>0b101000111 then a,j[0b1000]=0xd49cd/a,B s,D,h,t=f[0b10][1][f[0b10][0b11]],f[0b100][1][f[0b100][0b11]],f[0b1001][1][f[0b1001][0b11]],"B"elseif a>=0x144 then if a>0b101000100 then a,j=0x2d1b3/a,0b101010 H=j else a,t=0x538-a,0 end else a,B=0x22468/a,n end elseif a>0x14e then o,j=0b110100,0x41 a=b>=j and(k.dc[-0x3ad8]or k:fc(3258932684,4067949436,3258406999,-0x3ad8))or(k.Xb[-0x357e]or k:ac(0xdf09,-0x357e))else n=n+t a=t>0 and(k.dc[0x237]or k:ec(0xba1,0x237))or 0x698-a end elseif a>0b110001011 then if a<0b110010101 then if a<=0x18f then if a>0b110001110 then a,j=k.ic[0x1a5]or k:jc(3239828186,0x2204235,0b110100101),0x2a H=j elseif a<=0b110001101 then a,n=k.Xb[-0xc6a]or k:cc(3534139359,0x70d28d9,0x1a3b4de7,-0xc6a),t else j=0x38 a,H=k.ic[0x1a5]or k:lc(0x2c4a05ec,0x3ddb93b7,3966657535,0x1a5),j end elseif a<=0x192 then o,A,B=0b11111110,0x6c,0b10110100 a=H<=B and(k.ic[0x602]or k:jc(3389243090,0x3114267a,0x602))or 0x32c-a else a,B=0x51c-a,n end elseif a>0b110011100 then if a>0x19d then j=0x9a a=b<=j and a+0b110010011 or 0x2f6-a else j=0b10111 a=b>j and a+-0x30 or 0x4b5-a end elseif a>0x19a then B,A,I=0b110011,0x90,0b101001 a=H>=B and(k.dc[0xccd]or k:hc(0x4c,0x36,0xccd))or(k.ic[-0x52]or k:kc(0,0x10b,-0x52))elseif a>0b110011001 then t,h,a,n,D=f[0b100][1][f[0b100][0b11]],k.ic[-0x759f]or k:oc(k.q"K@?8",k.q"eE",-0x759f),0x1034-a,f[0b1001][1][f[0b1001][0b11]],f[0b10][1][f[0b10][0b11]]elseif a>0b110010101 then t,s,a,h,D="B",f[0b10][1][f[0b10][0b11]],k.ic[-0x637a]or k:jc(0x662d7b1a,2176895398,-0x637a),f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]]else a,j=0x3ca-a,0xb4 H=j end elseif a>=0b110000001 then if a>0x189 then if a>0b110001010 then j=0b11 H=j a=o>=j and a+0xaa or a+-0b11111110 else j[0x1e]=B a=o>=I and a+0x195 or 0x387-a end elseif a<=0b110000111 then if a>0x182 then j=1 a=b<=j and(k.ic[0x7572]or k:kc(0b1001000,0x30c,0x7572))or(k.dc[-0x1f2a]or k:hc(0xbf,0b11100110,-0x1f2a))elseif a<=0b110000001 then j[0b1001]=B s,t,a,D,h=f[0b10][1][f[0b10][0b11]],"B",0xd00-a,f[0b100][1][f[0b100][0b11]],f[0b1001][1][f[0b1001][0b11]]else j=0x54 a=b>=j and a+0b10001000 or 0x516c0/a end else a,j=0x3be-a,0b1101001 H=j end elseif a<=0x17d then if a>0b101111001 then j=0b10110111 a=b>j and(k.Xb[-0x7781]or k:ac(0xdd9a,-0x7781))or(k.Xb[-0x7e5c]or k:_c(0,0x9688,0b111001100,-0x7e5c))elseif a>=0b101111000 then if a>0x178 then B=0 n,h,t=B,0b100,1 a=h~=h and 0x47e25/a or a+0x69b else a,n=k.Xb[-0x4c7e]or k:ac(0xdc0c,-0x4c7e),t end else a,j=k.Xb[0x6610]or k:cc(0x1ee7eaff,0x9077133,0x3708753c,0x6610),0b100111 H=j end elseif a<=0x17e then j,o=0x1e,0b10001101 a=b>j and(k.Xb[-0x24d5]or k:bc(3286634431,1,0x10091357,-0x24d5))or(k.ic[-0x2a31]or k:jc(2942130590,0x4080810a,-0x2a31))else o,j=0b11110000,0x1e a=b<j and a+0b1011000 or(k.Xb[0x1853]or k:_c(0x12c,0x97e8,0b1111110,0x1853))end elseif a>=0x257 then if a<=0x27f then if a>=0x26a then if a<=0x278 then if a<0x272 then if a>=0x26c then if a>0x26c then B=B(n)h,n=j,1 t=n a=h~=h and(k.Xb[-0x1cbe]or k:cc(0x22253ebf,0x2fbad27,0x21d42d1,-0x1cbe))or a+0x9f0 else j=0b10001110 a=b>j and 0x453-a or 0x65d-a end else j=0x38 H=j a=o>=j and 0x553f2/a or a+0b10000 end elseif a<=0x274 then if a>=0x273 then if a>0x273 then a,j[0b110]=k.ic[-0x149d]or k:mc(3708137135,3708134490,0x1ac,-0x149d),B else a=i~=i and a+-0b110001 or 0x1941f/a end else h,a,t,s,D=f[0b1001][1][f[0b1001][0b11]],k.Xb[-0x77b3]or k:ac(0xd398,-0x77b3),"B",f[0b10][1][f[0b10][0b11]],f[0b100][1][f[0b100][0b11]]end else j[0b1101]=B D,a,t,h,s=f[0b100][1][f[0b100][0b11]],k.dc[0x7da]or k:ec(0x6e9,0x7da),"B",f[0b1001][1][f[0b1001][0b11]],f[0b10][1][f[0b10][0b11]]end elseif a<=0x27b then if a>=0x27a then if a>0x27a then a,n=0x4f10a/a,t else t,a,D,h,s="B",k.dc[-0x1121]or k:gc(0x200,0x810,-0x1121),f[0b100][1][f[0b100][0b11]],f[0b1001][1][f[0b1001][0b11]],f[0b10][1][f[0b10][0b11]]end else a,j=k.ic[0b110100101]or k:mc(4076019255,4076016905,0x9b,0b110100101),0b101010 H=j end elseif a<=0x27c then j=0x71 a=b>=j and 0x3e3-a or(k.Xb[-0x74bd]or k:bc(1,2525441022,0x948c3fb,-0x74bd))else h[0b1001]=t s,D=0,h[0x10]t=D~=s a=t and(k.dc[-0x6572]or k:hc(0b1011101,0x164,-0x6572))or a+0b10011 end elseif a>0x25f then if a<0x262 then if a>0x260 then a,n=a+-0b101000010,t else a,j=k.ic[0x1a5]or k:jc(4078756624,0xc012a7d,0x1a5),0x38 H=j end elseif a<=0x264 then if a<=0x262 then j=0x2d a=b<=j and(k.ic[-0x2d3e]or k:kc(0,0x380,-0x2d3e))or(k.dc[0x67cc]or k:hc(0x247,0xc5,0x67cc))else a,B=k.Xb[0x6bd]or k:ac(0xdc39,0x6bd),n end else a,j=a+-0b110000,0xf0 H=j end elseif a<0x25d then if a>=0x259 then if a<=0x259 then j=0b1100001 a,H=k.Xb[0x6610]or k:cc(3553877623,0x26f077f1,0x52f8882,0x6610),j else a,j=k.Xb[0x6610]or k:_c(0x214,0x94a8,0x205,0x6610),0xf0 H=j end else j[0b1101]=B D,t,a,n,h=f[0b10][1][f[0b10][0b11]],f[0b100][1][f[0b100][0b11]],a+0x59d,f[0b1001][1][f[0b1001][0b11]],k.dc[-0x56d3]or k:nc(k.q"n9Y{",k.q"qy",-0x56d3)end elseif a>0x25e then j=0b1110110 a=b>j and 0x38e-a or a+-0xb0 elseif a>0x25d then a,j[0b110]=a+0xc21,B D,h,t,s=f[0b100][1][f[0b100][0b11]],f[0b1001][1][f[0b1001][0b11]],"B",f[0b10][1][f[0b10][0b11]]else j,o=0x64,0b1100111 a=b>j and(k.ic[0x4b36]or k:jc(0x38637379,3340502015,0x4b36))or a+0b110000011 end elseif a<0x297 then if a>=0x28e then if a<0x292 then if a>0x28f then j=0b111000 H=j a=o>=j and(k.ic[0x1a5]or k:lc(2453164503,3619377130,3128479671,0b110100101))or 0x2c976/a elseif a>0x28e then j=0b1101001 a,H=a+-0x5a,j else a,n=0x575-a,t end elseif a>=0x293 then if a<=0x293 then j=0b11 a,H=a+-0b1011110,j else n=t a=d<=u and 0x956f6/a or a+-0b10000110 end else a=t and(k.dc[-0x1634]or k:fc(3417532015,4013444453,3408937073,-0x1634))or(k.Xb[0x7945]or k:bc(0x5648effc,1,2292584772,0x7945))end elseif a>0x28a then if a>0x28b then a=F<=0 and a+0x8e0 or(k.dc[-0x433c]or k:gc(0x109,0x95d,-0x433c))else a,j[0b110]=0x488-a,B end elseif a>0x287 then a,j=k.dc[0x68c6]or k:ec(0x235,0x68c6),0x69 H=j elseif a>0x286 then a,n=0x5e2-a,t else h,D,a,o,I,s,t=f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]],k.Xb[-0x2780]or k:cc(2295560319,0x1f221494,0x1058ffd,-0x2780),0xd8,0x84,f[0b10][1][f[0b10][0b11]],"B"end elseif a>0x29d then if a<0x2a3 then if a<=0x29f then a,j=0x5c8eb/a,0x69 H=j else a,n=k.ic[-0x40a9]or k:jc(3877964234,0xc293ef,-0x40a9),t end elseif a<0x2a4 then j=0x24 a=b<=j and 0x395-a or(k.Xb[0x27f1]or k:_c(1,0x96cc,0x2c1,0x27f1))elseif a>0x2a4 then B=0b11 a=H>B and(k.ic[-0x6587]or k:mc(0x40d65ee,0x40d6f77,0x11b,-0x6587))or(k.ic[0x3e01]or k:jc(2779698682,0x480009b9,0x3e01))else j=0b11011 a=b<=j and(k.dc[0x7332]or k:gc(0b11000000,0x2b1,0x7332))or 0x439-a end elseif a<=0x29a then if a<0x299 then if a>0x297 then a,j=k.dc[0x68c6]or k:gc(0x215,0b100000,0x68c6),0b111000 H=j else a,B=0x9c861/a,n end elseif a>0x299 then a=i<=0 and(k.Xb[-0x2047]or k:_c(0,0x960c,0x391,-0x2047))or a+-0x211 else a=H<=0 and(k.dc[0x3ea0]or k:fc(4159404191,0x7507e8fe,0x75035d18,0x3ea0))or(k.Xb[0x3c5]or k:cc(4099260607,0xfa8be7,0xafd17e,0x3c5))end elseif a>0x29c then j=0b110100 a=b<=j and(k.dc[0x2d49]or k:gc(0x44,0x300,0x2d49))or 0x645-a else j=0b10011111 a=b>=j and 0x39680/a or 0x43d-a end elseif a>0x22e then if a>0x242 then if a<0x24d then if a>0x246 then if a>0x247 then j,o=0b1100,0b10010011 a=b>=j and(k.dc[-0xcd8]or k:gc(0x202,0x43,-0xcd8))or(k.Xb[-0x590d]or k:_c(0b11000000,0x971d,0b101010000,-0x590d))else a=c>0 and(k.Xb[-0x5873]or k:bc(1,3100535535,0x41182fd,-0x5873))or 0x11a2-a end elseif a<0x244 then j=0b1100 a=b<=j and(k.dc[0x466f]or k:ec(0x291,0x466f))or 0x395-a elseif a>0x244 then t,n,a,h,D=f[0b100][1][f[0b100][0b11]],f[0b1001][1][f[0b1001][0b11]],k.Xb[0x7b90]or k:ac(0xdddb,0x7b90),k.Xb[0x4145]or k:Yb(k.q"LN`n",k.q"eg",0x4145),f[0b10][1][f[0b10][0b11]]else B,A,l=0x38,0b11000001,0x1d a=H>B and 0x8ce4c/a or(k.Xb[0x2c24]or k:bc(2525161391,1,0x601402c6,0x2c24))end elseif a<0x254 then if a>0x24d then j=0x38 a,H=k.ic[0x1a5]or k:jc(3355353690,0x30010335,0x1a5),j else j=0b110100 a,H=0x513f1/a,j end elseif a>=0x255 then if a<=0x255 then j=0x93 a=b<=j and a+-0xde or(k.dc[-0x7591]or k:fc(2399119868,0x3e3f91fe,0xe3f7fed,-0x7591))else j=0x2d a=b<j and(k.dc[-0x38c3]or k:fc(3168793492,0x3ca98bbd,0x3c898182,-0x38c3))or 0x590ec/a end else a,j[0b101]=k.ic[0x4f85]or k:lc(2374246072,4019066743,2650043990,0x4f85),B t,s,D,h="B",f[0b10][1][f[0b10][0b11]],f[0b100][1][f[0b100][0b11]],f[0b1001][1][f[0b1001][0b11]]end elseif a<0x238 then if a>0x235 then if a>0x236 then j=0b111000 a,H=k.Xb[0x6610]or k:_c(0b100001,0x94a9,0x231,0x6610),j else a,n=k.ic[0x2e37]or k:jc(0x44dd3d4a,2281736043,0x2e37),t end elseif a<=0x233 then if a>0x232 then j=0b1011001 a=b>=j and(k.dc[0x60dc]or k:fc(4026479559,0xe13bd0,0xe131fa,0x60dc))or 0x56d-a elseif a>0x231 then a,B,n=k.Xb[0x41d5]or k:_c(0b1100000,0x96ac,0x270,0x41d5),f[0b1010][1][f[0b1010][0b11]],j else j=0x69 a,H=k.Xb[0x6610]or k:cc(0x15c45a3d,3200680771,0xb49992e,0x6610),j end else I,n,A,B=0xac,0,0x29,{}B[0b110]=n B[0b10011]=n B[0b100]=n B[0b1001]=n B[0b1011]=n B[0b11110]=n B[0b1000]=n B[0b101]=n B[0b1101]=n B[0b10110]=n B[0x14]=n a=g<=n and(k.Xb[-0x1ce1]or k:_c(0x10,0x979c,0b100100100,-0x1ce1))or 0x48f85/a end elseif a<0x23c then if a<=0x239 then if a>0x238 then a=F>0 and(k.Xb[0x1b62]or k:ac(0xdd91,0x1b62))or(k.Xb[-0x2e31]or k:bc(1,0x7ec739f3,2166883691,-0x2e31))else a,j[0b110]=a+0x470,B s,t,D,h=f[0b10][1][f[0b10][0b11]],"B",f[0b100][1][f[0b100][0b11]],f[0b1001][1][f[0b1001][0b11]]end else j=0xf0 a,H=k.ic[0b110100101]or k:kc(0x221,0x215,0b110100101),j end elseif a>=0x23f then if a>0x23f then a=G<C and 0x224a6/a or 0x243-a else B=0x7f a=H<B and 0x2437e/a or a+-0b100001110 end else a,B=k.dc[-0x1576]or k:gc(0b1010010,0x25c,-0x1576),n end elseif a<0x219 then if a<0x210 then if a<0x20c then if a<=0x20a then j=0x54 a=b>j and a+0b110010000 or 0x716c4/a else a,j[0b1101]=k.dc[-0x27e6]or k:ec(0x673,-0x27e6),B h,D,s,t=f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]],f[0b10][1][f[0b10][0b11]],"B"end elseif a<0x20e then B=n a=o>=I and 0x514-a or(k.ic[-0x1bb3]or k:mc(4228677822,4228680504,0b10110110,-0x1bb3))elseif a<=0x20e then a,j=k.ic[0x1a5]or k:mc(2527056428,2527058067,0x21a,0x1a5),0b111000 H=j else j=0x27 a,H=a+0b100110,j end elseif a>0x213 then if a<=0x214 then j[0b1001],A,I=B,0xb3,0b1001001 s,t,a,h,D=f[0b10][1][f[0b10][0b11]],"B",a+0x686,f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]]else j=0x15 a=b<=j and(k.Xb[0x10cb]or k:_c(0b100000000,0x948c,0b100000000,0x10cb))or a+-0b110111 end elseif a<=0x212 then if a>0x211 then j=0x2b a=b>j and(k.dc[-0x12c0]or k:ec(0x1c0,-0x12c0))or(k.dc[-0x492a]or k:fc(0x3cec7ff6,0x7cadfbfe,0x3cac7996,-0x492a))elseif a>0x210 then B[0b10000],o,l=n,0x28,0xea a,B[0x18]=k.dc[0x3c34]or k:gc(0x404,0xb28,0x3c34),b B,n,j=f[0b11][1][f[0b11][0b11]],C,B h=j else j=0b1011101 a=b>j and a+-0b10000111 or 0x2eb-a end else a,B=a+0b100011111,n end elseif a<0x221 then if a>=0x21d then if a>=0x21e then if a<=0x21e then n=n(h,t,D)h,t=D,0b10 h=h+t h,f[0b10][1][f[0b10][0b11]]=n,h a,B=0x5c3-a,h else j=0b1001001 a=b>j and 0x459-a or(k.dc[-0x4232]or k:gc(0,0x209,-0x4232))end else a,I,o,n=k.Xb[-0x7931]or k:cc(0x785103ef,0x5bc32d,0xaf003f,-0x7931),0x74,0xe9,t end elseif a>0x21a then a,D=k.Xb[0x2a35]or k:ac(0xd374,0x2a35),f[0b1000][1][f[0b1000][0b11]]elseif a<=0x219 then j,o=0b10000011,0xab a=b<j and(k.dc[0x16b4]or k:gc(0x206,0x22e,0x16b4))or 0x3a78e/a else j=0x2a a,H=0x44f-a,j end elseif a>=0x22a then if a>0x22d then j=0x7e a=b>j and a+-0xfb or(k.dc[0x767c]or k:fc(0x7765d3fe,0xfe5eb67,0x765bfb3,0x767c))elseif a<=0x22a then o,D,s,h,a,t=0b10011100,f[0b100][1][f[0b100][0b11]],f[0b10][1][f[0b10][0b11]],f[0b1001][1][f[0b1001][0b11]],0x69c-a,"B"else j[0b1101]=B a,D,t,s,h=a+0x299,f[0b100][1][f[0b100][0b11]],"B",f[0b10][1][f[0b10][0b11]],f[0b1001][1][f[0b1001][0b11]]end elseif a<=0x223 then if a>0x221 then a,n=0x63e44/a,t else j=0b1001 a=b>j and 0x66da5/a or(k.ic[-0xd21]or k:kc(0x23b,0x122,-0xd21))end else j=0x69 H=j a=o>j and 0x580-a or(k.dc[0x68c6]or k:ec(0x235,0x68c6))end elseif a>0x4d5 then if a>=0xa69 then if a<0xd45 then if a>=0xbb3 then if a<=0xc69 then if a>0xc1c then if a>0xc56 then if a<=0xc60 then a=t>0 and 0x3fcf00/a or(k.Xb[-0x6e5b]or k:bc(0x36e6d57b,1,3221226559,-0x6e5b))else a=i>F and(k.dc[0x2abc]or k:hc(0x15,0b1111,0x2abc))or 0x89de7c/a end elseif a>0xc52 then a,n=0x21aed2/a,n(h,t)h=0b111 h=i*h elseif a<=0xc45 then a=c<=0 and 0x710fd3/a or(k.Xb[-0x4003]or k:bc(0b11111,0x6976842,0x21aa00bc,-0x4003))else a=B>n and 0xd11-a or a+-0x818 end elseif a<0xbf2 then if a>0xbb6 then a=i~=i and(k.Xb[-0x1274]or k:_c(0xa2,0x969f,0b11100010,-0x1274))or(k.dc[0xc14]or k:ec(1,0xc14))elseif a>0xbb3 then a=i<F and a+-0xb38 or(k.dc[-0x2b26]or k:ec(0x77e,-0x2b26))else a,h=a+0x225,k.h(h(t,D))end elseif a<0xc17 then if a<=0xbf2 then a=i<F and(k.dc[0x150c]or k:ec(0b1100101,0x150c))or(k.Xb[0x7f2d]or k:cc(3061245303,0xc60926f,0x34a08f9e,0x7f2d))else j=j(B,n)H=not j a=H and(k.dc[-0x3e49]or k:gc(0x28,0b1011110,-0x3e49))or(k.Xb[0x705]or k:cc(2573070319,0x16ae5543,0x29735870,0x705))end elseif a<=0xc17 then a=B>n and a+-0xb58 or(k.dc[-0x3c68]or k:ec(0xa69,-0x3c68))else a=c~=c and(k.ic[0x4d67]or k:mc(3539356671,3539353931,0b10100,0x4d67))or 0x5ad20/a end elseif a<=0xcdd then if a<0xcb7 then if a<0xc83 then s=s(p,y)D=not s a=D and(k.dc[-0x58d6]or k:ec(0xbf,-0x58d6))or(k.Xb[-0x213f]or k:_c(0x100,0x9789,0x31d,-0x213f))elseif a<=0xc83 then j=j(B,n)H=not j a=H and(k.Xb[-0x65b]or k:cc(2843342647,0x311032b8,0x10f128f2,-0x65b))or(k.Xb[-0x1fa]or k:ac(0xde92,-0b111111010))else a=n<=0 and(k.dc[0x69bc]or k:fc(4179606494,3702439930,3624840692,0x69bc))or 0x90a6f5/a end elseif a<=0xcd4 then if a<=0xcb7 then a=h<t and 0x2094f/a or(k.Xb[0x203f]or k:_c(0x460,0x9a44,0x4fa,0x203f))else a=H>j and a+-0xc34 or(k.Xb[0x6dc1]or k:bc(0xddc7f3e,1,3791851496,0x6dc1))end else a=B<n and(k.Xb[0x742]or k:cc(0x1d759bf,0x6f30cf3,3943964550,0x742))or(k.ic[0x208c]or k:kc(0x8c,0b1001,0x208c))end elseif a<=0xd0f then if a>=0xcfe then if a<=0xcfe then a,H=a+-0xc06,H(j,B,n)j,B=n,0b1000 j=j+B f[0b10][1][f[0b10][0b11]],j=j,H b=j else a=D~=D and(k.ic[0x18a8]or k:kc(0x232,0x512,0x18a8))or(k.dc[0x6202]or k:gc(0b100000000,0x805,0x6202))end else a=D~=D and 0x2140a/a or(k.dc[0x765c]or k:hc(0b1011011,0x90,0x765c))end elseif a<=0xd17 then a=c<=0 and 0x9c5cbe/a or 0x44e005/a else h=h(t,D,s)D,t=1,s t=t+D t,f[0b10][1][f[0b10][0b11]]=h,t n=t a=o>D and 0x10ad-a or a+-0xb8a end elseif a>=0xb29 then if a>0xb70 then if a>=0xb86 then if a<0xba1 then a=c<b and a+-0xa8a or 0xc31-a elseif a<=0xba1 then a=n>h and(k.Xb[-0x607e]or k:cc(2661387133,0x14cce1a8,0xc4c56ad,-0x607e))or(k.Xb[-0x601f]or k:_c(0b1000,0x96cc,0x54a,-0x601f))else a=t~=t and 0x1632-a or(k.dc[0x2a1]or k:fc(3489627453,3237985721,3237950800,0x2a1))end elseif a>0xb79 then h=h(t,D,s)D,t=1,s t=t+D t,a,f[0b10][1][f[0b10][0b11]]=h,k.Xb[-0x55b2]or k:bc(0x250d037b,1,3536993915,-0x55b2),t else a=c<=0 and 0x172f-a or 0x55f48e/a end elseif a>0xb6c then if a<=0xb6d then a=n~=n and(k.dc[-0x5d6]or k:ec(0b101111001,-0x5d6))or a+-0x891 else a=h>t and(k.dc[-0x451d]or k:fc(3892296092,3417683902,3283464563,-0x451d))or 0x15e9-a end elseif a>=0xb67 then if a<=0xb67 then a=H~=H and 0xbc2-a or a+-0xa87 else a=C<i and(k.dc[0x2eef]or k:ec(0b10100100,0x2eef))or 0x14c9-a end elseif a>0xb29 then y=y(w,e)p=not y a=p and a+-0xb05 or a+-0x7bc else a=i<=0 and(k.Xb[-0x6b04]or k:ac(0xd169,-0x6b04))or(k.dc[0x5d2c]or k:hc(0x211,0x330,0x5d2c))end elseif a>0xac0 then if a>0xaf9 then if a>0xb03 then a=c<=0 and(k.Xb[0x6cc3]or k:_c(0x40,0x96cc,0x6e4,0x6cc3))or(k.dc[0x6fa6]or k:fc(4242538428,3453418368,3436638052,0x6fa6))else h=h(t,D,s)D,a,t=1,0x1c6ebf/a,s t=t+D f[0b10][1][f[0b10][0b11]],t=t,h end elseif a>0xaf8 then a=C>i and(k.Xb[0x669d]or k:bc(0x1f943ba4,1,3762308342,0x669d))or(k.dc[-0xcf5]or k:fc(3650977660,0x3bddf475,0x199d71e8,-0xcf5))elseif a>0xad1 then F=F(c)b,c=i,1 H=c a=b~=b and 0x3e628/a or 0x977688/a else a=n<h and(k.dc[-0x4249]or k:fc(3354390527,0x421e38f7,0x420e2639,-0x4249))or a+-0x640 end elseif a<0xaaa then if a>0xa79 then a=n<h and a+-0x77b or(k.ic[-0xed7]or k:mc(0x7287efe9,0x7287e78d,0b111011,-0xed7))elseif a<=0xa69 then a=h~=h and(k.ic[-0x4449]or k:lc(0x1a9cdba0,2682244815,0x1abccfd3,-0x4449))or a+0x2f8 else a=D<=0 and(k.Xb[0x2d31]or k:ac(0xd25a,0x2d31))or(k.Xb[0x203f]or k:bc(0x29ddbdfa,1,3525316351,0x203f))end elseif a<0xab7 then j=j(B,n)B=0b111 a,B=0x14d2-a,G*B elseif a>0xab7 then a=n<=0 and a+-0x5ab or(k.Xb[-0x5258]or k:cc(0xcad4afd,3320865547,0x1c51881b,-0x5258))else a=n>0 and(k.Xb[-0x63f9]or k:bc(2911428479,1,0x502029cd,-0x63f9))or 0x13f0-a end elseif a>0xe9a then if a<0xf2c then if a>=0xeb3 then if a>=0xf17 then if a>0xf21 then a=B~=B and 0x64b4c8/a or 0x506630/a elseif a<=0xf17 then a=H~=H and(k.ic[-0x41c3]or k:jc(0x3d2c59da,3222339836,-0x41c3))or 0xa145d/a else p=p(y,w)s=not p a=s and a+-0xc14 or(k.dc[0x47bf]or k:gc(0b1000,0b101001110,0x47bf))end elseif a>0xef1 then a=c>0 and(k.dc[0x249d]or k:ec(0x51e,0x249d))or(k.dc[-0xaa9]or k:gc(0x63c,0x438,-0xaa9))elseif a<=0xeb3 then a=c<b and 0x539a1/a or(k.Xb[-0x38db]or k:_c(0x80,0x960c,0xe0,-0x38db))else a=G>C and(k.dc[-0x4529]or k:fc(0x5e3fbb7e,4276527608,0x5e26a15a,-0x4529))or 0x1a1a-a end elseif a<0xea1 then if a<=0xe9b then a,h=0xa70cd/a,h(t,D,s)D,t=1,s t=t+D f[0b10][1][f[0b10][0b11]],t=t,h n=t else a=n<h and a+-0xbe0 or(k.dc[0x7410]or k:ec(0x21b,0x7410))end elseif a<0xea2 then a,j=k.dc[0x2eab]or k:ec(0x56e,0x2eab),k.h(j(B,n))elseif a>0xea2 then F=F(c,b,H)c=H c=c+q c,f[0b10][1][f[0b10][0b11]]=F,c a,C=k.dc[-0x2262]or k:gc(0x60,0xe2,-0x2262),c else j=j(B,n,h)n,B=1,h B=B+n a,B,f[0b10][1][f[0b10][0b11]]=k.Xb[0x28c9]or k:bc(1,2335429885,0x648c02d9,0x28c9),j,B H=B end elseif a>=0xfb3 then if a<0xff0 then if a>=0xfc3 then if a>0xfc3 then a=H>j and(k.ic[0x4beb]or k:lc(0x580cb23e,0x5cbcb59e,0x7b4eb1fe,0x4beb))or a+-0b110000111 else n=n(h,t,D)h,t=D,0b10 h=h+t h,f[0b10][1][f[0b10][0b11]]=n,h B=h a=A<t and(k.dc[0x1f64]or k:fc(3756244479,3735285759,3735268615,0x1f64))or(k.dc[0x725e]or k:hc(0b10001,0x119,0x725e))end else a=h>t and 0x283ab/a or a+-0x2a4 end elseif a<0xffb then a=c>b and 0x104b-a or(k.Xb[0x4720]or k:ac(0xdb2d,0x4720))elseif a>0xffb then n=n(h,t)B=not n a=B and(k.Xb[-0x44ce]or k:cc(0x1426e9fd,0x35b2729,0x753c19,-0x44ce))or(k.ic[0x23a2]or k:kc(0b10000010,0x46,0x23a2))else h=h(t,D,s)t,D=s,1 t=t+D a,t,f[0b10][1][f[0b10][0b11]]=k.dc[0x53e5]or k:fc(4294343791,3702961775,3702928181,0x53e5),h,t end elseif a<0xf59 then if a>0xf2c then h=h(t,D,s)t,D=s,1 t=t+D a,f[0b10][1][f[0b10][0b11]],t=0x10f1-a,t,h else B(n,h)B=0x60 a=H>B and(k.dc[0x6036]or k:hc(0x26e,0x11f,0x6036))or 0x10c8-a end elseif a<=0xf5b then if a>0xf59 then a=c~=c and 0x1dc1-a or a+-0b100111100 else a=c<b and(k.Xb[0x589e]or k:cc(3434739327,0x256736f5,0xc9c2e1c,0x589e))or a+-0x3f2 end else a=G<C and(k.Xb[0x6049]or k:bc(0x611ec13f,1,2464222878,0x6049))or(k.Xb[-0x731e]or k:bc(3437153749,1,0x30001741,-0x731e))end elseif a<0xde6 then if a<0xdc6 then if a>0xd67 then if a<=0xd75 then h=h(t,D,s)t,D=s,1 t=t+D f[0b10][1][f[0b10][0b11]],t=t,h n=t a=I<=D and(k.dc[-0x7f5e]or k:hc(0x1c1,0xe9,-0x7f5e))or(k.ic[-0x6fe8]or k:kc(0x20,0x145,-0x6fe8))else D=D()B[n]=D a=x<v and 0x7a610/a or(k.dc[0x357d]or k:ec(0b101101100,0x357d))end elseif a<=0xd61 then if a>0xd45 then a=h<=0 and(k.Xb[-0x5c2e]or k:cc(2174160127,0xeb7902,0x1352b15,-0x5c2e))or 0xdee-a else h=h(t,D,s)t,D=s,1 a,t=0x28b095/a,t+D t,f[0b10][1][f[0b10][0b11]]=h,t end else n=n(h,t,D)a,h,t=0x10c8-a,D,0b10 h=h+t h,f[0b10][1][f[0b10][0b11]]=n,h B=h end elseif a<=0xdd8 then if a<0xdd7 then if a<=0xdc6 then j=j(B,n,h)B,a,n=h,a+-0xd17,1 B=B+n B,f[0b10][1][f[0b10][0b11]]=j,B H=B else a=H>0 and 0x1c60-a or(k.ic[-0x3c13]or k:kc(0b1100,0x720,-0x3c13))end elseif a<=0xdd7 then a=c~=c and(k.dc[0x1d9c]or k:hc(0x6d0,0x77e,0x1d9c))or 0x12fe-a else a,B=0x95af8/a,B(n,k.i(h))F,n=B,f[0b110][1][f[0b110][0b11]]end elseif a>0xddc then D=D(s,p,y)s=y a,s=k.Xb[0x7d08]or k:bc(3937830910,1,0x10414bea,0x7d08),s+B s,f[0b10][1][f[0b10][0b11]]=D,s h=s else j=j(B,n,h)B=h B=B+b f[0b10][1][f[0b10][0b11]],B=B,j a,c=0xdeb-a,B end elseif a>0xe5b then if a>=0xe7f then if a>=0xe91 then if a>0xe91 then n=n(h,t,D)t,h=0b10,D h=h+t f[0b10][1][f[0b10][0b11]],h=h,n a,B=k.ic[0x4c55]or k:jc(0x684cb39a,0x13200bb6,0x4c55),h else a=c>b and(k.Xb[0x589e]or k:cc(3026131807,0x547b2ff,0x43945c6,0x589e))or(k.ic[-0x3c13]or k:kc(0x204,0x728,-0x3c13))end else h=h(t,D,s)t,D=s,1 t=t+D t,a,f[0b10][1][f[0b10][0b11]]=h,0x1106-a,t end elseif a<=0xe66 then a=i<F and(k.dc[0x2abc]or k:hc(0x21,0b11,0x2abc))or 0xede-a else n=n(h,t,D)h,t=D,0b10 h=h+t h,f[0b10][1][f[0b10][0b11]]=n,h a,B=0x117f-a,h end elseif a<=0xe3d then if a<=0xe27 then if a>0xe1f then t=t(D,s,p)D,s=p,1 D=D+s D,f[0b10][1][f[0b10][0b11]]=t,D h=D a=o<s and(k.dc[0x7502]or k:ec(0x20c,0x7502))or a+-0xe15 elseif a>0xde6 then a=c<=0 and 0xcb525a/a or(k.dc[0x2d2b]or k:hc(0b1001101,0x2b,0x2d2b))else a=j<B and(k.ic[-0x348]or k:kc(0b100001001,0b1111000,-0x348))or a+-0x279 end else a,h=k.dc[-0x3d88]or k:ec(0b100101001,-0x3d88),h(t,D,s)D,t=1,s t=t+D f[0b10][1][f[0b10][0b11]],t=t,h end elseif a<=0xe4e then if a<=0xe49 then a=B<=0 and(k.dc[0x4b5d]or k:fc(4294835135,0x7b797bc5,0x7b797130,0x4b5d))or a+-0xb65 else a=i<F and a+-0xde9 or(k.dc[0x57f5]or k:fc(4286544757,2881968879,2873580023,0x57f5))end else H=H(j,k.i(B))a,j,C=k.Xb[0x7186]or k:cc(3095016063,0x6da87d,0x2178720,0x7186),f[0b110][1][f[0b110][0b11]],H end elseif a<0x77e then if a<0x5d9 then if a>0x54a then if a<0x5b3 then if a>=0x56b then if a<=0x56e then if a<=0x56b then h=h(t,D,s)t,D=s,1 t=t+D f[0b10][1][f[0b10][0b11]],t=t,h a,n=k.ic[0x21c]or k:mc(0x511768e1,0x511762b8,0b110110000,0x21c),t else b=b(H,k.i(j))a,G,H=a+-0x505,b,f[0b110][1][f[0b110][0b11]]end else h=h(t,k.i(D))a,t,b=k.Xb[0x79af]or k:_c(0b10000,0x969c,0b1010001,0x79af),f[0b110][1][f[0b110][0b11]],h end elseif a>0x54e then h=h(t,D,s)D,t=1,s t=t+D t,f[0b10][1][f[0b10][0b11]]=h,t a=A<=D and a+-0x259 or 0x84344/a else a=B<=0 and a+0x157 or 0x62a-a end elseif a<0x5b6 then if a>0x5b3 then a=t<=0 and 0x3dbac5/a or 0xa46-a else H=H(j,B)b=not H a=b and(k.Xb[0x669d]or k:cc(0x62309dbf,0x590e27c1,0x34bb9899,0x669d))or(k.Xb[0x2521]or k:bc(0x71d42b77,1,2217234557,0x2521))end elseif a>0x5c0 then c=c(b,H,j)b=j b=b+G b,f[0b10][1][f[0b10][0b11]]=c,b a,i=k.Xb[0x191]or k:_c(1,0x968d,0b10101000,0b110010001),b elseif a<=0x5b6 then b=b(H,j,B)H,j=B,1 a,H=k.Xb[0x6643]or k:cc(2500362811,0x521d9a30,0x1099c479,0x6643),H+j H,f[0b10][1][f[0b10][0b11]]=b,H c=H else a=H<=0 and 0x583fc0/a or a+0x5a7 end elseif a>0x528 then if a>=0x542 then if a>=0x543 then if a>0x543 then a=t<=0 and 0x19be2c/a or(k.ic[-0x6313]or k:kc(0b100010010,0x642,-0x6313))else a=c~=c and(k.Xb[0x57e0]or k:ac(0xde88,0x57e0))or(k.Xb[0x1309]or k:_c(0x42,0x96c4,0x66,0x1309))end else C=C(i)i,F=1,G c=i a=F~=F and(k.dc[0x150c]or k:ec(0x65,0x150c))or(k.Xb[-0x4dcd]or k:bc(0x490b587e,1,0x1230afdc,-0x4dcd))end elseif a>0x53d then a=i~=i and(k.Xb[0x6049]or k:_c(0x10,0x969c,0b1110,0x6049))or(k.dc[-0x282e]or k:gc(0b10001000,1,-0x282e))else a,h=k.Xb[0x1f04]or k:_c(0b100,0x9488,0x236,0x1f04),h(t,D,s)t,D=s,1 t=t+D f[0b10][1][f[0b10][0b11]],t=t,h end elseif a<=0x51f then if a<0x51e then if a>0x4de then a=j<B and(k.Xb[0x681]or k:cc(0x59b6bd7d,0x254515af,0x5d024b14,0x681))or(k.Xb[-0x5258]or k:bc(1,3850730461,0x124286fc,-0x5258))else a=n<h and(k.dc[0x509]or k:fc(4258641407,4284595549,4248941136,0x509))or a+0x274 end elseif a<=0x51e then a=i>F and(k.Xb[-0x10a8]or k:bc(1,4098658303,0xba0007e,-0x10a8))or 0xb5a-a else a=D>0 and(k.dc[0x3530]or k:fc(4290705868,0x21efd82f,0x21aec859,0x3530))or(k.ic[-0x2450]or k:jc(0x1d34c98a,3254865183,-0x2450))end elseif a<0x527 then h=h(t,D,s)t,D=s,1 t=t+D a,f[0b10][1][f[0b10][0b11]],t=0x69a-a,t,h elseif a>0x527 then a=n>h and a+-0x26a or 0x963-a else a=c<=0 and 0x49b3e2/a or 0x236c2/a end elseif a>0x6bc then if a<0x72c then if a<0x6e9 then if a>0x6be then a=i<F and 0x708-a or(k.dc[0x6fa6]or k:fc(4025933514,3930543628,3930474988,0x6fa6))else a=i<=0 and a+0x399 or 0x1285-a end elseif a<=0x6eb then if a<=0x6e9 then h=h(t,D,s)t,D=s,1 t=t+D f[0b10][1][f[0b10][0b11]],t=t,h a=l<D and 0x95b-a or(k.dc[-0x6b57]or k:fc(3086938015,0x2fefbd83,0x27eeaa64,-0x6b57))else a=H>0 and 0x216d87/a or a+0b101110110 end else s=s(p,k.i(y))a,B,p=k.ic[0x7b90]or k:kc(0x199,0x289,0x7b90),s,f[0b110][1][f[0b110][0b11]]end elseif a<=0x752 then if a>=0x732 then if a<=0x732 then a=h<t and(k.Xb[0x1656]or k:cc(0x742b7bd,2181341105,0x36b3d5ee,0x1656))or(k.ic[-0x1098]or k:jc(2672108506,0x400a88eb,-0x1098))else a=t~=t and(k.ic[0x3b8b]or k:jc(0x2d4fa728,0x50300f2d,0x3b8b))or a+-0x457 end elseif a>0x72c then w=w(e,E)a,e=k.ic[-0x2fda]or k:kc(0b100,0x42a,-0x2fda),0b111 e=n*e else a=H~=H and(k.dc[0x7e9b]or k:ec(0xeb3,0x7e9b))or(k.ic[-0x7bbd]or k:lc(0x2c1f6157,0x7d7fdf5f,0x2e1f59fa,-0x7bbd))end elseif a>0x756 then a,D=a+-0x203,k.h(D(s,p))else h=h(t,D,s)a,t,D=k.ic[0x6ac3]or k:mc(0x7358c7fb,0x7358cdf0,0b10110101,0x6ac3),s,1 t=t+D t,f[0b10][1][f[0b10][0b11]]=h,t n=t end elseif a>0x673 then if a>0x6a5 then if a>0x6a8 then a,B=k.Xb[-0x56eb]or k:cc(4062981851,0x73fc57d,0xc466c8,-0x56eb),k.h(B(n,h))else a,h=k.dc[-0x6728]or k:hc(0x20c,0b10010101,-0x6728),h(t,D,s)D,t=1,s t=t+D t,f[0b10][1][f[0b10][0b11]]=h,t end elseif a>=0x67f then if a<=0x67f then a=c<b and 0x66504/a or 0x620669/a else a=H<j and(k.ic[0x4beb]or k:kc(0x20,0x80,0x4beb))or 0x781-a end else j=j(B,n,h)n,B=1,h B=B+n f[0b10][1][f[0b10][0b11]],a,B=B,k.ic[0x44de]or k:lc(0xa544fae,0x5f7ddf9d,0x2a564f2f,0x44de),j H=B end elseif a>=0x628 then if a>=0x671 then if a>0x671 then h=h(t,D,s)D,t=1,s t=t+D a,t,f[0b10][1][f[0b10][0b11]]=0x1855f2/a,h,t else a,e=k.Xb[0x35c4]or k:_c(0,0x948c,0b1000,0x35c4),e(E,z)E=0b111 E=h*E end elseif a<=0x628 then s=s(p,y)p=0b111 a,p=k.ic[0x70ae]or k:jc(0x56acb3da,2152935285,0x70ae),H*p else a=c~=c and(k.dc[0x21e4]or k:hc(0x302,0x635,0x21e4))or(k.Xb[-0x14fe]or k:bc(1,0x71581df5,0xa23ee4d,-0x14fe))end elseif a<0x5f9 then B=B(n,h)a,n=k.dc[0x2339]or k:ec(0xea1,0x2339),0b111 n=C*n elseif a>0x5f9 then a=t<=0 and(k.Xb[0x48f8]or k:ac(0xd073,0x48f8))or 0xcaa6c/a else a,p=k.Xb[0x2c7f]or k:bc(3383002463,1,0x200b0214,0x2c7f),p(y,k.i(w))y,n=f[0b110][1][f[0b110][0b11]],p end elseif a>0x8c3 then if a<0x9b0 then if a<=0x937 then if a<0x922 then if a>0x905 then a=n>h and(k.ic[0x5751]or k:kc(0x29c,0b10101010,0x5751))or 0xec9-a elseif a>0x8de then a=D<=0 and(k.ic[0x18a8]or k:mc(0x3289501e,0x32895b0e,0x57e,0x18a8))or(k.ic[-0x1098]or k:lc(0x2401e420,0x2dd5f7fd,4127320885,-0x1098))else s=s(p,y,w)y,p=1,w p=p+y f[0b10][1][f[0b10][0b11]],p=p,s a,D=k.dc[0x3ab]or k:gc(0b1001010,0b10000001,0x3ab),p end elseif a<=0x926 then if a<=0x922 then a=B>0 and(k.Xb[-0x2cbf]or k:cc(0x40a79fd7,0x2523a1,0xda5e89,-0x2cbf))or 0x184a-a else a,h=k.ic[-0x6dfb]or k:kc(0b10000010,0b1001010,-0x6dfb),h(t,D,s)D,t=1,s t=t+D f[0b10][1][f[0b10][0b11]],t=t,h n=t end else a=i<F and(k.Xb[-0x10a8]or k:bc(1,2603439998,0x4042a8fe,-0x10a8))or 0x6c464/a end elseif a<=0x94d then if a<=0x941 then if a>0x939 then b=b(H,j)c=not b a=c and 0x95f-a or 0x5c8a/a else a=n~=n and(k.ic[-0x241b]or k:lc(0x3b294f4e,4294791033,0x3b2b6a3d,-0x241b))or(k.ic[-0x55b1]or k:mc(2664621293,2664621940,0x183,-0x55b1))end else a=j>B and(k.Xb[0x681]or k:bc(0x23,0x36f9d33,0x281037d,0x681))or 0x1286-a end elseif a>0x95d then c=c(b,k.i(H))q,b=c,f[0b110][1][f[0b110][0b11]]a=x<n and a+-0x7c9 or(k.Xb[-0x33f4]or k:_c(0,0x9688,0x1d,-0x33f4))else a=F~=F and(k.dc[0x2eef]or k:ec(0xa4,0x2eef))or a+-0x922 end elseif a>=0xa10 then if a>=0xa55 then if a>=0xa57 then if a<=0xa57 then a=G<C and(k.dc[-0x56c2]or k:gc(0b10110001,0xd3,-0x56c2))or a+0b101110000 else a=i>F and 0x41aa3/a or 0x177e-a end else a=H<j and(k.dc[-0x2716]or k:gc(0b10100000,0,-0x2716))or(k.dc[0x6aaf]or k:gc(0x64,0x2a0,0x6aaf))end elseif a>=0xa28 then if a>0xa28 then a,h=k.Xb[-0x1b1e]or k:cc(0x69f787fc,0x509ed428,0x4562221d,-0x1b1e),h(t,D,s)D,t=1,s t=t+D f[0b10][1][f[0b10][0b11]],t=t,h else a,H=k.dc[-0x667f]or k:gc(0b100010000,0x985,-0x667f),k.h(H(j,B))end else h=h(t,D,s)t,D=s,1 t=t+D t,f[0b10][1][f[0b10][0b11]]=h,t n=t a=o>D and 0xb7e-a or 0x18e190/a end elseif a>=0x9ff then if a>=0xa02 then if a<=0xa02 then a,D=a+-0x651,D(s,k.i(p))s,j=f[0b110][1][f[0b110][0b11]],D else h=h(t,D,s)D,t=1,s t=t+D f[0b10][1][f[0b10][0b11]],t=t,h a=o<D and(k.dc[-0x1289]or k:ec(0x20a,-0x1289))or 0xc2c-a end else y=y(w,e,E)e,w=1,E w=w+e w,f[0b10][1][f[0b10][0b11]]=y,w a,p=k.Xb[0x4304]or k:_c(0,0x968c,0b1000,0x4304),w end elseif a>0x9b0 then a,n=k.Xb[0x493a]or k:bc(1,0xf3457ff,2424319676,0x493a),n(h,t)h=0b111 h=i*h else H=H(j,k.i(B))j,C=f[0b110][1][f[0b110][0b11]],H a=x<=t and 0x91eb0/a or(k.Xb[-0x2b88]or k:ac(0xdc15,-0x2b88))end elseif a>0x838 then if a>=0x883 then if a>=0x8a8 then if a<=0x8b9 then if a>0x8a8 then a,p=k.ic[0x6c9f]or k:lc(0x7e60e321,4277199730,0x7e66e29b,0x6c9f),p(y,w,e)w,y=1,e y=y+w f[0b10][1][f[0b10][0b11]],y=y,p s=y else h=h(t,D,s)t,D=s,1 a,t=0xb09-a,t+D f[0b10][1][f[0b10][0b11]],t=t,h end else j=j(B,n,h)B,a,n=h,a+-0x899,1 B=B+n B,f[0b10][1][f[0b10][0b11]]=j,B H=B end elseif a<0x89a then h=h(t,D,s)D,t=1,s t=t+D f[0b10][1][f[0b10][0b11]],t=t,h a,n=0x16f116/a,t elseif a<=0x89a then h=h(t,D,s)D,t=1,s t=t+D f[0b10][1][f[0b10][0b11]],t=t,h a=o<=D and 0xbb4-a or 0xb28-a else a=B<n and a+-0x7df or(k.dc[-0x69a7]or k:gc(0b10,0x820,-0x69a7))end elseif a>0x85c then if a>0x861 then h=h(t,D,s)t,D=s,1 t=t+D f[0b10][1][f[0b10][0b11]],t=t,h a=l>D and(k.Xb[-0x1afa]or k:ac(0xdd96,-0x1afa))or 0xfa6fc/a else a=H~=H and a+0x325 or(k.Xb[0x6da5]or k:bc(0x4fb5229b,1,0x24e99,0x6da5))end elseif a>0x85b then a=c>0 and(k.Xb[0x501d]or k:cc(3967497199,0xe784287,0x387a0a2,0x501d))or(k.dc[-0x67bc]or k:fc(4253998074,0x3cbc9e5d,0x3c8c8c81,-0x67bc))elseif a>0x84e then h=h(t,D,s)t,D=s,1 t=t+D t,f[0b10][1][f[0b10][0b11]]=h,t a,n=0x104961/a,t else a,n=k.Xb[-0x3f47]or k:bc(0x7e889dfc,1,0x11601dc,-0x3f47),n(h,t,D)t,h=0b10,D h=h+t f[0b10][1][f[0b10][0b11]],h=h,n B=h end elseif a>=0x7f9 then if a>=0x814 then if a<0x822 then a=t>0 and(k.Xb[0x308d]or k:_c(0b10000,0x928c,0b10000110,0x308d))or(k.dc[0x22b9]or k:gc(0x8a0,0xb0a,0x22b9))elseif a<=0x822 then a=h~=h and(k.ic[0x5629]or k:jc(0x1b2d139a,0x448208bf,0x5629))or a+-0x795 else a,h=k.Xb[-0xf34]or k:ac(0xdc21,-0xf34),h(t,D,s)D,t=1,s t=t+D f[0b10][1][f[0b10][0b11]],t=t,h end elseif a>=0x7fd then if a<=0x7fd then a=H<=0 and 0x756be7/a or(k.Xb[-0x38db]or k:bc(0x2135efed,1,0x48a10f0,-0x38db))else a=H<=0 and(k.ic[0x208b]or k:jc(3090408410,0x45401e7f,0x208b))or a+0x707 end else n=n(h,t,D)h,t=D,1 a,h=k.Xb[0x53d2]or k:ac(0xde5b,0x53d2),h+t h,f[0b10][1][f[0b10][0b11]]=n,h B=h end elseif a<=0x7dc then if a<0x79c then if a<=0x77e then a=c~=c and(k.ic[0x59c1]or k:jc(0x11cfb5a,3531686014,0x59c1))or(k.Xb[-0x4003]or k:_c(0b100000,0x96a8,0xbc,-0x4003))else y=y(w,e)a,w=0x18c642/a,0b111 w=B*w end elseif a<=0x79c then a=h>0 and(k.ic[-0x4f4d]or k:mc(0x1d392129,0x1d3928d3,0x8b9,-0x4f4d))or a+0x2cd else a=c>b and(k.dc[-0x609c]or k:fc(3934092767,3185438171,2824695007,-0x609c))or a+0b110100 end elseif a>0x7e9 then a,n=a+-0x485,n(h,t,D)t,h=0b11,D h=h+t h,f[0b10][1][f[0b10][0b11]]=n,h B=h else a=t<=0 and 0x1271-a or(k.Xb[0x25ed]or k:bc(0x65f57bfb,1,0x1a0a82ff,0x25ed))end elseif a<0x369 then if a<=0x313 then if a>=0x2e7 then if a>=0x2fd then if a<0x30a then if a>=0x302 then if a>0x305 then a,j[0b1101]=a+-0x10b,B elseif a>0x302 then a,j=k.dc[0x68c6]or k:ec(0x235,0x68c6),0xf0 H=j else j=0b111000 H=j a=o<=j and 0x6b8-a or a+-0xcd end elseif a>0x300 then h,a,t,D,s=f[0b1001][1][f[0b1001][0b11]],0xb84-a,"B",f[0b100][1][f[0b100][0b11]],f[0b10][1][f[0b10][0b11]]elseif a>0x2fd then j=0b10100 a=b<j and 0x4d5-a or 0xbf700/a else j=0b11 a,H=0x69861/a,j end elseif a<0x311 then if a>=0x30c then if a<=0x30c then j=0x69 H=j a=A<=j and 0x6b97c/a or a+-0x2cc else a,n=k.Xb[-0x5425]or k:cc(0x5d8426f2,0x44d3bba,0x1c1233ca,-0x5425),B j=n end else a,j=a+-0xd5,0x69 H=j end elseif a<0x312 then a,n=k.ic[-0x49bc]or k:mc(3779119807,3779117284,0b101,-0x49bc),t elseif a<=0x312 then j=0x38 a,H=a+-0xdd,j else a,j[0b1011]=k.ic[0x23d5]or k:mc(0x111da98e,0x111da9b5,0b1100100,0x23d5),B s,D,h,t=f[0b10][1][f[0b10][0b11]],f[0b100][1][f[0b100][0b11]],f[0b1001][1][f[0b1001][0b11]],"B"end elseif a>=0x2ee then if a>0x2f8 then if a<=0x2fb then a,w,p,e,y=k.dc[0x7bc0]or k:fc(0x3bff2ffb,3151851479,0x3bdd271a,0x7bc0),f[0b100][1][f[0b100][0b11]],f[0b1001][1][f[0b1001][0b11]],f[0b10][1][f[0b10][0b11]],"B"else j=0b1001001 a=b>=j and(k.dc[0x3e85]or k:fc(4294934463,0x5b9fe910,0x5b9f66f1,0x3e85))or(k.dc[-0x6812]or k:ec(0x395,-0x6812))end elseif a<=0x2f2 then if a>=0x2f1 then if a>0x2f1 then a=C<i and 0x1e308/a or(k.dc[-0x1f79]or k:ec(0b111011,-0x1f79))else j=0x83 a,H=a+-0xbc,j end else j=0x91 a=b>j and(k.dc[-0x785f]or k:ec(0x1f7,-0x785f))or a+0b10100 end else j=0b1100001 H=j a=o>=j and(k.dc[-0x4545]or k:fc(3858749429,3650921215,3248258809,-0x4545))or 0x68d58/a end elseif a>=0x2e9 then if a>0x2ec then a=i>F and(k.Xb[-0x65b]or k:bc(0x1a,0x31fd69a,0xc04146c,-0x65b))or 0x1248-a elseif a<=0x2e9 then j[0b1101]=B a=o>=I and 0x4e6-a or 0x91b09/a else I,o,a,B=0b1011011,0b110010,0x437-a,n end elseif a<=0x2e7 then a,B=0x55f-a,n else j=0x4b a=b>j and 0x62b-a or(k.dc[-0x6882]or k:gc(0x300,0x350,-0x6882))end elseif a>=0x2cc then if a>=0x2db then if a>0x2e1 then if a<=0x2e3 then o,j=0b1111,0x2f a=b>j and 0x5e0-a or(k.ic[-0x3923]or k:mc(3954203840,3954202247,0x146,-0x3923))else a=B~=B and 0x1ce80/a or a+-0x208 end elseif a>=0x2de then if a<=0x2de then a,j=k.dc[0x68c6]or k:hc(0b111101100,0x49,0x68c6),0x69 H=j else a,B=k.dc[0x6a8d]or k:hc(0b11100101,0xc1,0x6a8d),n end elseif a>0x2db then h=C[j]s,D=0,h[0b1001]t=D~=s a=t and(k.Xb[-0x1219]or k:bc(1,0x75be5367,2281738210,-0x1219))or 0x689-a else j=0b110010 a=b<j and a+0b1000 or a+0x83 end elseif a<=0x2d4 then if a<0x2d0 then if a>0x2cc then a,j=0x630a6/a,0x60 H=j else a,n=a+-0b1101000,t end elseif a<=0x2d0 then a,j=k.Xb[0x6610]or k:_c(0b100000,0x94ac,0x215,0x6610),0x38 H=j else j[0x1e],o,I=B,0b1011101,0b10011100 t,D,a,h,s="B",f[0b100][1][f[0b100][0b11]],a+0x280,f[0b1001][1][f[0b1001][0b11]],f[0b10][1][f[0b10][0b11]]end elseif a>0x2d9 then a,B=k.Xb[0x6c54]or k:bc(1,2999125620,0x4c1ce2d4,0x6c54),n else j=0b1111 a,H=0x648ed/a,j end elseif a>0x2b6 then if a<=0x2c1 then if a<0x2be then a,B=k.dc[-0x1cfa]or k:ec(0x9b0,-0x1cfa),k.h(B(n,h))elseif a>0x2be then j=0x34 H=j a=o>j and 0x4f6-a or(k.ic[0x13f6]or k:kc(0x150,0b101110010,0x13f6))else h={}h[0b11001]=C h[1]=F t=0 h[0b111]=t h[0b10001]=t h[0b1110]=c h[0b1010]=b h[0b1100]=B h[0b11011]=H n=h return n end elseif a>0x2c2 then a,j=0x4fb-a,0b1101001 H=j else j[0x1e],o=B,0xbf h,D,n,a,t=k.dc[-0x2247]or k:nc(k.q"8*UW",k.q"Cj",-0x2247),f[0b10][1][f[0b10][0b11]],f[0b1001][1][f[0b1001][0b11]],k.dc[0x529]or k:fc(0x7fac5f5f,3174951778,0x3d2c4698,0x529),f[0b100][1][f[0b100][0b11]]end elseif a<=0x2b2 then if a>=0x2b0 then if a<=0x2b0 then a,j=k.Xb[0x6610]or k:ac(0xdcd8,0x6610),0b101010 H=j else a,B=0xab270/a,n end elseif a<=0x2ab then a,j[0b1001]=k.Xb[0x3246]or k:ac(0xd116,0x3246),B D,t,s,h=f[0b100][1][f[0b100][0b11]],"B",f[0b10][1][f[0b10][0b11]],f[0b1001][1][f[0b1001][0b11]]else a,B=k.ic[0x443b]or k:lc(0x9e0438a,3958620158,0xde47fd7,0x443b),n end elseif a<=0x2b4 then c=c+H a=H>0 and(k.ic[-0x31a]or k:mc(0x36c63d28,0x36c63f67,0x705,-0x31a))or 0xf8b00/a else a,D,t,s,h,o=k.dc[-0x2b08]or k:gc(0x252,0x546,-0x2b08),f[0b100][1][f[0b100][0b11]],"B",f[0b10][1][f[0b10][0b11]],f[0b1001][1][f[0b1001][0b11]],0x9e end elseif a>0x343 then if a<0x355 then if a>=0x34d then if a>0x351 then if a<=0x352 then a=j>B and 0x4e3c2/a or a+0x957 else j=0b111000 H=j a=o>=j and(k.dc[0x68c6]or k:ec(0x235,0x68c6))or 0x38830/a end elseif a>0x350 then j[0x1e],o,a,I=B,0x47,k.ic[0x57e3]or k:jc(0x69224a18,2248203967,0x57e3),0xd1 t,s,h,D="B",f[0b10][1][f[0b10][0b11]],f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]]elseif a>=0x34e then if a<=0x34e then a=G>C and a+-0x25b or 0x5c1-a else a,j=k.dc[0x68c6]or k:hc(0b1100100,0b111010001,0x68c6),0b11 H=j end else b=b(H,j,B)j,H=1,B H=H+j f[0b10][1][f[0b10][0b11]],H=H,b a,c=0x9489/a,H end elseif a>=0x34a then if a>0x34b then j=0 a=b<=j and 0x471-a or(k.dc[-0x2689]or k:gc(0x271,0b1001,-0x2689))elseif a<=0x34a then a=i>0 and(k.Xb[0x6146]or k:bc(2703201262,1,0x1460634f,0x6146))or 0x5bd-a else a,p=k.ic[-0x6ae4]or k:lc(2207124967,4086263783,2280526821,-0x6ae4),k.h(p(y,w))end elseif a>0x344 then a,B=k.dc[0x3482]or k:fc(3120229617,3101351000,3101346040,0x3482),n else j=0x69 a,H=0x73514/a,j end elseif a>0x35c then if a<=0x361 then if a>0x360 then a,j[0b10000]=k.Xb[0x3063]or k:ac(0xdf10,0x3063),B elseif a<=0x35e then j=0b110010 a=b>j and(k.dc[-0x37d0]or k:fc(0x7777e37f,0x715d32bf,0x71552069,-0x37d0))or(k.Xb[0xcf9]or k:_c(0x28,0x9634,0x98,0xcf9))else a,j=0x772e0/a,0b101010 H=j end elseif a<=0x362 then a,D=k.ic[-0x255d]or k:kc(0x2a1,0x30d,-0x255d),h[0b1001]t=q[D]else j=0b110 a=b>=j and 0x38ec8/a or(k.dc[-0x771c]or k:hc(0b100101000,0b10010100,-0x771c))end elseif a>0x358 then if a<=0x35b then a,B=0x6d4-a,n else j=0xb4 H=j a=o<=j and(k.Xb[0x6610]or k:ac(0xdcd8,0x6610))or a+-0b111110111 end elseif a>0x357 then j[0b1101]=B a=o<=I and(k.ic[-0x149d]or k:jc(3931131864,0xaf45ff,-0x149d))or(k.ic[-0xd21]or k:jc(3777237914,0x10588b3b,-0xd21))elseif a<=0x356 then if a>0x355 then n=n(h,t,D)t,h=0b10,D h=h+t h,f[0b10][1][f[0b10][0b11]]=n,h B=h a=o>=t and 0x723-a or(k.dc[-0x584a]or k:fc(4025220845,0x57af3bdf,0x47ab371c,-0x584a))else j=0x69 a,H=k.ic[0b110100101]or k:lc(3804649268,4158051583,3804649471,0b110100101),j end else j=0b111011 a=b<=j and(k.dc[0x3957]or k:gc(0,0x3d3,0x3957))or 0x44421/a end elseif a<=0x32e then if a>=0x31f then if a>0x326 then if a>0x32c then B=0x27 a=H>B and(k.dc[0x24b1]or k:ec(0x27a,0x24b1))or(k.Xb[0x4ebb]or k:_c(0,0x968c,0x301,0x4ebb))else j=0b1011110 a=b<=j and(k.ic[0x3981]or k:mc(3921833716,3921831763,0b10101100,0x3981))or(k.ic[-0x53d2]or k:kc(0x18,0x20a,-0x53d2))end elseif a>0x323 then a,B=0x55e-a,n elseif a>0x321 then j=0b101001 a=b>j and 0x406-a or 0x8eeab/a elseif a>0x31f then o,j=0b110,0x1a a=b>=j and a+-0x227 or 0x4be-a else a,n=k.Xb[0x491b]or k:bc(1,3573939069,0x8f8033d,0x491b),t end elseif a>=0x31a then if a<0x31b then o,j=0b1111111,0b111011 a=b>=j and a+0x3d or a+0b1101001 elseif a<=0x31b then j[0x13]=B a=o>I and(k.ic[-0x2203]or k:jc(0x718dbaaa,2214593311,-0x2203))or 0x62caf/a else B=B+h a=h>0 and(k.ic[0x2a0b]or k:mc(0x716e7440,0x716e7da6,0x910,0x2a0b))or 0x757-a end elseif a<0x317 then B=0x33 a=H>B and a+0xd0 or 0x5cb-a elseif a>0x317 then a,j=k.Xb[0x6610]or k:ac(0xdcd8,0x6610),0b1100001 H=j else j=0b11110000 H=j a=o<=j and(k.ic[0x1a5]or k:kc(0x235,0x235,0b110100101))or 0x5b268/a end elseif a<=0x33a then if a>=0x335 then if a>=0x336 then if a>0x336 then j=0x57 a=b<=j and a+-0x2ba or(k.dc[0x7da5]or k:fc(0x6ef673bb,0x3c7eaf3e,0x2c7620ab,0x7da5))else n=n(h,t,D)t,h=0b10,D a,h=0x4d436/a,h+t f[0b10][1][f[0b10][0b11]],h=h,n B=h end else j[0b1101]=B a,t,s,h,D=0x2a8e49/a,"B",f[0b10][1][f[0b10][0b11]],f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]]end elseif a>0x332 then a,j=k.dc[0x68c6]or k:fc(3715085807,2549565910,2506555281,0x68c6),0b111000 H=j elseif a<=0x32f then j=0xca a=b>j and 0x6e6-a or(k.dc[-0x727b]or k:ec(0b10011100,-0x727b))else a,j[0b110]=0xea41a/a,B h,n,t,D=k.Xb[-0x6b77]or k:Yb(k.q"Rs&f",k.q"Y5",-0x6b77),f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]],f[0b10][1][f[0b10][0b11]]end elseif a<=0x33d then if a>=0x33c then if a>0x33c then B=n a=I>A and(k.ic[-0x830]or k:kc(0x101,0b10000000,-0x830))or(k.dc[0x305]or k:hc(0x134,0b101000000,0x305))else n=f[0b101][1][f[0b101][0b11]]B=n[j]a,F[c]=0x8be30/a,B end else j=0xf0 H=j a=o>=j and 0xc002d/a or(k.dc[0x68c6]or k:fc(3753897982,4110135798,3569065921,0x68c6))end elseif a<=0x33f then a,j=0xa7fc4/a,n else j=0b10110100 a,H=0x578-a,j end elseif a>=0x3b6 then if a>=0x3f5 then if a>=0x43a then if a<0x491 then if a<=0x461 then if a<=0x453 then if a>=0x43b then if a<=0x43b then a=t~=t and(k.ic[-0x7e8e]or k:lc(2671812193,4286169059,2671824851,-0x7e8e))or(k.ic[-0x7f1d]or k:lc(2828354831,3120545791,3969220363,-0x7f1d))else t=t(D,s)a,D=0x329709/a,0b111 D=c*D end else a=h<=0 and(k.ic[0x7f3a]or k:lc(0x551dd6dc,0x575ddf7f,4120890942,0x7f3a))or 0x225fb4/a end else a=i>F and 0x4df-a or(k.ic[-0x38de]or k:jc(0x57d3fbde,0x204b7d,-0x38de))end elseif a<=0x472 then h=h(t,D,s)t,D=s,1 a,t=k.Xb[-0x5f4a]or k:_c(0b10010000,0x979c,0b10010100,-0x5f4a),t+D t,f[0b10][1][f[0b10][0b11]]=h,t n=t else n=n(h,t,D)h,a,t=D,a+-0x1c8,0b10 h=h+t h,f[0b10][1][f[0b10][0b11]]=n,h B=h end elseif a>0x4aa then if a>0x4c6 then a=c>b and(k.dc[-0x609c]or k:ec(0xfc,-0x609c))or(k.Xb[-0x5546]or k:cc(0x284efb,0x265a3f3d,0x37aa456e,-0x5546))else a,h=k.dc[-0x61d9]or k:ec(0x223,-0x61d9),h(t,D,s)t,D=s,1 t=t+D t,f[0b10][1][f[0b10][0b11]]=h,t end elseif a>0x496 then n=n(h,t,D)h,t=D,0b10 a,h=k.dc[0x789d]or k:ec(0x214,0x789d),h+t f[0b10][1][f[0b10][0b11]],h=h,n B=h elseif a>0x495 then a=n>h and(k.ic[0x3b8b]or k:jc(0x7423a33a,2299016077,0x3b8b))or a+0x714 elseif a<=0x491 then a=t~=t and(k.ic[0x5751]or k:lc(0x1d781aec,2675883246,0x7d79582e,0x5751))or 0x6ac-a else n=n(h,t,D)h,t=D,0b11 h=h+t f[0b10][1][f[0b10][0b11]],h=h,n a,B=0x69ac5/a,h end elseif a<=0x3fc then if a<0x3fa then if a<=0x3f7 then if a>0x3f5 then j=0b10010001 a=b>=j and(k.dc[0x5dc6]or k:hc(0b10011110,0x250,0x5dc6))or(k.dc[0x1e89]or k:fc(3144661503,0x7dc5a87e,0x3945a612,0x1e89))else a=i>0 and(k.dc[0x54f1]or k:fc(4026407555,4193871812,3925343989,0x54f1))or(k.Xb[0x3736]or k:cc(0x2e8b8bf2,0xad2c2c0,0x53e08e0,0x3736))end else a,j[0b1101]=a+-0b1101,B D,n,h,t=f[0b10][1][f[0b10][0b11]],f[0b1001][1][f[0b1001][0b11]],k.Xb[0x34e3]or k:Yb(k.q"J!mr",k.q"0R",0x34e3),f[0b100][1][f[0b100][0b11]]end elseif a>=0x3fb then if a>0x3fb then a,n=0x693-a,t else a=F<=0 and 0xbb946/a or a+-0x3c0 end else a,j=a+-0x1c5,0x69 H=j end elseif a>0x408 then if a>0x412 then a,y=0xb50-a,k.h(y(w,e))else t=t(D,s)h=not t a=h and a+-0x372 or(k.ic[0x13f6]or k:jc(3776440158,0xce065f6,0x13f6))end elseif a<0x3ff then j=0x14 a=b>j and a+-0x32b or 0xab7f0/a elseif a>0x3ff then n=n(h,t,D)t,h=0b11,D h=h+t h,f[0b10][1][f[0b10][0b11]]=n,h a,B=0x723-a,h else j=0x45 a=b<j and(k.dc[-0x4c41]or k:ec(0x398,-0x4c41))or(k.ic[-0x691d]or k:jc(0xdf56f8e,0x100ac3b3,-0x691d))end elseif a>0x3d7 then if a<0x3ea then if a>=0x3e2 then if a>=0x3e3 then if a>0x3e3 then a,s,D,t,h=a+-0x30,f[0b10][1][f[0b10][0b11]],f[0b100][1][f[0b100][0b11]],"B",f[0b1001][1][f[0b1001][0b11]]else a,t,n,D,h=a+0x90,f[0b100][1][f[0b100][0b11]],f[0b1001][1][f[0b1001][0b11]],f[0b10][1][f[0b10][0b11]],k.Xb[0x4145]or k:Yb(k.q">z?H",k.q"*8",0x4145)end else a=i~=i and 0x773-a or(k.dc[-0x5245]or k:hc(0b110010010,0b100001000,-0x5245))end elseif a<=0x3e0 then j=0b1100010 a=b>j and(k.ic[-0x6de9]or k:kc(0b100000010,0b100,-0x6de9))or 0x639-a else j=0x38 a,H=k.ic[0b110100101]or k:mc(0x624a6a50,0x624a62fa,0b100111,0x1a5),j end elseif a<0x3ef then if a<=0x3eb then if a<=0x3ea then a,n=a+-0b10101011,h else a,n=0x23430/a,n(h,t,D)h,t=D,0b10 h=h+t f[0b10][1][f[0b10][0b11]],h=h,n B=h end else B=B(n,h,t)h,a,n=1,0x521-a,t n=n+h f[0b10][1][f[0b10][0b11]],n=n,B j=n end elseif a>0x3f1 then a,h[0b10000]=k.ic[-0x5c3b]or k:jc(0x8f64bba,4127211803,-0x5c3b),t elseif a<=0x3ef then a=i>F and(k.dc[0x150c]or k:hc(0b101101,0b111000,0x150c))or(k.dc[-0x67bc]or k:fc(0x37effb97,0x54edfdeb,0x14edebac,-0x67bc))else a,j=k.Xb[0x6610]or k:cc(3677684543,0x22223cea,0x2261d95,0x6610),0x27 H=j end elseif a>0x3c8 then if a>=0x3ce then if a>=0x3d3 then if a>0x3d3 then h=h(t,D,s)D,t=1,s a,t=0x792-a,t+D f[0b10][1][f[0b10][0b11]],t=t,h else j=0b1100000 H=j a=o>j and(k.dc[0x68c6]or k:hc(0x209,0b101100,0x68c6))or 0x65578/a end else j[0b110],o,I=B,0xea,0b10111100 t,h,a,s,D="B",f[0b1001][1][f[0b1001][0b11]],0xc76-a,f[0b10][1][f[0b10][0b11]],f[0b100][1][f[0b100][0b11]]end elseif a<=0x3cc then B=n a=A<=l and(k.dc[-0x405a]or k:gc(0x202,0x202,-0x405a))or 0x644-a else a,j[0b100]=k.ic[-0x149d]or k:jc(3853591000,0x1806b9fd,-0x149d),B end elseif a>0x3c1 then if a<0x3c7 then a,n=0x5d9-a,t elseif a>0x3c7 then j=0b1001101 a=b<=j and(k.dc[-0x379f]or k:gc(0x183,0x18a,-0x379f))or(k.dc[0x1383]or k:ec(0x24e,0x1383))else j[0b110]=B a,h,D,s,t=k.dc[-0x22e2]or k:gc(0x31,0x50c,-0x22e2),f[0b1001][1][f[0b1001][0b11]],f[0b100][1][f[0b100][0b11]],f[0b10][1][f[0b10][0b11]],"B"end elseif a<=0x3bb then if a>0x3b7 then a,n=k.ic[-0x2372]or k:mc(2853509548,2853507664,0x274,-0x2372),t elseif a>0x3b6 then j=0b111000 a,H=0x5ec-a,j else a,j[0x14]=a+-0x1b9,B end else a=G>C and 0x39033/a or(k.Xb[-0xed4]or k:ac(0xd853,-0xed4))end elseif a<0x391 then if a<=0x37c then if a<0x374 then if a>=0x36d then if a>0x36f then h=h+D a=D>0 and(k.Xb[-0xd67]or k:bc(2288815094,1,0x72001b79,-0xd67))or(k.Xb[0x201b]or k:bc(0x26369efb,1,3372747389,0x201b))elseif a>0x36d then a,j[0b10011]=a+-0x172,B else B=0b10111011 a=H<=B and 0x5612a/a or(k.Xb[-0x83a]or k:ac(0xdfbc,-0x83a))end elseif a>=0x36a then if a<=0x36a then j=0b101001 a=b>=j and(k.Xb[0x1ef0]or k:bc(1,0x55960b7f,2153879331,0x1ef0))or(k.dc[0x6709]or k:gc(1,0x36b,0x6709))else j=0b100110 a=b<=j and(k.ic[-0x5942]or k:lc(2160763483,3856400351,2330894520,-0x5942))or 0x705da/a end else a,j=k.ic[0b110100101]or k:lc(0x5834dd77,0x5e7fffda,0x58b4db63,0b110100101),0b111000 H=j end elseif a>=0x37a then if a>0x37b then a=C>i and 0x420-a or 0x4d4f4/a elseif a>0x37a then n,l,A=t,0xe1,0b10010000 a=o>=I and 0x499-a or(k.dc[0x2989]or k:gc(0b100000000,0b1000010,0x2989))else j=0b100111 a,H=a+-0b101000101,j end elseif a<=0x377 then if a>0x374 then a,j=k.Xb[0x6610]or k:_c(0,0x94ac,0x235,0x6610),0b101010 H=j else j=0x61 H=j a=o>j and 0x5a9-a or 0x5fb-a end else j[0b1101]=B n,D,t,a,h=f[0b1001][1][f[0b1001][0b11]],f[0b10][1][f[0b10][0b11]],f[0b100][1][f[0b100][0b11]],0x781-a,k.dc[-0x56d3]or k:nc(k.q"IBho",k.q"1O",-0x56d3)end elseif a<0x388 then if a>0x380 then if a>0x383 then j=0b111000 a,H=0x7c8f3/a,j else j=0x39 a=b>j and a+-0b111110101 or(k.dc[0x330e]or k:ec(0xef,0x330e))end elseif a<=0x37e then if a<=0x37d then j=0b111000 a,H=a+-0x148,j else j=0b10010110 a=b>j and a+-0x22b or(k.dc[-0x36c8]or k:fc(4149458687,4021680975,3876696058,-0x36c8))end else j=0b11 a,H=0x7b980/a,j end elseif a<0x38b then if a>0x388 then a,B=k.ic[-0x770d]or k:mc(0x46e059ac,0x46e05099,0x3d,-0x770d),n else a,j[0b1101]=k.ic[-0x51cb]or k:jc(3539622794,0x2405ca5f,-0x51cb),B D,t,h,s=f[0b100][1][f[0b100][0b11]],"B",f[0b1001][1][f[0b1001][0b11]],f[0b10][1][f[0b10][0b11]]end elseif a<=0x38c then if a>0x38b then e,w,D,s,a,p,y=0x7f,t,f[0b111][1][f[0b111][0b11]],j,k.dc[-0x62da]or k:ec(0x786,-0x62da),f[0b1100][1][f[0b1100][0b11]],f[0b1011][1][f[0b1011][0b11]]else a=G>C and 0x3a9-a or 0xdc1b6/a end else o,B=0x3a,0b10000011 a=H>B and 0xc2a09/a or 0x5cc-a end elseif a<0x3a3 then if a>=0x399 then if a<=0x39c then if a<0x39b then if a<=0x399 then y,a,w=D,0x12ba-a,0x80 else j=0x38 a,H=k.ic[0x1a5]or k:mc(2266699579,2266701727,0b110101,0x1a5),j end elseif a>0x39b then j=0b111000 a,H=k.ic[0b110100101]or k:lc(0x27da98eb,4024352759,0x37dbd6be,0x1a5),j else j=0b11 a=b>j and 0x73f-a or a+-0b110111011 end elseif a>0x39e then j=j(B,n,h)B,a,n=h,k.dc[-0x21ef]or k:ec(0xc4,-0x21ef),1 B=B+n f[0b10][1][f[0b10][0b11]],B=B,j H=B else a,B=k.Xb[-0x2630]or k:bc(1,0x3d640fab,2189615819,-0x2630),n end elseif a>0x395 then if a>0x396 then a,j=a+-0b101100011,0x7f H=j else a,j=k.ic[0b110100101]or k:jc(0x6fb1e29a,0x443335,0b110100101),0b10000011 H=j end elseif a<0x394 then a=G<C and(k.dc[-0x4529]or k:fc(3992974046,2948628464,2915070642,-0x4529))or 0x41a-a elseif a>0x394 then a,j=0x5ca-a,0x2a H=j else a,j=k.dc[0x68c6]or k:ec(0x235,0x68c6),0b1101001 H=j end elseif a>=0x3ae then if a<0x3b3 then if a>=0x3af then if a>0x3af then y,a,p=0b10000000,k.dc[-0x393f]or k:gc(0xc14,0xc7c,-0x393f),t else j=0b1011101 a=b>=j and 0x5bf-a or a+-0xa5 end else j=0b11010111 a=b<=j and 0x6dd-a or 0xa8ce4/a end elseif a<=0x3b4 then if a>0x3b3 then a,j[0b110]=k.dc[-0x3f74]or k:hc(0x3f0,0b100110010,-0x3f74),B D,h,s,t=f[0b100][1][f[0b100][0b11]],f[0b1001][1][f[0b1001][0b11]],f[0b10][1][f[0b10][0b11]],"B"else a,j=0x5e8-a,0b11 H=j end else a,h=k.dc[0x7502]or k:gc(0x208,0b100,0x7502),h(t,D,s)t,D=s,1 t=t+D t,f[0b10][1][f[0b10][0b11]]=h,t n=t end elseif a>0x3a6 then if a<=0x3a8 then j=0x33 a,H=k.dc[0x68c6]or k:hc(0b10001110,0b110100111,0x68c6),j else a=t and 0x62c-a or 0x4a8-a end elseif a>=0x3a5 then if a>0x3a5 then a,j=0x80d5e/a,0b111000 H=j else j[0b1011],o,I=B,0b1101,0xe6 a,t,h,n,D=0x3971af/a,f[0b100][1][f[0b100][0b11]],k.Xb[0x34e3]or k:Yb(k.q"lg6C",k.q"uK",0x34e3),f[0b1001][1][f[0b1001][0b11]],f[0b10][1][f[0b10][0b11]]end elseif a<=0x3a3 then j=0x45 a=b<=j and 0x784-a or 0x48f-a else j=0x61 a,H=0x5d9-a,j end until false end end,function(k)return function(_,r,q,d,l,i,e)local c,m,h,j,a,b,n,o a=k.Xb[-0x4102]or k:bc(2838293358,1,0x461104a6,-0x4102)repeat if a<=0b100110 then b,m=q[0b110],0x25 c,j,m=b-m,0b1000,q[0b1101]m,a,b=d[c],k.Xb[-0x1873]or k:ac(0xde4d,-0x1873),m-j d[b]=m m,j=q[0x1e],0x1d j,b={},m-j m=j d[b]=m else o,n,h,j=_,nil,e,nil return j,o,n,h end until false end end,function(k)local b,o,_,e,c,d,m,g,l,i,a,p,j a=0b1011011 while true do if a<0x60 then if a>0b1100 then e=bit32 d,_,p,i,l,g=e.lshift,e.bnot,e.rshift,e.bor,e.band,e.bxor _={[0b11]=0b10,[0b10]=_}_[1]=_ a,g=0xf4,{[0b11]=0b10,[0b10]=g}g[1]=g else return o end elseif a<0xdc then a,o=0x13c-a,string m,b,j=o.char,o.rep,o.byte b={[0b11]=0b10,[0b10]=b}b[1]=b m={[0b11]=0b10,[0b10]=m}m[1]=m j={[0b11]=0b10,[0b10]=j}j[1]=j o=k:z{b,g,d,p,j,m,l,i,c,e,_}elseif a>0b11011100 then p={[0b11]=0b10,[0b10]=p}a,p[1]=a+-0b10010100,p d={[0b11]=0b10,[0b10]=d}d[1]=d l={[0b11]=0b10,[0b10]=l}l[1]=l i={[0b11]=0b10,[0b10]=i}i[1]=i b=table e,c=b.insert,b.unpack e={[0b11]=0b10,[0b10]=e}e[1]=e c={[0b11]=0b10,[0b10]=c}c[1]=c else a,o=0xe8-a,o()end end end,function(k)return function(_,g,q,d,l,i,e)local a,j,c,b,o,n,m a=k.dc[-0x1bfb]or k:gc(0b1100000,0x5b,-0x1bfb)repeat if a<=0x7b then j,o=q[0b110],0b100011 m=j-o n,b,o=0b100110,d[m],q[0b11110]a,j=k.Xb[-0x6efc]or k:cc(3135917486,0x21cafb6,0x1f94e06,-0x6efc),o-n m=d[j]c,m,j=b==m,q[0b1101],0b1001 b=m-j d[b]=c b=nil else j,m,o=nil,_,e return b,m,j,o end until false end end,function(k)return function(_,g,p,d,l,i,e)local j,c,m,b,o b,m=p[0b110],0b110010 j,c,m=0x30,b-m,p[0b1101]b,m=m-j,d[c]d[b]=m m,j,b,o=_,nil,nil,e return b,m,j,o end end,function(k)return function(_,r,q,d,l,i,e)local m,a,b,j,o,n,h,c a=k.dc[-0x21d9]or k:ec(0b1000110,-0x21d9)while true do if a<=0x46 then j,m,c=0b111101,q[0b110],q[0b1001]j,b,a,o=q[0b1101],m-j,k.dc[0xc01]or k:ec(0b11100110,0xc01),0b10 o,m=d[b],j-o j=o[c]d[m]=j o,j=0x15,q[0b11110]m,j=j-o,nil else d[m]=j o,h,n,j=_,e,nil,nil return j,o,n,h end end end end,function(k,f)return function(_)local s,i,r,h,g,d,n,p,c,v,l,b,a,j,o,m,u,q,t a=0b11101110 repeat if a<=0x76 then if a>0b1001011 then if a<=0x6b then if a>0b1011001 then if a<=0b1100111 then a,h=0x4c,h(k.i(t))h,t,s,c,g=f[0b111][1][f[0b111][0b11]],f[0b100][1][f[0b100][0b11]],0b11111111,c..h,n else s,g,m,t,p=2756734187,2428436474,3329325298,2361852424,3204031479 q[0x31],q[0b110111],q[0x3a],q[0b111000],q[0x3e],q[0x40],q[0x36],q[0b111100],q[0x33],q[0b111011],q[0b111001],q[0x35],q[0x32],q[0b111101],q[0x34],q[0x3f]=d,u,n,j,s,m,b,t,i,h,o,c,l,g,v,p r=q r={[0b11]=0b10,[0b10]=r}a,r[1]=a+-0b1010010,r q=k:B{f[0b1001],f[0b100],f[0b10],f[0b111]}end elseif a>0x51 then b,u,j=b(u)b,u,j=k.g(b,u,j)o,n=b(u,j)j=o a=j==nil and 0x47 or 0x363c/a elseif a>0b1001100 then i=i(v)i,a,_=d,0x41,i v=_ else a,t=0b10010010,k.h(t(g,s))end elseif a>0x75 then b,u,j=b(u)b,u,j=k.g(b,u,j)o,n=b(u,j)j=o a=j==nil and 0x3f9c/a or 0b10100100 elseif a>=0x71 then if a>0x71 then p,g,s,h,m,n,t,o=2614888103,0x72be5d74,2162078206,0x243185be,3248222580,0x12835b01,0x550c7dc3,3624381080 q[0b110],q[0b10],q[0b1100],q[1],q[0b1001],q[0b101],q[0b111],q[0b1111],a,q[0b1010],q[0b1101],q[0b1000],q[0b1110],q[0x10],q[0b100],q[0b11],q[0b1011]=b,l,t,d,o,c,u,p,0x91,n,g,j,s,m,v,i,h else a,g=0b11011010,g(s,p)s=0b11111111 end else t,s,p,m,g,h=3345764771,3600352804,4094571909,0x106aa070,3516065817,3259730800 q[0b101111],q[0x27],q[0b100010],q[0b101011],q[0x24],q[0b101101],q[0b110000],q[0b101110],q[0x23],q[0x28],q[0b100001],q[0x26],q[0x29],q[0x25],q[0x2a],q[0x2c]=p,u,l,h,v,g,m,s,i,j,d,b,o,c,n,t d,a,l=0x19a4c116,0b11110000,0x1e376c08 end elseif a<0x28 then if a>0x15 then if a>0b11001 then h,g,a,p,c,t,s=f[0b111][1][f[0b111][0b11]],f[0b10][1][f[0b10][0b11]],0x1100/a,0x10,c..h,f[0b100][1][f[0b100][0b11]],n else l,i,a,d,v=k:D{r,f[0b1011],f[0b110],f[0b1010],f[0b100],f[1],f[0b11],f[0b10],f[0b101]},q,0x51,k:C{f[0b1000]},_ end elseif a<=0x13 then if a>0b1101 then a,g=0b10110110,g(s,p)s=0b11111111 else b,o,j,a,g,u,c,t,h,n=0x6a09e667,2773480762,0x3c6ef372,0b1111000,0x5be0cd19,3144134277,{},0x1f83d9ab,2600822924,0x510e527f end else a,t=0b10101111,k.h(t(g,s))end elseif a>=0b1000001 then if a<0b1000111 then a,i=0x34d/a,i(v)elseif a<=0x47 then return c else a,c=0xca-a,c..h end elseif a>0x28 then n,l,c,v,a,i,j,u,b,o=2820302411,0x2e1b2138,0x650a7354,0x53380d13,0b1110000,0x4d2c6dfc,2456956037,2177026350,0x766a0abb,2730485921 else t,s,a,m,h,p,g,n=3210313671,3584528711,0x29,0x14292967,2952996808,0x6ca6351,3336571891,2821834349 q[0b11111],q[0b11011],q[0x20],q[0x12],q[0b10101],q[0b11100],q[0x1e],q[0x18],q[0b11010],q[0x1d],q[0x19],q[0x14],q[0x11],q[0x16],q[0x17],q[0b10011]=p,h,m,l,c,t,s,j,n,g,o,v,d,b,u,i d=0x27b70a85 end elseif a>=0b10101111 then if a<=0xda then if a>=0b11001000 then if a>=0xd6 then if a<=0b11010110 then o,n=b(u,j)j=o a=j==nil and 0x735c/a or 0x8918/a else a,t=0xfb,k.h(t(g,s))end else a,t=0x5078/a,k.h(t(g,s))end elseif a>0xaf then a=0x17e-a else a=a+0x33 end elseif a<0b11110000 then if a>0xe2 then u,i,j,b,c,q,a,l,v,d=2453635748,3049323471,2870763221,0x59f111f1,0x3956c25b,{},0b1110101,0x71374491,3921009573,0x428a2f98 else h=h(k.i(t))t,h,c,s,a,g,p=f[0b100][1][f[0b100][0b11]],f[0b111][1][f[0b111][0b11]],c..h,n,0b10011,f[0b10][1][f[0b10][0b11]],0b1000 end elseif a<=0xf0 then c,n,i,a,o,b,v,h,u,j=0x391c0cb3,0x78a5636f,0x2748774c,0b101011011-a,0x748f82ee,0x4ed8aa4a,0x34b0bcb5,2227730452,0x5b9cca4f,0x682e6ff3 else a,h=0x20,h(k.i(t))end elseif a<0x91 then if a>0b10001000 then u,a,b=v,a+-0b110001,ipairs elseif a<=0x7f then if a<=0b1111000 then c[0b101],c[0b110],c[1],c[0b1000],a,c[0b100],c[0b11],c[0b10],c[0b111]=n,h,b,g,0x3750/a,o,j,u,t c,b,v,u="",ipairs,c,i else o,n=b(u,j)j=o a=j==nil and 0x2339/a or 0b100011011-a end else a,g=a+-0x73,g(s,p)s=0b11111111 end elseif a>0b10011100 then if a<=0xa1 then t=k.h(t(g,s))k.j(h,1,k.i(t))a,v=0xd6,h else g,s,h,a,t=n,v,{},0x145-a,l end elseif a<=0b10010010 then if a>0x91 then a,h=0x2ac6/a,h(k.i(t))else v,l,u,i,b,o,a,c,d,j=0x240ca1cc,4022224774,0x5cb0a9dc,0xfc19dc6,0x4a7484aa,2554220882,0x28,0x2de92c6f,3835390401,0x76f988da end else p,s,h,t,a,g=0x18,n,f[0b111][1][f[0b111][0b11]],f[0b100][1][f[0b100][0b11]],0x44dc/a,f[0b10][1][f[0b10][0b11]]end until false end end,function(a,b,c,d)a.dc[d]=a.m(b,c)return a.dc[d]end,function(k)return function(_,g,q,d,l,i,e)local o,n,c,a,b,m,j a=k.Xb[-0x1117]or k:cc(0x2afa849d,2524173505,0x3a90cf81,-0x1117)repeat if a>=0x8c then m,b=0b11110,q[0b110]c,m,j=b-m,q[0b1101],0b1010 m,a,b=d[c],k.Xb[-0x247b]or k:ac(0xdec7,-0x247b),m-j d[b]=m j,m=0b101100,q[0x13]j,o,b=q[0b11110],0x19,m-j m=j-o else d[m]=b n,m,j,o=e,nil,_,nil return m,j,o,n end until false end end,function(k)return function(_,r,q,d,l,i,v)local y,p,s,n,t,w,j,o,u,e,c,g,a,h,b,m a=k.dc[0x3abe]or k:ec(0b10010010,0x3abe)while true do if a<=0b10010010 then if a>=0x70 then if a<=0x88 then if a<=0b1110000 then n=n(k.i(h))h,t=n.n,0 a=u~=t and(k.Xb[0x46cf]or k:bc(3681176575,1,0x2014b0f7,0x46cf))or(k.dc[0x5dbd]or k:hc(0b11,0x16,0x5dbd))else a,j=a+0x55,v-c end else m,e,b,u=0b10101,0b1000101,q[0b1101],0b11100 c,u,j=b-u,q[0b110],0b111 j,o,b=q[0x1e],0b100101,u-j u,o=j-o,1 j,o=b-o,0 a=b==o and(k.Xb[0x4c7d]or k:bc(1,0x40d9909e,3189911017,0x4c7d))or(k.dc[-0x787b]or k:gc(0b11001001,0x55,-0x787b))end elseif a>0b101000 then a,h=0x1ce0/a,k.h(h(k.i(t)))elseif a>0b11001 then a,t=0xa50/a,k.h(t(g,s,p))else t,g=c+h,1 v=t-g a=m<g and(k.Xb[-0x41a3]or k:bc(0x5964217f,1,2693809689,-0x41a3))or 0b11111100-a end elseif a>=0xdd then if a<0b11100011 then o,n=d[c],i[0x12]g,p,t,h=d,1,i[0b11010],o s,a,p=c+p,0x2288/a,c+j elseif a<=0xe3 then a,t,s,w,y,g,p=a+-0b111011,i[0x17],1,d,c,n,h else t=1 h=u-t a=e<=t and(k.Xb[0x2bc8]or k:cc(0x1b0c3bfd,0x5aabeff9,0x6453e7e,0x2bc8))or 0xdb05/a end elseif a<=0b10101000 then t(g,s,p,y,w)s,p=q[0b101],0x15 a,g=k.Xb[0x2bc8]or k:ac(0xde5c,0x2bc8),s-p t,p,s=d[g],0x37,q[0b1000]g=s-p else s=not t d[g]=s p,y,g,s=nil,v,nil,_ return g,s,p,y end end end end,function(b)local h,c,d,g,_ h=string _,g=h.char,h.gsub _={[0b11]=0b10,[0b10]=_}_[1]=_ g={[0b11]=0b10,[0b10]=g}g[1]=g c=bit32 h,d=c.rshift,c.band h={[0b11]=0b10,[0b10]=h}h[1]=h d={[0b11]=0b10,[0b10]=d}d[1]=d c=b:r{g,d,h,_}return c end,function(k)return function(_,g,q,d,l,i,e)local a,b,m,o,n,j,c a=k.dc[0x4095]or k:hc(0b1111,0x78,0x4095)repeat if a>=0x87 then m,b=0x26,q[0b110]c,j,m=b-m,0x37,q[0x1e]a,o,b,j=k.Xb[0x7186]or k:ac(0xdeba,0x7186),0b101001,m-j,q[0b1101]m,n,o=j-o,d[b],d[c]j=o<n d[m]=j m=nil else o,j,n=nil,_,e return m,j,o,n end until false end end,function(k)return function(_,r,q,d,l,i,e)local a,b,h,n,m,j,o,c a=k.Xb[0x5e27]or k:cc(0x4fb56477,0x3171040c,0x7ed89e45,0x5e27)while true do if a>0b11 then o,n,m,j=nil,e,nil,_ return m,j,o,n else m,b=0b1101,q[0b110]m,j,c=q[0b11110],0b110011,b-m o,j,b=0x34,q[0b1101],m-j h,m,n=d[b],j-o,d[c]o=n==h a,j=k.Xb[0x2bc2]or k:_c(0,0x968c,0b1000001,0x2bc2),not o d[m]=j end end end end,function(k)return function(_,g,q,d,l,i,e)local a,c,b,m,j,n,o a=k.Xb[0x4b36]or k:_c(0,0x9684,0b10001001,0x4b36)while true do if a>=0b10001001 then b,m=q[0b110],0x26 m,j,c=q[0x1e],0x1c,b-m b,a,o,j=m-j,k.Xb[0x557b]or k:bc(1,3111050959,0x44000191,0x557b),0b100111,q[0b1101]n,m,o=d[b],j-o,d[c]j=o-n d[m]=j m=nil else o,j,n=nil,_,e return m,j,o,n end end end end,function(k)return function(_,g,p,d,l,i,e)local j,b,c,o,m m,b=0x13,p[0b10011]m,c,j=p[0b1101],b-m,0x31 b=m-j d[b]=c j,b,m,o=nil,nil,_,e return b,m,j,o end end,function(k,f)return function(_,r,q,d,l,i,A)local y,x,a,n,c,t,B,m,z,w,g,e,j,h,p,u,s,b a=k.dc[-0x6fcb]or k:fc(0x4ff7deff,3689047218,0x4be244a9,-0x6fcb)while true do if a>0b10010111 then if a<0b11001011 then if a<0b10111100 then if a<=0xa3 then a=s>0 and(k.Xb[-0x1a96]or k:_c(0x21,0x9681,0b10000000,-0x1a96))or 0x77b4/a else a=t>g and a+-0x40 or 0x7f0c/a end elseif a<=0b10111100 then a=s~=s and(k.Xb[-0x72bd]or k:cc(2305018941,0x821ca79,0x487ae9b9,-0x72bd))or(k.dc[-0x3ad8]or k:ec(0b11110101,-0x3ad8))else t=t+s a=s>0 and 0b110001111-a or 0x15b-a end elseif a>0b11110101 then if a>0xf8 then a,p=k.dc[-0x21ef]or k:ec(0xc4,-0x21ef),p(k.i(y))h=h..p else j[0b1001]=B t,n,h,B=A,_,nil,nil return B,n,h,t end elseif a>=0b11011111 then if a>0b11011111 then a=s<=0 and 0x121-a or a+-0x16 else p,w,y,m,a,e=f[1][1][f[1][0b11]],f[0b10][1][f[0b10][0b11]],f[0b11][1][f[0b11][0b11]],1,k.dc[0x290b]or k:ec(0x1c,0x290b),n m=t+m end else a=t>g and(k.Xb[0x2fac]or k:ac(0xde80,0x2fac))or(k.dc[0x73a2]or k:ec(0x97,0x73a2))end elseif a<0b110111 then if a>=0x1c then if a>=0x1f then if a<=0b11111 then a,m=0x62-a,0x100 m=t%m else a=t<g and 0x12bc/a or a+0b10110011 end else w=w(e,m)x,e,m=#b,f[0b10][1][f[0b10][0b11]],b z,a,x=t%x,k.dc[0x7c66]or k:ec(0b1101010,0x7c66),1 z=z+x end elseif a<=0b1001 then c,u,b,a,B=q[0b1101],i[0x19],q[0b1001],k.Xb[-0x15b5]or k:_c(0b100000,0x96ad,0b1100001,-0x15b5),1 j,h,n=_-B,0,{}n[0b1101]=h h=0b10 n[0x18]=h B=n u[j]=B h,n=1,_+c else a=s~=s and 0b10000011-a or 0x132a/a end elseif a>0b1101010 then if a<=0b1101101 then a,t=0b101100101-a,h B=t else a=s<=0 and(k.dc[0x738c]or k:ec(0b110111,0x738c))or 0b10101101-a end elseif a<0b1100001 then if a>0x37 then a,y=0x13f-a,k.h(y(w,e,m))else a=t<g and 0b10100100-a or 0x4ba/a end elseif a>0x61 then a,e=0x89-a,e(m,z)else B=n-h j=u[B]t,n,h=0,j[0b1001],""p,y=#n,1 g,s=p-y,y a=g~=g and(k.dc[-0x5946]or k:ec(0x6d,-0x5946))or a+0x42 end end end end,function(k)return function(_,r,q,d,l,i,e)local t,g,m,b,n,j,o,c,a,h a=k.Xb[0x278e]or k:cc(4228714603,0x19b0ad3,0x561d92,0x278e)while true do if a>0x2b then t,o,g=q[0b1000],n-h,0b110001 h,t=t-g,1 n=h==t d[o]=n n,t,h,g=nil,nil,_,e return n,h,t,g else m,b=0b100111,q[0b1101]m,o,n,c=i[0b11101],q[0b110],0b101001,b-m j=o-n b=m[j]j,m=b[0b11],b[1]a,o=k.Xb[-0x6de2]or k:bc(2889492407,1,0x5380503e,-0x6de2),m[j]d[c]=o n,h=q[0b11110],0b1101 end end end end,function(k)return function(_,g,p,d,l,i,e)local b,m,c,j,o m,b=0b11,p[0b110]j,m,c=0b10,p[0b1101],b-m j,b=d[c],m-j m=#j d[b]=m b,j,o,m=nil,nil,e,_ return b,m,j,o end end,function(k)return function(_,r,q,d,l,i,v)local c,u,n,s,t,g,j,b,h,o,p,a a=k.dc[-0x7d90]or k:fc(4023909364,2411703023,2409081460,-0x7d90)repeat if a>=0b11001001 then if a>0xd3 then g=t[0b11]a=g>=u and(k.dc[0x6bf1]or k:gc(0b10100000,0b10000001,0x6bf1))or 0x1c6-a elseif a>0xc9 then h,t=j(o,n)n=h a=n==nil and(k.Xb[-0x5d94]or k:cc(0x10c87ffe,0x379aa2d8,0x3068b167,-0x5d94))or a+0b100000 else j,o,n=r,nil,nil j,o,n=k.g(j,o,n)h,t=j(o,n)n=h a=n==nil and a+-0b1010001 or(k.Xb[-0x1274]or k:cc(2244244471,0x1123cc57,0x36fdeb56,-0x1274))end elseif a>0b1111000 then s,p=t[1],t[0b11]s,g=nil,s[p]a,r[h]=k.dc[-0x767f]or k:ec(0xd3,-0x767f),s t[0b10]=g s=0b10 t[0b11]=s t[1]=t elseif a<=0b1110000 then j,c,o=q[0b110],q[0b1001],1 u=j-o n,b,a,o=0b101010,d[u],k.Xb[-0x5fdd]or k:cc(0x696761d9,0xe0c62,0x12d27,-0x5fdd),q[0b1101]j=o-n u=d[j]u[c]=b o,j=0b110111,q[0x1e]u=j-o else n,o,h,j=nil,_,v,nil return j,o,n,h end until false end end}):l({"X","Ta","hb","ob","kc","gb","a","Ga","O","Aa","Ib","Gb","Va","lb","Ja","Ra","Ca","ub","z","xb","eb","fc","Tb","ib","Na","n","Pa","pb","ga","Bb","A","Sb","J","ea","qa","za","rb","g","la","Jb","xa","Oa","Fa","ec","M","hc","S","Ka","Yb","yb","m","bb","aa","mb","Hb","Vb","k","Lb","wb","oc","c","Xb","cb","V","Eb","lc","ha","cc","jb","_c","Q","na","I","Ob","w","D","sb","Ua","dc","Qb","Rb","vb","ua","r","P","W","_a","pc","_","ja","qb","o","Fb","Wa","ia","nc","La","L","T","Da","Qa","jc","ma","Ea","ab","C","y","bc","B","p","Y","_b","ac","Wb","gc","d","b","ra","Ha","t","U","ba","q","fb","Xa","Nb","G","nb","s","tb","ic","Ia","oa","kb","da","fa","Ba","db","Mb","Ab","wa","zb","ta","Ya","Ub","Kb","u","ka","Db","K","v","R","Cb","F","Sa","Pb","ca","x","va","mc","N","j","sa","E","H","pa","ya","Ma"},"pc",...)
+if getgenv().c6r6Arsenal and getgenv().c6r6Arsenal.Unload then
+	pcall(getgenv().c6r6Arsenal.Unload)
+end
+-- j'ai deobfusquer mon propre script mdrrr
+if not game:IsLoaded() then
+	game.Loaded:Wait()
+end
+
+print("[c6r6] arsenal v6 loading, PlaceId=" .. tostring(game.PlaceId))
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local UserInputService = game:GetService("UserInputService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Workspace = game:GetService("Workspace")
+game:GetService("TweenService")
+local Lighting = game:GetService("Lighting")
+local TeleportService = game:GetService("TeleportService")
+local HttpService = game:GetService("HttpService")
+local CoreGui = game:GetService("CoreGui")
+local VirtualUser = game:GetService("VirtualUser")
+local LocalPlayer = Players.LocalPlayer
+local CurrentCamera = Workspace.CurrentCamera
+local v1 = (function(arg1)
+	local ok, result = pcall(game.HttpGetAsync, game, arg1)
+
+	if ok and type(result) == "string" then
+		if #result > 0 then
+			return result
+		end
+	end
+
+	for _, v1 in
+		ipairs(
+			{
+				getgenv().syn and getgenv().syn.request,
+				getgenv().fluxus and getgenv().fluxus.request,
+				getgenv().http and getgenv().http.request,
+				getgenv().request
+			}
+		)
+	do
+		if type(v1) == "function" then
+			local ok1, result1 = pcall(v1, {Url = arg1, Method = "GET"})
+			if ok1 and result1 then
+				if result1.Body then
+					if #result1.Body > 0 then
+						return result1.Body
+					end
+				end
+			end
+		end
+	end
+end)("https://sirius.menu/rayfield")
+
+if not v1 then
+	return warn("[c6r6] Rayfield fetch failed.")
+end
+
+local ok, result = pcall(loadstring(v1))
+
+if ok then
+	if result then
+		local Window = result:CreateWindow(
+			{
+				Name = "c6r6 — Arsenal",
+				LoadingTitle = "c6r6",
+				LoadingSubtitle = "Arsenal v6",
+				ConfigurationSaving = {
+					Enabled = true,
+					FolderName = "c6r6_arsenal",
+					FileName = "config"
+				},
+				KeySystem = false
+			}
+		)
+		local tbl = {conns = {}, cleanups = {}, threads = {}, destroyed = false, hooks = {}}
+		getgenv().c6r6Arsenal = tbl
+
+		local tbl1 = {
+			on = false,
+			part = "Head",
+			fov = 120,
+			smooth = 0.15,
+			pred = 0,
+			wall = false,
+			sticky = false,
+			react = 0,
+			mode = "Toggle",
+			key = "E",
+			show = true,
+			fovColor = Color3.fromRGB(255, 80, 80)
+		}
+
+		tbl1.circle = nil
+		tbl1.current = nil
+		tbl1.lastacq = 0
+
+		local tbl2 = {
+			on = false,
+			part = "Head",
+			fov = 150,
+			wall = false,
+			chance = 100,
+			show = true,
+			fovColor = Color3.fromRGB(80, 255, 80)
+		}
+
+		tbl2.circle = nil
+		tbl2.magic = false
+		tbl2.magicCooldown = 0.05
+		tbl2.lastMagic = 0
+
+		local tbl3 = {
+			on = false,
+			fov = 80,
+			delay = 0.08,
+			last = 0,
+			smart = true,
+			show = true,
+			randomDelay = 0,
+			fovColor = Color3.fromRGB(80, 80, 255)
+		}
+
+		tbl3.circle = nil
+
+		local tbl4 = {
+			on = false,
+			head = true,
+			body = false,
+			size = 6,
+			trans = 0.7,
+			visual = true,
+			originals = {}
+		}
+
+		local tbl5 = {
+			on = false,
+			box = true,
+			boxStyle = "Full",
+			name = true,
+			health = true,
+			healthBar = true,
+			dist = true,
+			weapon = true,
+			tracer = false,
+			tracerOrigin = "Bottom",
+			tracerTarget = "Head",
+			headDot = false,
+			skeleton = false,
+			fillBox = false,
+			chams = false,
+			chamsFill = Color3.fromRGB(255, 0, 0),
+			chamsOutline = Color3.fromRGB(255, 0, 0),
+			chamsTransparency = 0.6,
+			chamsMaterial = "AlwaysOnTop",
+			boxColor = Color3.fromRGB(255, 80, 80),
+			tracerColor = Color3.fromRGB(255, 80, 80),
+			nameColor = Color3.fromRGB(255, 255, 255),
+			skeletonColor = Color3.fromRGB(255, 255, 255),
+			filledColor = Color3.fromRGB(255, 0, 0),
+			maxDist = 500,
+			objs = {}
+		}
+
+		local tbl6 = {
+			recoil = false,
+			spread = false,
+			rapid = false,
+			infammo = false,
+			fastreload = false,
+			auto = false,
+			noshake = false,
+			nomuzzle = false
+		}
+
+		local tbl7 = {
+			speed = 16,
+			speedOn = false,
+			jump = 50,
+			jumpOn = false,
+			fly = false,
+			flySpeed = 50,
+			noclip = false,
+			bhop = false,
+			infJump = false
+		}
+
+		tbl7.bv = nil
+		tbl7.bg = nil
+		local tbl8 = {godmode = false, invisible = false, antiAfk = false, antiKick = false}
+
+		local tbl9 = {
+			fullbright = false,
+			noFog = false,
+			fov = 70,
+			fovOn = false,
+			oldFov = 70,
+			oldLighting = {}
+		}
+
+		local tbl10 = {arms = "", melee = "", announcer = "", camo = ""}
+		tbl10.applyRemote = nil
+		tbl10.loadout = nil
+
+		local tbl11 = {
+			crosshair = false,
+			crosshairStyle = "Cross",
+			crosshairColor = Color3.fromRGB(0, 255, 0),
+			crosshairSize = 8,
+			crosshairThickness = 1
+		}
+
+		tbl11.crosshairGui = nil
+		tbl11.watermark = false
+		tbl11.watermarkGui = nil
+		tbl11.fpsLabel = nil
+		tbl11.pingLabel = nil
+		tbl11.lastUpdate = 0
+
+		local tbl12 = {
+			Aim = tbl1,
+			Silent = tbl2,
+			Trigger = tbl3,
+			Hitbox = tbl4,
+			ESP = tbl5,
+			Gun = tbl6,
+			Move = tbl7,
+			Player = tbl8,
+			World = tbl9,
+			Skin = tbl10,
+			Interface = tbl11,
+			Misc = {
+				hitsound = false,
+				hitsoundId = "rbxassetid://4660718646",
+				hitsoundVolume = 1,
+				lastHealth = {},
+				fpsBoost = false,
+				chatSpam = false,
+				chatMessage = "c6r6",
+				chatRate = 2,
+				modCheck = false,
+				redeemCodes = false
+			},
+			Session = {kills = 0, deaths = 0, startTime = os.clock()}
+		}
+
+		local function func(arg1)
+			if tbl.threads[arg1] then
+				pcall(task.cancel, tbl.threads[arg1])
+				tbl.threads[arg1] = nil
+			end
+		end
+
+		local function func1()
+			local Character = LocalPlayer.Character
+
+			if not Character then
+				return nil
+			end
+
+			local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+
+			if Humanoid then
+				if not (Humanoid.Health <= 0) then
+					return Character, Humanoid
+				end
+			end
+
+			return nil
+		end
+
+		local function func2()
+			local tbl = {}
+
+			for _, player in ipairs(Players:GetPlayers()) do
+				if player ~= LocalPlayer then
+					local Character = player.Character
+					if Character then
+						local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+						local HumanoidRootPart = Character:FindFirstChild("HumanoidRootPart")
+
+						if Humanoid and Humanoid.Health > 0 then
+							if HumanoidRootPart then
+								table.insert(
+									tbl,
+									{
+										plr = player,
+										char = Character,
+										hum = Humanoid,
+										hrp = HumanoidRootPart,
+										head = Character:FindFirstChild("Head")
+									}
+								)
+							end
+						end
+					end
+				end
+			end
+
+			return tbl
+		end
+
+		local function func3(arg1)
+			local raycastParams = RaycastParams.new()
+			raycastParams.FilterType = Enum.RaycastFilterType.Exclude
+			raycastParams.FilterDescendantsInstances = {LocalPlayer.Character}
+			local v1 = Workspace:Raycast(
+				CurrentCamera.CFrame.Position,
+				arg1.Position - CurrentCamera.CFrame.Position,
+				raycastParams
+			)
+			return not v1 or v1.Instance:IsDescendantOf(arg1.Parent)
+		end
+
+		local function func4(arg1, arg2, arg3)
+			local v1 = func2()
+
+			if #v1 == 0 then
+				return nil
+			end
+
+			local MouseLocation = UserInputService:GetMouseLocation()
+			local v6
+
+			for _, v2 in ipairs(v1) do
+				local head, v3, v4, v5, vector2, Magnitude
+
+				if arg2 == "Head" then
+					head = v2.head
+					if head then
+						v3, v4 = CurrentCamera:WorldToViewportPoint(head.Position)
+						v5 = v3
+
+						if v4 then
+							if not (v5.Z <= 0) then
+								vector2 = Vector2.new(v5.X, v5.Y)
+
+								if vector2 then
+									Magnitude = (vector2 - MouseLocation).Magnitude
+									if Magnitude < arg1 then
+										if arg3 then
+											if not func3(head) then
+												continue
+											end
+										end
+
+										v6 = v2
+										arg1 = Magnitude
+									end
+								end
+
+								continue
+							end
+						end
+
+						vector2 = nil
+
+						if vector2 then
+							Magnitude = (vector2 - MouseLocation).Magnitude
+							if Magnitude < arg1 then
+								if arg3 then
+									if not func3(head) then
+										continue
+									end
+								end
+
+								v6 = v2
+								arg1 = Magnitude
+							end
+						end
+
+						continue
+					end
+				end
+
+				head = v2.hrp
+
+				if head then
+					v3, v4 = CurrentCamera:WorldToViewportPoint(head.Position)
+					v5 = v3
+
+					if v4 then
+						if not (v5.Z <= 0) then
+							vector2 = Vector2.new(v5.X, v5.Y)
+
+							if vector2 then
+								Magnitude = (vector2 - MouseLocation).Magnitude
+								if Magnitude < arg1 then
+									if arg3 then
+										if not func3(head) then
+											continue
+										end
+									end
+
+									v6 = v2
+									arg1 = Magnitude
+								end
+							end
+
+							continue
+						end
+					end
+
+					vector2 = nil
+
+					if vector2 then
+						Magnitude = (vector2 - MouseLocation).Magnitude
+						if Magnitude < arg1 then
+							if arg3 then
+								if not func3(head) then
+									continue
+								end
+							end
+
+							v6 = v2
+							arg1 = Magnitude
+						end
+					end
+				end
+			end
+
+			return v6
+		end
+
+		local function func5()
+			if tbl.hooks.silent then
+				return
+			end
+
+			local v1 = getrawmetatable(game)
+			local __namecall = v1.__namecall
+			setreadonly(v1, false)
+			tbl.hooks.silentOld = __namecall
+			v1.__namecall = newcclosure(function(arg1, ...)
+				local v1 = getnamecallmethod()
+
+				if v1 ~= "FindPartOnRayWithIgnoreList" then
+					if v1 ~= "FindPartOnRay" then
+						return __namecall(arg1, ...)
+					end
+				end
+
+				if tbl12.Silent.on then
+					if math.random(1, 100) > tbl12.Silent.chance then
+						return __namecall(arg1, ...)
+					end
+
+					local v2 = func4(tbl12.Silent.fov, tbl12.Silent.part, tbl12.Silent.wall)
+
+					if v2 then
+						local head, v3, Origin
+
+						if tbl12.Silent.part == "Head" then
+							head = v2.head
+							if head then
+								v3 = table.pack(...)
+
+								if v3[1] then
+									if typeof(v3[1]) == "Ray" then
+										Origin = v3[1].Origin
+										v3[1] = Ray.new(Origin, head.Position - Origin)
+									end
+								end
+
+								return __namecall(arg1, table.unpack(v3, 1, v3.n))
+							end
+						end
+
+						head = v2.hrp
+
+						if head then
+							v3 = table.pack(...)
+
+							if v3[1] then
+								if typeof(v3[1]) == "Ray" then
+									Origin = v3[1].Origin
+									v3[1] = Ray.new(Origin, head.Position - Origin)
+								end
+							end
+
+							return __namecall(arg1, table.unpack(v3, 1, v3.n))
+						end
+					end
+				end
+
+				return __namecall(arg1, ...)
+			end)
+			setreadonly(v1, true)
+			tbl.hooks.silent = true
+		end
+
+		local function func6()
+			if not tbl.hooks.silent then
+				return
+			end
+
+			local v1 = getrawmetatable(game)
+			setreadonly(v1, false)
+			v1.__namecall = tbl.hooks.silentOld
+			setreadonly(v1, true)
+			tbl.hooks.silent = nil
+			tbl.hooks.silentOld = nil
+		end
+
+		local function func7()
+			if tbl.hooks.magic then
+				return
+			end
+
+			local v1 = getrawmetatable(game)
+			local __namecall = v1.__namecall
+			setreadonly(v1, false)
+			tbl.hooks.magicOld = __namecall
+			v1.__namecall = newcclosure(function(arg1, ...)
+				if getnamecallmethod() == "FireServer" and tbl12.Silent.magic then
+					local v1 = os.clock()
+					if v1 - tbl12.Silent.lastMagic >= tbl12.Silent.magicCooldown then
+						tbl12.Silent.lastMagic = v1
+						local v2 = func4(tbl12.Silent.fov * 2, "Head", false)
+
+						if v2 and v2.head then
+							local v3 = table.pack(...)
+							local num = 1
+							local num1 = tonumber(v3.n)
+
+							if 1 <= num1 then
+								repeat
+									local v4 = v3[num]
+
+									if typeof(v4) == "Vector3" then
+										v3[num] = v2.head.Position
+									elseif typeof(v4) == "CFrame" then
+										v3[num] = CFrame.lookAt(v4.Position, v2.head.Position)
+									end
+
+									num = num + 1
+								until not (num <= num1)
+							end
+
+							return __namecall(arg1, table.unpack(v3, 1, v3.n))
+						end
+					end
+				end
+				return __namecall(arg1, ...)
+			end)
+			setreadonly(v1, true)
+			tbl.hooks.magic = true
+		end
+
+		local function func8()
+			if not tbl.hooks.magic then
+				return
+			end
+
+			local v1 = getrawmetatable(game)
+			setreadonly(v1, false)
+			v1.__namecall = tbl.hooks.magicOld
+			setreadonly(v1, true)
+			tbl.hooks.magic = nil
+			tbl.hooks.magicOld = nil
+		end
+
+		local function func9()
+			if tbl.hooks.antiKick then
+				return
+			end
+
+			local v1 = getrawmetatable(game)
+			local __namecall = v1.__namecall
+			setreadonly(v1, false)
+			tbl.hooks.antiKickOld = __namecall
+			v1.__namecall = newcclosure(function(arg1, ...)
+				if getnamecallmethod() == "Kick" then
+					if tbl12.Player.antiKick then
+						return nil
+					end
+				end
+				return __namecall(arg1, ...)
+			end)
+			setreadonly(v1, true)
+			tbl.hooks.antiKick = true
+		end
+
+		local function func10()
+			if not tbl.hooks.antiKick then
+				return
+			end
+
+			local v1 = getrawmetatable(game)
+			setreadonly(v1, false)
+			v1.__namecall = tbl.hooks.antiKickOld
+			setreadonly(v1, true)
+			tbl.hooks.antiKick = nil
+			tbl.hooks.antiKickOld = nil
+		end
+
+		local function func11()
+			while tbl12.Aim.on do
+				local v1 = os.clock()
+
+				if v1 - tbl12.Aim.lastacq >= tbl12.Aim.react then
+					local current, head, lookAt, Position, hum, pred, Position1,
+						AssemblyLinearVelocity, v2, currentCamera
+
+					if tbl12.Aim.sticky then
+						if tbl12.Aim.current then
+							if not (tbl12.Aim.current.hum.Health <= 0) then
+								current = tbl12.Aim.current
+
+								if current and current.hum.Health > 0 then
+									if tbl12.Aim.part == "Head" then
+										head = current.head
+										if head then
+											lookAt = CFrame.lookAt
+											Position = CurrentCamera.CFrame.Position
+											hum = current.hum
+											pred = tbl12.Aim.pred
+
+											if pred <= 0 then
+												Position1 = head.Position
+											else
+												if hum.RootPart then
+													AssemblyLinearVelocity = hum.RootPart.AssemblyLinearVelocity
+													if AssemblyLinearVelocity then
+														Position1 = head.Position + AssemblyLinearVelocity * pred
+														v2 = lookAt(Position, Position1)
+														currentCamera = CurrentCamera
+														currentCamera.CFrame = currentCamera.CFrame:Lerp(
+															v2,
+															tbl12.Aim.smooth
+														)
+														RunService.RenderStepped:Wait()
+														continue
+													end
+												end
+
+												AssemblyLinearVelocity = Vector3.zero
+												Position1 = head.Position + AssemblyLinearVelocity * pred
+											end
+
+											v2 = lookAt(Position, Position1)
+											currentCamera = CurrentCamera
+											currentCamera.CFrame = currentCamera.CFrame:Lerp(
+												v2,
+												tbl12.Aim.smooth
+											)
+											RunService.RenderStepped:Wait()
+											continue
+										end
+									end
+
+									head = current.hrp
+
+									if head then
+										lookAt = CFrame.lookAt
+										Position = CurrentCamera.CFrame.Position
+										hum = current.hum
+										pred = tbl12.Aim.pred
+
+										if pred <= 0 then
+											Position1 = head.Position
+										else
+											if hum.RootPart then
+												AssemblyLinearVelocity = hum.RootPart.AssemblyLinearVelocity
+												if AssemblyLinearVelocity then
+													Position1 = head.Position + AssemblyLinearVelocity * pred
+													v2 = lookAt(Position, Position1)
+													currentCamera = CurrentCamera
+													currentCamera.CFrame = currentCamera.CFrame:Lerp(
+														v2,
+														tbl12.Aim.smooth
+													)
+													RunService.RenderStepped:Wait()
+													continue
+												end
+											end
+
+											AssemblyLinearVelocity = Vector3.zero
+											Position1 = head.Position + AssemblyLinearVelocity * pred
+										end
+
+										v2 = lookAt(Position, Position1)
+										currentCamera = CurrentCamera
+										currentCamera.CFrame = currentCamera.CFrame:Lerp(
+											v2,
+											tbl12.Aim.smooth
+										)
+									end
+								end
+
+								RunService.RenderStepped:Wait()
+								continue
+							end
+						end
+					end
+
+					tbl12.Aim.current = func4(tbl12.Aim.fov, tbl12.Aim.part, tbl12.Aim.wall)
+					tbl12.Aim.lastacq = v1
+					current = tbl12.Aim.current
+
+					if current and current.hum.Health > 0 then
+						if tbl12.Aim.part == "Head" then
+							head = current.head
+							if head then
+								lookAt = CFrame.lookAt
+								Position = CurrentCamera.CFrame.Position
+								hum = current.hum
+								pred = tbl12.Aim.pred
+
+								if pred <= 0 then
+									Position1 = head.Position
+								else
+									if hum.RootPart then
+										AssemblyLinearVelocity = hum.RootPart.AssemblyLinearVelocity
+										if AssemblyLinearVelocity then
+											Position1 = head.Position + AssemblyLinearVelocity * pred
+											v2 = lookAt(Position, Position1)
+											currentCamera = CurrentCamera
+											currentCamera.CFrame = currentCamera.CFrame:Lerp(
+												v2,
+												tbl12.Aim.smooth
+											)
+											RunService.RenderStepped:Wait()
+											continue
+										end
+									end
+
+									AssemblyLinearVelocity = Vector3.zero
+									Position1 = head.Position + AssemblyLinearVelocity * pred
+								end
+
+								v2 = lookAt(Position, Position1)
+								currentCamera = CurrentCamera
+								currentCamera.CFrame = currentCamera.CFrame:Lerp(
+									v2,
+									tbl12.Aim.smooth
+								)
+								RunService.RenderStepped:Wait()
+								continue
+							end
+						end
+
+						head = current.hrp
+
+						if head then
+							lookAt = CFrame.lookAt
+							Position = CurrentCamera.CFrame.Position
+							hum = current.hum
+							pred = tbl12.Aim.pred
+
+							if pred <= 0 then
+								Position1 = head.Position
+							else
+								if hum.RootPart then
+									AssemblyLinearVelocity = hum.RootPart.AssemblyLinearVelocity
+									if AssemblyLinearVelocity then
+										Position1 = head.Position + AssemblyLinearVelocity * pred
+										v2 = lookAt(Position, Position1)
+										currentCamera = CurrentCamera
+										currentCamera.CFrame = currentCamera.CFrame:Lerp(
+											v2,
+											tbl12.Aim.smooth
+										)
+										RunService.RenderStepped:Wait()
+										continue
+									end
+								end
+
+								AssemblyLinearVelocity = Vector3.zero
+								Position1 = head.Position + AssemblyLinearVelocity * pred
+							end
+
+							v2 = lookAt(Position, Position1)
+							currentCamera = CurrentCamera
+							currentCamera.CFrame = currentCamera.CFrame:Lerp(v2, tbl12.Aim.smooth)
+						end
+					end
+				end
+
+				RunService.RenderStepped:Wait()
+			end
+		end
+
+		local function func12()
+			while tbl12.Trigger.on do
+				local v1 = os.clock()
+				local delay = tbl12.Trigger.delay
+				local v2, v3, MouseLocation, raycastParams, v4, v5, Model, Humanoid,
+					PlayerFromCharacter, flag, State, Character, v12, v6, v7, v8, v9, v10, v11
+
+				if tbl12.Trigger.randomDelay > 0 then
+					v2 = math.random() * tbl12.Trigger.randomDelay
+					if v2 then
+						v3 = delay + v2
+
+						if v1 - tbl12.Trigger.last >= v3 then
+							MouseLocation = UserInputService:GetMouseLocation()
+							raycastParams = RaycastParams.new()
+							raycastParams.FilterType = Enum.RaycastFilterType.Exclude
+							raycastParams.FilterDescendantsInstances = {LocalPlayer.Character}
+							v4 = CurrentCamera:ViewportPointToRay(MouseLocation.X, MouseLocation.Y)
+							v5 = Workspace:Raycast(v4.Origin, v4.Direction * 2000, raycastParams)
+
+							if v5 then
+								Model = v5.Instance:FindFirstAncestorOfClass("Model")
+								if Model then
+									Humanoid = Model:FindFirstChildOfClass("Humanoid")
+									PlayerFromCharacter = Players:GetPlayerFromCharacter(Model)
+
+									if Humanoid and Humanoid.Health > 0 then
+										if PlayerFromCharacter then
+											if PlayerFromCharacter ~= LocalPlayer then
+												flag = true
+
+												if tbl12.Trigger.smart then
+													State = Humanoid:GetState()
+
+													if State ~= Enum.HumanoidStateType.Dead then
+														if State ~= Enum.HumanoidStateType.FallingDown then
+															if flag then
+																Character = LocalPlayer.Character
+
+																if Character then
+																	v6, v7, v8 = ipairs(Character:GetChildren())
+																	v9 = v6
+																	v10 = v7
+																	v11 = v8
+																	v12 = nil
+
+																	for _, v13 in v9, v10, v11 do
+																		if v13:IsA("Tool") then
+																			v12 = v13
+																			break
+																		end
+																	end
+																else
+																	v12 = nil
+																end
+
+																if v12 then
+																	tbl12.Trigger.last = v1
+																	pcall(function()
+																		v12:Activate()
+																	end)
+																end
+															end
+
+															RunService.RenderStepped:Wait()
+															continue
+														end
+													end
+
+													flag = false
+												end
+
+												if flag then
+													Character = LocalPlayer.Character
+
+													if Character then
+														v6, v7, v8 = ipairs(Character:GetChildren())
+														v9 = v6
+														v10 = v7
+														v11 = v8
+														v12 = nil
+
+														for _, v14 in v9, v10, v11 do
+															if v14:IsA("Tool") then
+																v12 = v14
+																break
+															end
+														end
+													else
+														v12 = nil
+													end
+
+													if v12 then
+														tbl12.Trigger.last = v1
+														pcall(function()
+															v12:Activate()
+														end)
+													end
+												end
+											end
+										end
+									end
+								end
+							end
+						end
+
+						RunService.RenderStepped:Wait()
+						continue
+					end
+				end
+
+				v2 = 0
+				v3 = delay + v2
+
+				if v1 - tbl12.Trigger.last >= v3 then
+					MouseLocation = UserInputService:GetMouseLocation()
+					raycastParams = RaycastParams.new()
+					raycastParams.FilterType = Enum.RaycastFilterType.Exclude
+					raycastParams.FilterDescendantsInstances = {LocalPlayer.Character}
+					v4 = CurrentCamera:ViewportPointToRay(MouseLocation.X, MouseLocation.Y)
+					v5 = Workspace:Raycast(v4.Origin, v4.Direction * 2000, raycastParams)
+
+					if v5 then
+						Model = v5.Instance:FindFirstAncestorOfClass("Model")
+						if Model then
+							Humanoid = Model:FindFirstChildOfClass("Humanoid")
+							PlayerFromCharacter = Players:GetPlayerFromCharacter(Model)
+
+							if Humanoid and Humanoid.Health > 0 then
+								if PlayerFromCharacter then
+									if PlayerFromCharacter ~= LocalPlayer then
+										flag = true
+
+										if tbl12.Trigger.smart then
+											State = Humanoid:GetState()
+
+											if State ~= Enum.HumanoidStateType.Dead then
+												if State ~= Enum.HumanoidStateType.FallingDown then
+													if flag then
+														Character = LocalPlayer.Character
+
+														if Character then
+															v6, v7, v8 = ipairs(Character:GetChildren())
+															v9 = v6
+															v10 = v7
+															v11 = v8
+															v12 = nil
+
+															for _, v15 in v9, v10, v11 do
+																if v15:IsA("Tool") then
+																	v12 = v15
+																	break
+																end
+															end
+														else
+															v12 = nil
+														end
+
+														if v12 then
+															tbl12.Trigger.last = v1
+															pcall(function()
+																v12:Activate()
+															end)
+														end
+													end
+
+													RunService.RenderStepped:Wait()
+													continue
+												end
+											end
+
+											flag = false
+										end
+
+										if flag then
+											Character = LocalPlayer.Character
+
+											if Character then
+												v6, v7, v8 = ipairs(Character:GetChildren())
+												v9 = v6
+												v10 = v7
+												v11 = v8
+												v12 = nil
+
+												for _, v16 in v9, v10, v11 do
+													if v16:IsA("Tool") then
+														v12 = v16
+														break
+													end
+												end
+											else
+												v12 = nil
+											end
+
+											if v12 then
+												tbl12.Trigger.last = v1
+												pcall(function()
+													v12:Activate()
+												end)
+											end
+										end
+									end
+								end
+							end
+						end
+					end
+				end
+
+				RunService.RenderStepped:Wait()
+			end
+		end
+
+		local function func13()
+			for _, v1 in ipairs((func2())) do
+				local tbl = {}
+
+				if tbl12.Hitbox.head then
+					if v1.head then
+						table.insert(tbl, v1.head)
+					end
+				end
+
+				if tbl12.Hitbox.body then
+					table.insert(tbl, v1.hrp)
+				end
+
+				for _, v2 in ipairs(tbl) do
+					if not tbl12.Hitbox.originals[v2] then
+						tbl12.Hitbox.originals[v2] = {
+							size = v2.Size,
+							trans = v2.Transparency,
+							collide = v2.CanCollide
+						}
+					end
+
+					v2.Size = Vector3.new(tbl12.Hitbox.size, tbl12.Hitbox.size, tbl12.Hitbox.size)
+
+					if tbl12.Hitbox.visual then
+						v2.Transparency = tbl12.Hitbox.trans
+					end
+
+					v2.CanCollide = false
+					v2.Massless = true
+				end
+			end
+		end
+
+		local function func14()
+			for k, original in pairs(tbl12.Hitbox.originals) do
+				if k then
+					if k.Parent then
+						pcall(function()
+							k.Size = original.size
+							k.Transparency = original.trans
+							k.CanCollide = original.collide
+							k.Massless = false
+						end)
+					end
+				end
+			end
+			tbl12.Hitbox.originals = {}
+		end
+
+		tbl.cleanups[#tbl.cleanups + 1] = func14
+
+		local function func15()
+			while not tbl.destroyed do
+				local Character = LocalPlayer.Character
+
+				if Character then
+					for _, child in ipairs(Character:GetChildren()) do
+						if child:IsA("Tool") then
+							if tbl12.Gun.spread then
+								pcall(function()
+									child.Spread = 0
+								end)
+							end
+
+							if tbl12.Gun.recoil then
+								pcall(function()
+									child.Recoil = 0
+								end)
+							end
+
+							if tbl12.Gun.noshake then
+								pcall(function()
+									child.ScreenShake = 0
+								end)
+							end
+
+							if tbl12.Gun.nomuzzle then
+								local ParticleEmitter = child:FindFirstChildOfClass(
+									"ParticleEmitter"
+								)
+								if ParticleEmitter then
+									pcall(function()
+										ParticleEmitter.Enabled = false
+									end)
+								end
+							end
+
+							if tbl12.Gun.fastreload then
+								local ReloadTime = child:FindFirstChild("ReloadTime")
+								if ReloadTime then
+									if ReloadTime:IsA("NumberValue") then
+										pcall(function()
+											ReloadTime.Value = 0.1
+										end)
+									end
+								end
+							end
+
+							if tbl12.Gun.infammo then
+								local Ammo = child:FindFirstChild("Ammo")
+
+								if Ammo then
+									if Ammo:IsA("NumberValue") then
+										pcall(function()
+											Ammo.Value = 999
+										end)
+									end
+								end
+
+								local MaxAmmo = child:FindFirstChild("MaxAmmo")
+
+								if MaxAmmo then
+									if MaxAmmo:IsA("NumberValue") then
+										pcall(function()
+											MaxAmmo.Value = 999
+										end)
+									end
+								end
+							end
+						end
+					end
+				end
+
+				task.wait(0.15)
+			end
+		end
+
+		local function func16()
+			while tbl12.Gun.rapid do
+				local Character = LocalPlayer.Character
+				local v4
+
+				if Character then
+					local v1, v2, v3 = ipairs(Character:GetChildren())
+					v4 = nil
+
+					for _, v5 in v1, v2, v3 do
+						if v5:IsA("Tool") then
+							v4 = v5
+							break
+						end
+					end
+				else
+					v4 = nil
+				end
+
+				if v4 then
+					pcall(function()
+						v4:Activate()
+					end)
+				end
+
+				task.wait(0.05)
+			end
+		end
+
+		local function func17()
+			while tbl12.Gun.auto do
+				if UserInputService:IsMouseButtonPressed(Enum.UserInputType.MouseButton1) then
+					local Character = LocalPlayer.Character
+					local v4
+
+					if Character then
+						local v1, v2, v3 = ipairs(Character:GetChildren())
+						v4 = nil
+
+						for _, v5 in v1, v2, v3 do
+							if v5:IsA("Tool") then
+								v4 = v5
+								break
+							end
+						end
+					else
+						v4 = nil
+					end
+
+					if v4 then
+						pcall(function()
+							v4:Activate()
+						end)
+					end
+				end
+				task.wait(0.05)
+			end
+		end
+
+		local function func18()
+			local v1, v2 = func1()
+
+			if not v1 or not v2 then
+				return
+			end
+
+			local HumanoidRootPart = v1:FindFirstChild("HumanoidRootPart")
+
+			if not HumanoidRootPart then
+				return
+			end
+
+			v2.PlatformStand = true
+			tbl12.Move.bv = Instance.new("BodyVelocity", HumanoidRootPart)
+			tbl12.Move.bv.MaxForce = Vector3.new(100000, 100000, 100000)
+			tbl12.Move.bv.Velocity = Vector3.zero
+			tbl12.Move.bg = Instance.new("BodyGyro", HumanoidRootPart)
+			tbl12.Move.bg.MaxTorque = Vector3.new(100000, 100000, 100000)
+			tbl12.Move.bg.P = 10000
+
+			local function func()
+				while tbl12.Move.fly do
+					local Character = LocalPlayer.Character
+					local character, humanoid, zero
+
+					if Character then
+						local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+
+						if Humanoid then
+							if not (Humanoid.Health <= 0) then
+								character = Character
+								humanoid = Humanoid
+
+								if character then
+									if humanoid then
+										if tbl12.Move.bv then
+											if tbl12.Move.bg then
+												zero = Vector3.zero
+
+												if UserInputService:IsKeyDown(Enum.KeyCode.W) then
+													zero = zero + CurrentCamera.CFrame.LookVector
+												end
+
+												if UserInputService:IsKeyDown(Enum.KeyCode.S) then
+													zero = zero - CurrentCamera.CFrame.LookVector
+												end
+
+												if UserInputService:IsKeyDown(Enum.KeyCode.A) then
+													zero = zero - CurrentCamera.CFrame.RightVector
+												end
+
+												if UserInputService:IsKeyDown(Enum.KeyCode.D) then
+													zero = zero + CurrentCamera.CFrame.RightVector
+												end
+
+												if UserInputService:IsKeyDown(Enum.KeyCode.Space) then
+													zero = zero + Vector3.yAxis
+												end
+
+												if UserInputService:IsKeyDown(Enum.KeyCode.LeftControl) then
+													zero = zero - Vector3.yAxis
+												end
+
+												if zero.Magnitude > 0 then
+													zero = zero.Unit
+												end
+
+												tbl12.Move.bv.Velocity = zero * tbl12.Move.flySpeed
+												tbl12.Move.bg.CFrame = CurrentCamera.CFrame
+												RunService.Heartbeat:Wait()
+												continue
+											end
+										end
+									end
+								end
+
+								break
+							end
+						end
+
+						character = nil
+						humanoid = nil
+					else
+						character = nil
+						humanoid = nil
+					end
+
+					if character then
+						if humanoid then
+							if tbl12.Move.bv then
+								if tbl12.Move.bg then
+									zero = Vector3.zero
+
+									if UserInputService:IsKeyDown(Enum.KeyCode.W) then
+										zero = zero + CurrentCamera.CFrame.LookVector
+									end
+
+									if UserInputService:IsKeyDown(Enum.KeyCode.S) then
+										zero = zero - CurrentCamera.CFrame.LookVector
+									end
+
+									if UserInputService:IsKeyDown(Enum.KeyCode.A) then
+										zero = zero - CurrentCamera.CFrame.RightVector
+									end
+
+									if UserInputService:IsKeyDown(Enum.KeyCode.D) then
+										zero = zero + CurrentCamera.CFrame.RightVector
+									end
+
+									if UserInputService:IsKeyDown(Enum.KeyCode.Space) then
+										zero = zero + Vector3.yAxis
+									end
+
+									if UserInputService:IsKeyDown(Enum.KeyCode.LeftControl) then
+										zero = zero - Vector3.yAxis
+									end
+
+									if zero.Magnitude > 0 then
+										zero = zero.Unit
+									end
+
+									tbl12.Move.bv.Velocity = zero * tbl12.Move.flySpeed
+									tbl12.Move.bg.CFrame = CurrentCamera.CFrame
+									RunService.Heartbeat:Wait()
+									continue
+								end
+							end
+						end
+					end
+
+					break
+				end
+			end
+
+			if not tbl.threads.fly then
+				tbl.threads.fly = task.spawn(func)
+			end
+		end
+
+		local function func19()
+			if tbl12.Move.bv then
+				tbl12.Move.bv:Destroy()
+				tbl12.Move.bv = nil
+			end
+
+			if tbl12.Move.bg then
+				tbl12.Move.bg:Destroy()
+				tbl12.Move.bg = nil
+			end
+
+			local _, v1 = func1()
+
+			if v1 then
+				v1.PlatformStand = false
+			end
+
+			func("fly")
+		end
+
+		tbl.cleanups[#tbl.cleanups + 1] = func19
+
+		local function func20()
+			while tbl12.Move.noclip do
+				local Character = LocalPlayer.Character
+
+				if Character then
+					for _, descendant in ipairs(Character:GetDescendants()) do
+						if descendant:IsA("BasePart") then
+							if descendant.CanCollide then
+								descendant.CanCollide = false
+							end
+						end
+					end
+				end
+
+				task.wait(0.1)
+			end
+
+			local Character1 = LocalPlayer.Character
+
+			if Character1 then
+				for _, descendant1 in ipairs(Character1:GetDescendants()) do
+					if descendant1:IsA("BasePart") then
+						descendant1.CanCollide = true
+					end
+				end
+			end
+		end
+
+		local function func21()
+			while tbl12.Move.bhop do
+				local Character = LocalPlayer.Character
+				local humanoid
+
+				if Character then
+					local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+
+					if Humanoid then
+						if not (Humanoid.Health <= 0) then
+							humanoid = Humanoid
+
+							if humanoid then
+								if humanoid:GetState() == Enum.HumanoidStateType.Landed then
+									pcall(function()
+										humanoid:ChangeState(Enum.HumanoidStateType.Jumping)
+									end)
+								end
+							end
+
+							RunService.RenderStepped:Wait()
+							continue
+						end
+					end
+
+					humanoid = nil
+				else
+					humanoid = nil
+				end
+
+				if humanoid then
+					if humanoid:GetState() == Enum.HumanoidStateType.Landed then
+						pcall(function()
+							humanoid:ChangeState(Enum.HumanoidStateType.Jumping)
+						end)
+					end
+				end
+
+				RunService.RenderStepped:Wait()
+			end
+		end
+
+		local function func22()
+			while tbl12.Move.infJump do
+				if UserInputService:IsKeyDown(Enum.KeyCode.Space) then
+					local Character = LocalPlayer.Character
+					local humanoid
+
+					if Character then
+						local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+
+						if Humanoid then
+							if not (Humanoid.Health <= 0) then
+								humanoid = Humanoid
+
+								if humanoid then
+									humanoid:ChangeState(Enum.HumanoidStateType.Jumping)
+								end
+
+								RunService.RenderStepped:Wait()
+								continue
+							end
+						end
+
+						humanoid = nil
+					else
+						humanoid = nil
+					end
+
+					if humanoid then
+						humanoid:ChangeState(Enum.HumanoidStateType.Jumping)
+					end
+				end
+				RunService.RenderStepped:Wait()
+			end
+		end
+
+		local function func23()
+			while tbl12.Move.speedOn do
+				local Character = LocalPlayer.Character
+				local humanoid
+
+				if Character then
+					local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+
+					if Humanoid then
+						if not (Humanoid.Health <= 0) then
+							humanoid = Humanoid
+
+							if humanoid then
+								humanoid.WalkSpeed = tbl12.Move.speed
+							end
+
+							task.wait(0.1)
+							continue
+						end
+					end
+
+					humanoid = nil
+				else
+					humanoid = nil
+				end
+
+				if humanoid then
+					humanoid.WalkSpeed = tbl12.Move.speed
+				end
+
+				task.wait(0.1)
+			end
+		end
+
+		local function func24()
+			while tbl12.Move.jumpOn do
+				local Character = LocalPlayer.Character
+				local humanoid
+
+				if Character then
+					local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+
+					if Humanoid then
+						if not (Humanoid.Health <= 0) then
+							humanoid = Humanoid
+
+							if humanoid then
+								humanoid.JumpPower = tbl12.Move.jump
+							end
+
+							task.wait(0.1)
+							continue
+						end
+					end
+
+					humanoid = nil
+				else
+					humanoid = nil
+				end
+
+				if humanoid then
+					humanoid.JumpPower = tbl12.Move.jump
+				end
+
+				task.wait(0.1)
+			end
+		end
+
+		local function func25()
+			if tbl12.World.fullbright then
+				tbl12.World.oldLighting.Ambient = Lighting.Ambient
+				tbl12.World.oldLighting.OutdoorAmbient = Lighting.OutdoorAmbient
+				tbl12.World.oldLighting.Brightness = Lighting.Brightness
+				tbl12.World.oldLighting.ClockTime = Lighting.ClockTime
+				tbl12.World.oldLighting.FogEnd = Lighting.FogEnd
+				Lighting.Ambient = Color3.new(1, 1, 1)
+				Lighting.OutdoorAmbient = Color3.new(1, 1, 1)
+				Lighting.Brightness = 3
+				Lighting.ClockTime = 14
+				Lighting.FogEnd = 1000000
+			else
+				for k, v1 in pairs(tbl12.World.oldLighting) do
+					pcall(function()
+						Lighting[k] = v1
+					end)
+				end
+				tbl12.World.oldLighting = {}
+			end
+
+			if tbl12.World.noFog then
+				Lighting.FogEnd = 1000000
+			end
+
+			if tbl12.World.fovOn then
+				tbl12.World.oldFov = CurrentCamera.FieldOfView
+				CurrentCamera.FieldOfView = tbl12.World.fov
+			else
+				CurrentCamera.FieldOfView = tbl12.World.oldFov or 70
+			end
+		end
+
+		tbl.cleanups[#tbl.cleanups + 1] = function()
+			tbl12.World.fullbright = false
+			tbl12.World.fovOn = false
+			func25()
+		end
+
+		local function func26()
+			while tbl12.Player.godmode do
+				local Character = LocalPlayer.Character
+				local humanoid
+
+				if Character then
+					local Humanoid = Character:FindFirstChildOfClass("Humanoid")
+
+					if Humanoid then
+						if not (Humanoid.Health <= 0) then
+							humanoid = Humanoid
+
+							if humanoid then
+								pcall(function()
+									humanoid.MaxHealth = math.huge
+									humanoid.Health = math.huge
+								end)
+							end
+
+							task.wait(0.5)
+							continue
+						end
+					end
+
+					humanoid = nil
+				else
+					humanoid = nil
+				end
+
+				if humanoid then
+					pcall(function()
+						humanoid.MaxHealth = math.huge
+						humanoid.Health = math.huge
+					end)
+				end
+
+				task.wait(0.5)
+			end
+		end
+
+		local function func27()
+			while tbl12.Player.invisible do
+				local Character = LocalPlayer.Character
+
+				if Character then
+					for _, descendant in ipairs(Character:GetDescendants()) do
+						if descendant:IsA("BasePart") then
+							if descendant.Name ~= "HumanoidRootPart" then
+								descendant.LocalTransparencyModifier = 1
+							end
+						end
+					end
+				end
+
+				task.wait(0.1)
+			end
+
+			local Character1 = LocalPlayer.Character
+
+			if Character1 then
+				for _, descendant1 in ipairs(Character1:GetDescendants()) do
+					if descendant1:IsA("BasePart") then
+						descendant1.LocalTransparencyModifier = 0
+					end
+				end
+			end
+		end
+
+		local function func28()
+			while tbl12.Player.antiAfk do
+				local virtualUser = Instance.new("VirtualUser")
+				virtualUser.Parent = VirtualUser
+				pcall(function()
+					virtualUser:CaptureController()
+					virtualUser:ClickButton2(Vector2.zero)
+				end)
+				task.wait(60)
+			end
+		end
+
+		local function func29()
+			if tbl12.Interface.crosshairGui then
+				tbl12.Interface.crosshairGui:Destroy()
+				tbl12.Interface.crosshairGui = nil
+			end
+
+			if not tbl12.Interface.crosshair then
+				return
+			end
+
+			local c6r6_crosshair = Instance.new("ScreenGui")
+			c6r6_crosshair.Name = "c6r6_crosshair"
+			c6r6_crosshair.IgnoreGuiInset = true
+			c6r6_crosshair.ResetOnSpawn = false
+			c6r6_crosshair.Parent = CoreGui
+
+			local function func(arg1, arg2, arg3, arg4)
+				local frame = Instance.new("Frame", c6r6_crosshair)
+				frame.Position = UDim2.fromOffset(arg1, arg2)
+				frame.Size = UDim2.fromOffset(arg3, arg4)
+				frame.BackgroundColor3 = tbl12.Interface.crosshairColor
+				frame.BorderSizePixel = 0
+			end
+
+			local v1 = CurrentCamera.ViewportSize.X / 2
+			local v2 = CurrentCamera.ViewportSize.Y / 2
+			local crosshairSize = tbl12.Interface.crosshairSize
+			local crosshairThickness = tbl12.Interface.crosshairThickness
+
+			if tbl12.Interface.crosshairStyle == "Cross" then
+				func(
+					v1 - crosshairSize,
+					v2 - crosshairThickness / 2,
+					crosshairSize,
+					crosshairThickness
+				)
+				func(v1, v2 - crosshairSize, crosshairThickness, crosshairSize)
+				func(
+					v1 - crosshairSize,
+					v2 + crosshairThickness / 2,
+					crosshairSize,
+					crosshairThickness
+				)
+				func(v1 - crosshairThickness / 2, v2, crosshairThickness, crosshairSize)
+			elseif tbl12.Interface.crosshairStyle == "Dot" then
+				func(v1 - crosshairSize / 2, v2 - crosshairSize / 2, crosshairSize, crosshairSize)
+			elseif tbl12.Interface.crosshairStyle == "Circle" then
+				local frame = Instance.new("Frame", c6r6_crosshair)
+				frame.Position = UDim2.fromOffset(v1 - crosshairSize, v2 - crosshairSize)
+				frame.Size = UDim2.fromOffset(crosshairSize * 2, crosshairSize * 2)
+				frame.BackgroundTransparency = 1
+				local uiStroke = Instance.new("UIStroke", frame)
+				uiStroke.Color = tbl12.Interface.crosshairColor
+				uiStroke.Thickness = crosshairThickness
+				Instance.new("UICorner", frame).CornerRadius = UDim.new(1, 0)
+			end
+
+			tbl12.Interface.crosshairGui = c6r6_crosshair
+		end
+
+		local function func30()
+			while tbl12.Misc.hitsound do
+				for _, v1 in ipairs((func2())) do
+					local v2 = tbl12.Misc.lastHealth[v1.char]
+
+					if v2 and v2 > v1.hum.Health then
+						local sound = Instance.new("Sound", CoreGui)
+						sound.SoundId = tbl12.Misc.hitsoundId
+						sound.Volume = tbl12.Misc.hitsoundVolume
+						sound.PlayOnRemove = true
+						sound:Destroy()
+					end
+
+					tbl12.Misc.lastHealth[v1.char] = v1.hum.Health
+				end
+				task.wait(0.05)
+			end
+			tbl12.Misc.lastHealth = {}
+		end
+
+		local function func31()
+			while tbl12.Misc.fpsBoost do
+				pcall(function()
+					for _, descendant in ipairs(Workspace:GetDescendants()) do
+						if not descendant:IsA("ParticleEmitter") then
+							if not descendant:IsA("Trail") then
+								if not descendant:IsA("Smoke") then
+									if not descendant:IsA("Fire") then
+										if not descendant:IsA("Sparkles") then
+											continue
+										end
+									end
+								end
+							end
+						end
+						descendant.Enabled = false
+					end
+				end)
+				task.wait(2)
+			end
+		end
+
+		local function func32()
+			while tbl12.Misc.chatSpam do
+				pcall(function()
+					local DefaultChatSystemChatEvents = ReplicatedStorage:FindFirstChild(
+						"DefaultChatSystemChatEvents"
+					)
+					if DefaultChatSystemChatEvents then
+						local SayMessageRequest = DefaultChatSystemChatEvents:FindFirstChild(
+							"SayMessageRequest"
+						)
+						if SayMessageRequest then
+							SayMessageRequest:FireServer(tbl12.Misc.chatMessage, "All")
+						end
+					end
+				end)
+				task.wait(tbl12.Misc.chatRate)
+			end
+		end
+
+		local function func33()
+			while tbl12.Interface.watermark do
+				if tbl12.Interface.watermarkGui then
+					local v1 = os.clock()
+					if v1 - tbl12.Interface.lastUpdate > 0.5 then
+						tbl12.Interface.lastUpdate = v1
+						local v2 = math.floor(
+							1 / math.max(RunService.RenderStepped:Wait() + 0.001, 0.001)
+						)
+						tbl12.Interface.fpsLabel.Text = "FPS: " .. v2
+						local v3 = LocalPlayer:GetNetworkPing() * 1000
+						tbl12.Interface.pingLabel.Text = "Ping: " .. math.floor(v3) .. "ms"
+					else
+						task.wait(0.5)
+					end
+				else
+					task.wait(0.1)
+				end
+			end
+		end
+
+		local function func34(arg1)
+			local c6r6_esp = Instance.new("BillboardGui")
+			c6r6_esp.Name = "c6r6_esp"
+			c6r6_esp.Size = UDim2.fromOffset(1, 1)
+			c6r6_esp.StudsOffset = Vector3.new(0, 0, 0)
+			c6r6_esp.AlwaysOnTop = true
+			c6r6_esp.Adornee = arg1.hrp
+			c6r6_esp.Parent = CoreGui
+			c6r6_esp.LightInfluence = 0
+			local box = Instance.new("Frame", c6r6_esp)
+			box.Name = "Box"
+			box.BackgroundTransparency = 1
+			box.BorderSizePixel = 0
+			box.AnchorPoint = Vector2.new(0.5, 0.5)
+			box.Position = UDim2.fromScale(0.5, 0.5)
+			box.Size = UDim2.new(1, 0, 1, 0)
+			local uiStroke = Instance.new("UIStroke", box)
+			uiStroke.Color = tbl12.ESP.boxColor
+			uiStroke.Thickness = 1
+			local fill = Instance.new("Frame", box)
+			fill.Name = "Fill"
+			fill.Size = UDim2.fromScale(1, 1)
+			fill.BackgroundColor3 = tbl12.ESP.filledColor
+			fill.BackgroundTransparency = 0.6
+			fill.BorderSizePixel = 0
+			fill.Visible = false
+			local tbl = {}
+			local tbl1 = {
+				Name = "CornerTL",
+				Anchor = Vector2.new(0, 0),
+				Pos = UDim2.new(0, 0, 0, 0)
+			}
+			local tbl2 = {
+				Name = "CornerTR",
+				Anchor = Vector2.new(1, 0),
+				Pos = UDim2.new(1, 0, 0, 0)
+			}
+			local tbl3 = {
+				Name = "CornerBL",
+				Anchor = Vector2.new(0, 1),
+				Pos = UDim2.new(0, 0, 1, 0)
+			}
+			local tbl4 = {
+				Name = "CornerBR",
+				Anchor = Vector2.new(1, 1),
+				Pos = UDim2.new(1, 0, 1, 0)
+			}
+
+			for _, v1 in ipairs({tbl1, tbl2, tbl3, tbl4}) do
+				local frame = Instance.new("Frame", box)
+				frame.Name = v1.Name
+				frame.AnchorPoint = v1.Anchor
+				frame.Position = v1.Pos
+				frame.Size = UDim2.fromOffset(6, 2)
+				frame.BackgroundColor3 = tbl12.ESP.boxColor
+				frame.BorderSizePixel = 0
+				frame.Visible = false
+				table.insert(tbl, frame)
+			end
+
+			local name = Instance.new("TextLabel", c6r6_esp)
+			name.Name = "Name"
+			name.BackgroundTransparency = 1
+			name.Size = UDim2.new(1, 0, 0, 14)
+			name.Position = UDim2.new(0, 0, 0, -18)
+			name.Font = Enum.Font.GothamBold
+			name.TextSize = 11
+			name.TextColor3 = tbl12.ESP.nameColor
+			name.TextStrokeTransparency = 0
+			name.Text = arg1.plr.Name
+			local healthBarOuter = Instance.new("Frame", c6r6_esp)
+			healthBarOuter.Name = "HealthBarOuter"
+			healthBarOuter.Size = UDim2.new(0, 3, 1, 0)
+			healthBarOuter.Position = UDim2.new(0, -6, 0, 0)
+			healthBarOuter.BackgroundColor3 = Color3.fromRGB(40, 40, 40)
+			healthBarOuter.BorderSizePixel = 0
+			local healthBar = Instance.new("Frame", healthBarOuter)
+			healthBar.Name = "HealthBar"
+			healthBar.Size = UDim2.new(1, 0, 1, 0)
+			healthBar.AnchorPoint = Vector2.new(0, 1)
+			healthBar.Position = UDim2.new(0, 0, 1, 0)
+			healthBar.BackgroundColor3 = Color3.fromRGB(80, 255, 80)
+			healthBar.BorderSizePixel = 0
+			local hp = Instance.new("TextLabel", c6r6_esp)
+			hp.Name = "HP"
+			hp.BackgroundTransparency = 1
+			hp.Size = UDim2.new(1, 0, 0, 12)
+			hp.Position = UDim2.new(0, 0, 1, 2)
+			hp.Font = Enum.Font.Gotham
+			hp.TextSize = 10
+			hp.TextColor3 = Color3.fromRGB(255, 120, 120)
+			hp.TextStrokeTransparency = 0
+			local dist = Instance.new("TextLabel", c6r6_esp)
+			dist.Name = "Dist"
+			dist.BackgroundTransparency = 1
+			dist.Size = UDim2.new(1, 0, 0, 12)
+			dist.Position = UDim2.new(0, 0, 1, 16)
+			dist.Font = Enum.Font.Gotham
+			dist.TextSize = 10
+			dist.TextColor3 = Color3.fromRGB(200, 200, 200)
+			dist.TextStrokeTransparency = 0
+			local weapon = Instance.new("TextLabel", c6r6_esp)
+			weapon.Name = "Weapon"
+			weapon.BackgroundTransparency = 1
+			weapon.Size = UDim2.new(1, 0, 0, 12)
+			weapon.Position = UDim2.new(0, 0, 1, 30)
+			weapon.Font = Enum.Font.Gotham
+			weapon.TextSize = 10
+			weapon.TextColor3 = Color3.fromRGB(200, 200, 255)
+			weapon.TextStrokeTransparency = 0
+			local headDot = Instance.new("Frame", c6r6_esp)
+			headDot.Name = "HeadDot"
+			headDot.Size = UDim2.fromOffset(6, 6)
+			headDot.AnchorPoint = Vector2.new(0.5, 0.5)
+			headDot.Position = UDim2.new(0.5, 0, 0, 0)
+			headDot.BackgroundColor3 = tbl12.ESP.boxColor
+			headDot.BorderSizePixel = 0
+			headDot.Visible = false
+			local frame1 = Instance.new("Frame")
+			frame1.Name = "c6r6_tracer_" .. arg1.plr.Name
+			frame1.AnchorPoint = Vector2.new(0.5, 0.5)
+			frame1.BorderSizePixel = 0
+			frame1.BackgroundColor3 = tbl12.ESP.tracerColor
+			frame1.Parent = CoreGui
+			frame1.Visible = false
+			local highlightRef
+			local tbl5, num, frame2
+
+			if tbl12.ESP.chams then
+				local highlight = Instance.new("Highlight", arg1.char)
+				highlightRef = highlight
+				highlight.FillColor = tbl12.ESP.chamsFill
+				highlight.FillTransparency = tbl12.ESP.chamsTransparency
+				highlight.OutlineColor = tbl12.ESP.chamsOutline
+				highlight.OutlineTransparency = 0
+				local AlwaysOnTop
+
+				if tbl12.ESP.chamsMaterial == "AlwaysOnTop" then
+					AlwaysOnTop = Enum.HighlightDepthMode.AlwaysOnTop
+					if AlwaysOnTop then
+						highlight.DepthMode = AlwaysOnTop
+						tbl5 = {}
+
+						if tbl12.ESP.skeleton then
+							num = 1
+							repeat
+								frame2 = Instance.new("Frame")
+								frame2.AnchorPoint = Vector2.new(0.5, 0.5)
+								frame2.BorderSizePixel = 0
+								frame2.BackgroundColor3 = tbl12.ESP.skeletonColor
+								frame2.Parent = CoreGui
+								frame2.Visible = false
+								table.insert(tbl5, frame2)
+								num = num + 1
+							until not (num <= 15)
+						end
+
+						tbl12.ESP.objs[arg1.char] = {
+							gui = c6r6_esp,
+							tracer = frame1,
+							hl = highlightRef,
+							corners = tbl,
+							skeletonFrames = tbl5,
+							head = arg1.head,
+							hrp = arg1.hrp,
+							plr = arg1.plr,
+							last = os.clock()
+						}
+
+						return
+					end
+				end
+
+				AlwaysOnTop = Enum.HighlightDepthMode.Occluded
+				highlight.DepthMode = AlwaysOnTop
+			end
+
+			tbl5 = {}
+
+			if tbl12.ESP.skeleton then
+				num = 1
+				repeat
+					frame2 = Instance.new("Frame")
+					frame2.AnchorPoint = Vector2.new(0.5, 0.5)
+					frame2.BorderSizePixel = 0
+					frame2.BackgroundColor3 = tbl12.ESP.skeletonColor
+					frame2.Parent = CoreGui
+					frame2.Visible = false
+					table.insert(tbl5, frame2)
+					num = num + 1
+				until not (num <= 15)
+			end
+
+			tbl12.ESP.objs[arg1.char] = {
+				gui = c6r6_esp,
+				tracer = frame1,
+				hl = highlightRef,
+				corners = tbl,
+				skeletonFrames = tbl5,
+				head = arg1.head,
+				hrp = arg1.hrp,
+				plr = arg1.plr,
+				last = os.clock()
+			}
+		end
+
+		local function func35(arg1)
+			local v1 = tbl12.ESP.objs[arg1]
+
+			if not v1 then
+				return
+			end
+
+			if v1.gui then
+				if v1.gui.Parent then
+					v1.gui:Destroy()
+				end
+			end
+
+			if v1.tracer then
+				if v1.tracer.Parent then
+					v1.tracer:Destroy()
+				end
+			end
+
+			if v1.hl then
+				if v1.hl.Parent then
+					v1.hl:Destroy()
+				end
+			end
+
+			if v1.skeletonFrames then
+				for _, skeletonFrame in ipairs(v1.skeletonFrames) do
+					if skeletonFrame.Parent then
+						skeletonFrame:Destroy()
+					end
+				end
+			end
+
+			tbl12.ESP.objs[arg1] = nil
+		end
+
+		local function func36(arg1, arg2)
+			if not arg1.skeletonFrames or #arg1.skeletonFrames == 0 then
+				return
+			end
+
+			local num = 1
+
+			for _, v1 in
+				ipairs(
+					{
+						{"Head", "UpperTorso"},
+						{"UpperTorso", "LowerTorso"},
+						{"LowerTorso", "LeftUpperLeg"},
+						{"LeftUpperLeg", "LeftLowerLeg"},
+						{"LeftLowerLeg", "LeftFoot"},
+						{"LowerTorso", "RightUpperLeg"},
+						{"RightUpperLeg", "RightLowerLeg"},
+						{"RightLowerLeg", "RightFoot"},
+						{"UpperTorso", "LeftUpperArm"},
+						{"LeftUpperArm", "LeftLowerArm"},
+						{"LeftLowerArm", "LeftHand"},
+						{"UpperTorso", "RightUpperArm"},
+						{"RightUpperArm", "RightLowerArm"},
+						{"RightLowerArm", "RightHand"}
+					}
+				)
+			do
+				if num > #arg1.skeletonFrames then
+					break
+				end
+
+				local v2 = arg2.char:FindFirstChild(v1[1])
+				local v3 = arg2.char:FindFirstChild(v1[2])
+
+				if v2 and v3 then
+					if v2:IsA("BasePart") then
+						if v3:IsA("BasePart") then
+							local v4, v5 = CurrentCamera:WorldToViewportPoint(v2.Position)
+							local vector2, v6, v7, v8, vector21, v9, v10
+
+							if v5 then
+								if not (v4.Z <= 0) then
+									vector2 = Vector2.new(v4.X, v4.Y)
+									v6, v7 = CurrentCamera:WorldToViewportPoint(v3.Position)
+									v8 = v6
+
+									if v7 then
+										if not (v8.Z <= 0) then
+											vector21 = Vector2.new(v8.X, v8.Y)
+
+											if vector2 and vector21 then
+												v9 = arg1.skeletonFrames[num]
+												v10 = vector21 - vector2
+												v9.Position = UDim2.fromOffset(
+													(vector2.X + vector21.X) / 2,
+													(vector2.Y + vector21.Y) / 2
+												)
+												v9.Size = UDim2.fromOffset(v10.Magnitude, 1)
+												v9.Rotation = math.deg(math.atan2(v10.Y, v10.X))
+												v9.BackgroundColor3 = tbl12.ESP.skeletonColor
+												v9.Visible = true
+												num = num + 1
+											end
+
+											continue
+										end
+									end
+
+									vector21 = nil
+
+									if vector2 and vector21 then
+										v9 = arg1.skeletonFrames[num]
+										v10 = vector21 - vector2
+										v9.Position = UDim2.fromOffset(
+											(vector2.X + vector21.X) / 2,
+											(vector2.Y + vector21.Y) / 2
+										)
+										v9.Size = UDim2.fromOffset(v10.Magnitude, 1)
+										v9.Rotation = math.deg(math.atan2(v10.Y, v10.X))
+										v9.BackgroundColor3 = tbl12.ESP.skeletonColor
+										v9.Visible = true
+										num = num + 1
+									end
+
+									continue
+								end
+							end
+
+							vector2 = nil
+							v6, v7 = CurrentCamera:WorldToViewportPoint(v3.Position)
+							v8 = v6
+
+							if v7 then
+								if not (v8.Z <= 0) then
+									vector21 = Vector2.new(v8.X, v8.Y)
+
+									if vector2 and vector21 then
+										v9 = arg1.skeletonFrames[num]
+										v10 = vector21 - vector2
+										v9.Position = UDim2.fromOffset(
+											(vector2.X + vector21.X) / 2,
+											(vector2.Y + vector21.Y) / 2
+										)
+										v9.Size = UDim2.fromOffset(v10.Magnitude, 1)
+										v9.Rotation = math.deg(math.atan2(v10.Y, v10.X))
+										v9.BackgroundColor3 = tbl12.ESP.skeletonColor
+										v9.Visible = true
+										num = num + 1
+									end
+
+									continue
+								end
+							end
+
+							vector21 = nil
+
+							if vector2 and vector21 then
+								v9 = arg1.skeletonFrames[num]
+								v10 = vector21 - vector2
+								v9.Position = UDim2.fromOffset(
+									(vector2.X + vector21.X) / 2,
+									(vector2.Y + vector21.Y) / 2
+								)
+								v9.Size = UDim2.fromOffset(v10.Magnitude, 1)
+								v9.Rotation = math.deg(math.atan2(v10.Y, v10.X))
+								v9.BackgroundColor3 = tbl12.ESP.skeletonColor
+								v9.Visible = true
+								num = num + 1
+							end
+						end
+					end
+				end
+			end
+
+			local v11 = #arg1.skeletonFrames
+			local num1 = tonumber(num)
+			local num2 = tonumber(v11)
+
+			if num1 <= num2 then
+				repeat
+					arg1.skeletonFrames[num1].Visible = false
+					num1 = num1 + 1
+				until not (num1 <= num2)
+			end
+		end
+
+		local function func37()
+			while tbl12.ESP.on do
+				local tbl = {}
+
+				for _, v1 in ipairs((func2())) do
+					tbl[v1.char] = true
+					local Magnitude = (v1.hrp.Position - CurrentCamera.CFrame.Position).Magnitude
+
+					if not (Magnitude > tbl12.ESP.maxDist) then
+						if v1.hrp.Parent then
+							if not tbl12.ESP.objs[v1.char] then
+								func34(v1)
+							end
+
+							local v2 = tbl12.ESP.objs[v1.char]
+
+							if v2 and v2.gui then
+								if v2.gui.Parent then
+									v2.gui.Enabled = true
+									v2.gui.Adornee = v1.hrp
+									local Position, v3, v4, v5, vector2, v6, v7, v8, v9, vector21,
+										v10, v11, v12, Tool, HealthBar, UIStroke, v13, v14, v15,
+										vector22, vector23, vector22Ref, v16, v17, v18, vector24,
+										v19
+
+									if v1.head then
+										Position = v1.head.Position
+										if Position then
+											v3, v4 = CurrentCamera:WorldToViewportPoint(Position)
+											v5 = v3
+
+											if v4 then
+												if not (v5.Z <= 0) then
+													vector2 = Vector2.new(v5.X, v5.Y)
+													v6 = v1.hrp.Position - Vector3.new(0, 2.5, 0)
+													v7, v8 = CurrentCamera:WorldToViewportPoint(v6)
+													v9 = v7
+
+													if v8 then
+														if not (v9.Z <= 0) then
+															vector21 = Vector2.new(v9.X, v9.Y)
+
+															if vector2 and vector21 then
+																v10 = math.abs(vector21.Y - vector2.Y)
+																v11 = v10 * 0.5
+
+																if v10 < 4 then
+																	v10 = 4
+																end
+
+																v2.gui.Size = UDim2.fromOffset(v11, v10)
+																v2.gui.StudsOffset = Vector3.new(0, 0, 0)
+															end
+
+															v12 = math.clamp(v1.hum.Health / v1.hum.MaxHealth, 0, 1)
+
+															for _, child in ipairs(v2.gui:GetChildren()) do
+																if child.Name == "Name" then
+																	child.Text = v1.plr.Name
+																	child.TextColor3 = tbl12.ESP.nameColor
+																	child.Visible = tbl12.ESP.name
+																elseif child.Name == "HP" then
+																	child.Text = "HP: " .. math.floor(v1.hum.Health)
+																	child.Visible = tbl12.ESP.health
+																elseif child.Name == "Dist" then
+																	child.Text = math.floor(Magnitude) .. "m"
+																	child.Visible = tbl12.ESP.dist
+																elseif child.Name == "Weapon" then
+																	Tool = v1.char:FindFirstChildOfClass("Tool")
+																	if Tool then
+																		child.Text = Tool.Name
+																		child.Visible = tbl12.ESP.weapon
+																	else
+																		child.Visible = false
+																	end
+																elseif child.Name == "HeadDot" then
+																	child.Visible = tbl12.ESP.headDot
+																	child.BackgroundColor3 = tbl12.ESP.boxColor
+																elseif child.Name == "HealthBarOuter" then
+																	child.Visible = tbl12.ESP.healthBar
+																	HealthBar = child:FindFirstChild("HealthBar")
+
+																	if HealthBar then
+																		HealthBar.Size = UDim2.new(1, 0, v12, 0)
+																	end
+																elseif child.Name == "Box" then
+																	child.Visible =
+																		tbl12.ESP.box and tbl12.ESP.boxStyle == "Full"
+																	UIStroke = child:FindFirstChildOfClass("UIStroke")
+
+																	if UIStroke then
+																		UIStroke.Color = tbl12.ESP.boxColor
+																	end
+
+																	for _, child1 in ipairs(child:GetChildren()) do
+																		if child1.Name == "Fill" then
+																			child1.Visible = tbl12.ESP.fillBox
+																			child1.BackgroundColor3 = tbl12.ESP.filledColor
+																		elseif child1.Name:sub(1, 6) == "Corner" then
+																			child1.Visible =
+																				tbl12.ESP.box and tbl12.ESP.boxStyle == "Corner"
+																			child1.BackgroundColor3 = tbl12.ESP.boxColor
+
+																			if child1.Name ~= "CornerTL" then
+																				if child1.Name ~= "CornerTR" then
+																					child1.Size = UDim2.fromOffset(2, 6)
+																					continue
+																				end
+																			end
+
+																			child1.Size = UDim2.fromOffset(6, 2)
+																		end
+																	end
+																end
+															end
+
+															if v2.tracer then
+																if v2.tracer.Parent then
+																	v13,
+																	v14 = CurrentCamera:WorldToViewportPoint(v1.hrp.Position)
+																	v15 = v13
+
+																	if v14 then
+																		if not (v15.Z <= 0) then
+																			vector22 = Vector2.new(v15.X, v15.Y)
+
+																			if vector22 and tbl12.ESP.tracer then
+																				if tbl12.ESP.tracerOrigin == "Bottom" then
+																					vector23 = Vector2.new(
+																						CurrentCamera.ViewportSize.X / 2,
+																						CurrentCamera.ViewportSize.Y
+																					)
+																				elseif tbl12.ESP.tracerOrigin == "Center" then
+																					vector23 = Vector2.new(
+																						CurrentCamera.ViewportSize.X / 2,
+																						CurrentCamera.ViewportSize.Y / 2
+																					)
+																				else
+																					vector23 = Vector2.new(CurrentCamera.ViewportSize.X / 2, 0)
+																				end
+
+																				vector22Ref = vector22
+
+																				if tbl12.ESP.tracerTarget == "Head" then
+																					if v1.head then
+																						v16,
+																						v17 = CurrentCamera:WorldToViewportPoint(v1.head.Position)
+																						v18 = v16
+
+																						if v17 then
+																							if not (v18.Z <= 0) then
+																								vector24 = Vector2.new(v18.X, v18.Y)
+
+																								if vector24 then
+																									vector22Ref = vector24
+																								end
+
+																								v19 = vector22Ref - vector23
+																								v2.tracer.Position = UDim2.fromOffset(
+																									(vector23.X + vector22Ref.X) / 2,
+																									(vector23.Y + vector22Ref.Y) / 2
+																								)
+																								v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																								v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																								v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																								v2.tracer.Visible = true
+
+																								if tbl12.ESP.skeleton then
+																									func36(v2, v1)
+																								end
+
+																								continue
+																							end
+																						end
+
+																						vector24 = nil
+
+																						if vector24 then
+																							vector22Ref = vector24
+																						end
+																					end
+																				end
+
+																				v19 = vector22Ref - vector23
+																				v2.tracer.Position = UDim2.fromOffset(
+																					(vector23.X + vector22Ref.X) / 2,
+																					(vector23.Y + vector22Ref.Y) / 2
+																				)
+																				v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																				v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																				v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																				v2.tracer.Visible = true
+																			else
+																				v2.tracer.Visible = false
+																			end
+
+																			if tbl12.ESP.skeleton then
+																				func36(v2, v1)
+																			end
+
+																			continue
+																		end
+																	end
+
+																	vector22 = nil
+
+																	if vector22 and tbl12.ESP.tracer then
+																		if tbl12.ESP.tracerOrigin == "Bottom" then
+																			vector23 = Vector2.new(
+																				CurrentCamera.ViewportSize.X / 2,
+																				CurrentCamera.ViewportSize.Y
+																			)
+																		elseif tbl12.ESP.tracerOrigin == "Center" then
+																			vector23 = Vector2.new(
+																				CurrentCamera.ViewportSize.X / 2,
+																				CurrentCamera.ViewportSize.Y / 2
+																			)
+																		else
+																			vector23 = Vector2.new(CurrentCamera.ViewportSize.X / 2, 0)
+																		end
+
+																		vector22Ref = vector22
+
+																		if tbl12.ESP.tracerTarget == "Head" then
+																			if v1.head then
+																				v16,
+																				v17 = CurrentCamera:WorldToViewportPoint(v1.head.Position)
+																				v18 = v16
+
+																				if v17 then
+																					if not (v18.Z <= 0) then
+																						vector24 = Vector2.new(v18.X, v18.Y)
+
+																						if vector24 then
+																							vector22Ref = vector24
+																						end
+
+																						v19 = vector22Ref - vector23
+																						v2.tracer.Position = UDim2.fromOffset(
+																							(vector23.X + vector22Ref.X) / 2,
+																							(vector23.Y + vector22Ref.Y) / 2
+																						)
+																						v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																						v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																						v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																						v2.tracer.Visible = true
+
+																						if tbl12.ESP.skeleton then
+																							func36(v2, v1)
+																						end
+
+																						continue
+																					end
+																				end
+
+																				vector24 = nil
+
+																				if vector24 then
+																					vector22Ref = vector24
+																				end
+																			end
+																		end
+
+																		v19 = vector22Ref - vector23
+																		v2.tracer.Position = UDim2.fromOffset(
+																			(vector23.X + vector22Ref.X) / 2,
+																			(vector23.Y + vector22Ref.Y) / 2
+																		)
+																		v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																		v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																		v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																		v2.tracer.Visible = true
+																	else
+																		v2.tracer.Visible = false
+																	end
+																end
+															end
+
+															if tbl12.ESP.skeleton then
+																func36(v2, v1)
+															end
+
+															continue
+														end
+													end
+
+													vector21 = nil
+
+													if vector2 and vector21 then
+														v10 = math.abs(vector21.Y - vector2.Y)
+														v11 = v10 * 0.5
+
+														if v10 < 4 then
+															v10 = 4
+														end
+
+														v2.gui.Size = UDim2.fromOffset(v11, v10)
+														v2.gui.StudsOffset = Vector3.new(0, 0, 0)
+													end
+
+													v12 = math.clamp(v1.hum.Health / v1.hum.MaxHealth, 0, 1)
+
+													for _, child2 in ipairs(v2.gui:GetChildren()) do
+														if child2.Name == "Name" then
+															child2.Text = v1.plr.Name
+															child2.TextColor3 = tbl12.ESP.nameColor
+															child2.Visible = tbl12.ESP.name
+														elseif child2.Name == "HP" then
+															child2.Text = "HP: " .. math.floor(v1.hum.Health)
+															child2.Visible = tbl12.ESP.health
+														elseif child2.Name == "Dist" then
+															child2.Text = math.floor(Magnitude) .. "m"
+															child2.Visible = tbl12.ESP.dist
+														elseif child2.Name == "Weapon" then
+															Tool = v1.char:FindFirstChildOfClass("Tool")
+															if Tool then
+																child2.Text = Tool.Name
+																child2.Visible = tbl12.ESP.weapon
+															else
+																child2.Visible = false
+															end
+														elseif child2.Name == "HeadDot" then
+															child2.Visible = tbl12.ESP.headDot
+															child2.BackgroundColor3 = tbl12.ESP.boxColor
+														elseif child2.Name == "HealthBarOuter" then
+															child2.Visible = tbl12.ESP.healthBar
+															HealthBar = child2:FindFirstChild("HealthBar")
+
+															if HealthBar then
+																HealthBar.Size = UDim2.new(1, 0, v12, 0)
+															end
+														elseif child2.Name == "Box" then
+															child2.Visible =
+																tbl12.ESP.box and tbl12.ESP.boxStyle == "Full"
+															UIStroke = child2:FindFirstChildOfClass("UIStroke")
+
+															if UIStroke then
+																UIStroke.Color = tbl12.ESP.boxColor
+															end
+
+															for _, child3 in ipairs(child2:GetChildren()) do
+																if child3.Name == "Fill" then
+																	child3.Visible = tbl12.ESP.fillBox
+																	child3.BackgroundColor3 = tbl12.ESP.filledColor
+																elseif child3.Name:sub(1, 6) == "Corner" then
+																	child3.Visible =
+																		tbl12.ESP.box and tbl12.ESP.boxStyle == "Corner"
+																	child3.BackgroundColor3 = tbl12.ESP.boxColor
+
+																	if child3.Name ~= "CornerTL" then
+																		if child3.Name ~= "CornerTR" then
+																			child3.Size = UDim2.fromOffset(2, 6)
+																			continue
+																		end
+																	end
+
+																	child3.Size = UDim2.fromOffset(6, 2)
+																end
+															end
+														end
+													end
+
+													if v2.tracer then
+														if v2.tracer.Parent then
+															v13,
+															v14 = CurrentCamera:WorldToViewportPoint(v1.hrp.Position)
+															v15 = v13
+
+															if v14 then
+																if not (v15.Z <= 0) then
+																	vector22 = Vector2.new(v15.X, v15.Y)
+
+																	if vector22 and tbl12.ESP.tracer then
+																		if tbl12.ESP.tracerOrigin == "Bottom" then
+																			vector23 = Vector2.new(
+																				CurrentCamera.ViewportSize.X / 2,
+																				CurrentCamera.ViewportSize.Y
+																			)
+																		elseif tbl12.ESP.tracerOrigin == "Center" then
+																			vector23 = Vector2.new(
+																				CurrentCamera.ViewportSize.X / 2,
+																				CurrentCamera.ViewportSize.Y / 2
+																			)
+																		else
+																			vector23 = Vector2.new(CurrentCamera.ViewportSize.X / 2, 0)
+																		end
+
+																		vector22Ref = vector22
+
+																		if tbl12.ESP.tracerTarget == "Head" then
+																			if v1.head then
+																				v16,
+																				v17 = CurrentCamera:WorldToViewportPoint(v1.head.Position)
+																				v18 = v16
+
+																				if v17 then
+																					if not (v18.Z <= 0) then
+																						vector24 = Vector2.new(v18.X, v18.Y)
+
+																						if vector24 then
+																							vector22Ref = vector24
+																						end
+
+																						v19 = vector22Ref - vector23
+																						v2.tracer.Position = UDim2.fromOffset(
+																							(vector23.X + vector22Ref.X) / 2,
+																							(vector23.Y + vector22Ref.Y) / 2
+																						)
+																						v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																						v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																						v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																						v2.tracer.Visible = true
+
+																						if tbl12.ESP.skeleton then
+																							func36(v2, v1)
+																						end
+
+																						continue
+																					end
+																				end
+
+																				vector24 = nil
+
+																				if vector24 then
+																					vector22Ref = vector24
+																				end
+																			end
+																		end
+
+																		v19 = vector22Ref - vector23
+																		v2.tracer.Position = UDim2.fromOffset(
+																			(vector23.X + vector22Ref.X) / 2,
+																			(vector23.Y + vector22Ref.Y) / 2
+																		)
+																		v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																		v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																		v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																		v2.tracer.Visible = true
+																	else
+																		v2.tracer.Visible = false
+																	end
+
+																	if tbl12.ESP.skeleton then
+																		func36(v2, v1)
+																	end
+
+																	continue
+																end
+															end
+
+															vector22 = nil
+
+															if vector22 and tbl12.ESP.tracer then
+																if tbl12.ESP.tracerOrigin == "Bottom" then
+																	vector23 = Vector2.new(
+																		CurrentCamera.ViewportSize.X / 2,
+																		CurrentCamera.ViewportSize.Y
+																	)
+																elseif tbl12.ESP.tracerOrigin == "Center" then
+																	vector23 = Vector2.new(
+																		CurrentCamera.ViewportSize.X / 2,
+																		CurrentCamera.ViewportSize.Y / 2
+																	)
+																else
+																	vector23 = Vector2.new(CurrentCamera.ViewportSize.X / 2, 0)
+																end
+
+																vector22Ref = vector22
+
+																if tbl12.ESP.tracerTarget == "Head" then
+																	if v1.head then
+																		v16,
+																		v17 = CurrentCamera:WorldToViewportPoint(v1.head.Position)
+																		v18 = v16
+
+																		if v17 then
+																			if not (v18.Z <= 0) then
+																				vector24 = Vector2.new(v18.X, v18.Y)
+
+																				if vector24 then
+																					vector22Ref = vector24
+																				end
+
+																				v19 = vector22Ref - vector23
+																				v2.tracer.Position = UDim2.fromOffset(
+																					(vector23.X + vector22Ref.X) / 2,
+																					(vector23.Y + vector22Ref.Y) / 2
+																				)
+																				v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																				v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																				v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																				v2.tracer.Visible = true
+
+																				if tbl12.ESP.skeleton then
+																					func36(v2, v1)
+																				end
+
+																				continue
+																			end
+																		end
+
+																		vector24 = nil
+
+																		if vector24 then
+																			vector22Ref = vector24
+																		end
+																	end
+																end
+
+																v19 = vector22Ref - vector23
+																v2.tracer.Position = UDim2.fromOffset(
+																	(vector23.X + vector22Ref.X) / 2,
+																	(vector23.Y + vector22Ref.Y) / 2
+																)
+																v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																v2.tracer.Visible = true
+															else
+																v2.tracer.Visible = false
+															end
+														end
+													end
+
+													if tbl12.ESP.skeleton then
+														func36(v2, v1)
+													end
+
+													continue
+												end
+											end
+
+											vector2 = nil
+											v6 = v1.hrp.Position - Vector3.new(0, 2.5, 0)
+											v7, v8 = CurrentCamera:WorldToViewportPoint(v6)
+											v9 = v7
+
+											if v8 then
+												if not (v9.Z <= 0) then
+													vector21 = Vector2.new(v9.X, v9.Y)
+
+													if vector2 and vector21 then
+														v10 = math.abs(vector21.Y - vector2.Y)
+														v11 = v10 * 0.5
+
+														if v10 < 4 then
+															v10 = 4
+														end
+
+														v2.gui.Size = UDim2.fromOffset(v11, v10)
+														v2.gui.StudsOffset = Vector3.new(0, 0, 0)
+													end
+
+													v12 = math.clamp(v1.hum.Health / v1.hum.MaxHealth, 0, 1)
+
+													for _, child4 in ipairs(v2.gui:GetChildren()) do
+														if child4.Name == "Name" then
+															child4.Text = v1.plr.Name
+															child4.TextColor3 = tbl12.ESP.nameColor
+															child4.Visible = tbl12.ESP.name
+														elseif child4.Name == "HP" then
+															child4.Text = "HP: " .. math.floor(v1.hum.Health)
+															child4.Visible = tbl12.ESP.health
+														elseif child4.Name == "Dist" then
+															child4.Text = math.floor(Magnitude) .. "m"
+															child4.Visible = tbl12.ESP.dist
+														elseif child4.Name == "Weapon" then
+															Tool = v1.char:FindFirstChildOfClass("Tool")
+															if Tool then
+																child4.Text = Tool.Name
+																child4.Visible = tbl12.ESP.weapon
+															else
+																child4.Visible = false
+															end
+														elseif child4.Name == "HeadDot" then
+															child4.Visible = tbl12.ESP.headDot
+															child4.BackgroundColor3 = tbl12.ESP.boxColor
+														elseif child4.Name == "HealthBarOuter" then
+															child4.Visible = tbl12.ESP.healthBar
+															HealthBar = child4:FindFirstChild("HealthBar")
+
+															if HealthBar then
+																HealthBar.Size = UDim2.new(1, 0, v12, 0)
+															end
+														elseif child4.Name == "Box" then
+															child4.Visible =
+																tbl12.ESP.box and tbl12.ESP.boxStyle == "Full"
+															UIStroke = child4:FindFirstChildOfClass("UIStroke")
+
+															if UIStroke then
+																UIStroke.Color = tbl12.ESP.boxColor
+															end
+
+															for _, child5 in ipairs(child4:GetChildren()) do
+																if child5.Name == "Fill" then
+																	child5.Visible = tbl12.ESP.fillBox
+																	child5.BackgroundColor3 = tbl12.ESP.filledColor
+																elseif child5.Name:sub(1, 6) == "Corner" then
+																	child5.Visible =
+																		tbl12.ESP.box and tbl12.ESP.boxStyle == "Corner"
+																	child5.BackgroundColor3 = tbl12.ESP.boxColor
+
+																	if child5.Name ~= "CornerTL" then
+																		if child5.Name ~= "CornerTR" then
+																			child5.Size = UDim2.fromOffset(2, 6)
+																			continue
+																		end
+																	end
+
+																	child5.Size = UDim2.fromOffset(6, 2)
+																end
+															end
+														end
+													end
+
+													if v2.tracer then
+														if v2.tracer.Parent then
+															v13,
+															v14 = CurrentCamera:WorldToViewportPoint(v1.hrp.Position)
+															v15 = v13
+
+															if v14 then
+																if not (v15.Z <= 0) then
+																	vector22 = Vector2.new(v15.X, v15.Y)
+
+																	if vector22 and tbl12.ESP.tracer then
+																		if tbl12.ESP.tracerOrigin == "Bottom" then
+																			vector23 = Vector2.new(
+																				CurrentCamera.ViewportSize.X / 2,
+																				CurrentCamera.ViewportSize.Y
+																			)
+																		elseif tbl12.ESP.tracerOrigin == "Center" then
+																			vector23 = Vector2.new(
+																				CurrentCamera.ViewportSize.X / 2,
+																				CurrentCamera.ViewportSize.Y / 2
+																			)
+																		else
+																			vector23 = Vector2.new(CurrentCamera.ViewportSize.X / 2, 0)
+																		end
+
+																		vector22Ref = vector22
+
+																		if tbl12.ESP.tracerTarget == "Head" then
+																			if v1.head then
+																				v16,
+																				v17 = CurrentCamera:WorldToViewportPoint(v1.head.Position)
+																				v18 = v16
+
+																				if v17 then
+																					if not (v18.Z <= 0) then
+																						vector24 = Vector2.new(v18.X, v18.Y)
+
+																						if vector24 then
+																							vector22Ref = vector24
+																						end
+
+																						v19 = vector22Ref - vector23
+																						v2.tracer.Position = UDim2.fromOffset(
+																							(vector23.X + vector22Ref.X) / 2,
+																							(vector23.Y + vector22Ref.Y) / 2
+																						)
+																						v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																						v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																						v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																						v2.tracer.Visible = true
+
+																						if tbl12.ESP.skeleton then
+																							func36(v2, v1)
+																						end
+
+																						continue
+																					end
+																				end
+
+																				vector24 = nil
+
+																				if vector24 then
+																					vector22Ref = vector24
+																				end
+																			end
+																		end
+
+																		v19 = vector22Ref - vector23
+																		v2.tracer.Position = UDim2.fromOffset(
+																			(vector23.X + vector22Ref.X) / 2,
+																			(vector23.Y + vector22Ref.Y) / 2
+																		)
+																		v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																		v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																		v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																		v2.tracer.Visible = true
+																	else
+																		v2.tracer.Visible = false
+																	end
+
+																	if tbl12.ESP.skeleton then
+																		func36(v2, v1)
+																	end
+
+																	continue
+																end
+															end
+
+															vector22 = nil
+
+															if vector22 and tbl12.ESP.tracer then
+																if tbl12.ESP.tracerOrigin == "Bottom" then
+																	vector23 = Vector2.new(
+																		CurrentCamera.ViewportSize.X / 2,
+																		CurrentCamera.ViewportSize.Y
+																	)
+																elseif tbl12.ESP.tracerOrigin == "Center" then
+																	vector23 = Vector2.new(
+																		CurrentCamera.ViewportSize.X / 2,
+																		CurrentCamera.ViewportSize.Y / 2
+																	)
+																else
+																	vector23 = Vector2.new(CurrentCamera.ViewportSize.X / 2, 0)
+																end
+
+																vector22Ref = vector22
+
+																if tbl12.ESP.tracerTarget == "Head" then
+																	if v1.head then
+																		v16,
+																		v17 = CurrentCamera:WorldToViewportPoint(v1.head.Position)
+																		v18 = v16
+
+																		if v17 then
+																			if not (v18.Z <= 0) then
+																				vector24 = Vector2.new(v18.X, v18.Y)
+
+																				if vector24 then
+																					vector22Ref = vector24
+																				end
+
+																				v19 = vector22Ref - vector23
+																				v2.tracer.Position = UDim2.fromOffset(
+																					(vector23.X + vector22Ref.X) / 2,
+																					(vector23.Y + vector22Ref.Y) / 2
+																				)
+																				v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																				v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																				v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																				v2.tracer.Visible = true
+
+																				if tbl12.ESP.skeleton then
+																					func36(v2, v1)
+																				end
+
+																				continue
+																			end
+																		end
+
+																		vector24 = nil
+
+																		if vector24 then
+																			vector22Ref = vector24
+																		end
+																	end
+																end
+
+																v19 = vector22Ref - vector23
+																v2.tracer.Position = UDim2.fromOffset(
+																	(vector23.X + vector22Ref.X) / 2,
+																	(vector23.Y + vector22Ref.Y) / 2
+																)
+																v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																v2.tracer.Visible = true
+															else
+																v2.tracer.Visible = false
+															end
+														end
+													end
+
+													if tbl12.ESP.skeleton then
+														func36(v2, v1)
+													end
+
+													continue
+												end
+											end
+
+											vector21 = nil
+
+											if vector2 and vector21 then
+												v10 = math.abs(vector21.Y - vector2.Y)
+												v11 = v10 * 0.5
+
+												if v10 < 4 then
+													v10 = 4
+												end
+
+												v2.gui.Size = UDim2.fromOffset(v11, v10)
+												v2.gui.StudsOffset = Vector3.new(0, 0, 0)
+											end
+
+											v12 = math.clamp(v1.hum.Health / v1.hum.MaxHealth, 0, 1)
+
+											for _, child6 in ipairs(v2.gui:GetChildren()) do
+												if child6.Name == "Name" then
+													child6.Text = v1.plr.Name
+													child6.TextColor3 = tbl12.ESP.nameColor
+													child6.Visible = tbl12.ESP.name
+												elseif child6.Name == "HP" then
+													child6.Text = "HP: " .. math.floor(v1.hum.Health)
+													child6.Visible = tbl12.ESP.health
+												elseif child6.Name == "Dist" then
+													child6.Text = math.floor(Magnitude) .. "m"
+													child6.Visible = tbl12.ESP.dist
+												elseif child6.Name == "Weapon" then
+													Tool = v1.char:FindFirstChildOfClass("Tool")
+													if Tool then
+														child6.Text = Tool.Name
+														child6.Visible = tbl12.ESP.weapon
+													else
+														child6.Visible = false
+													end
+												elseif child6.Name == "HeadDot" then
+													child6.Visible = tbl12.ESP.headDot
+													child6.BackgroundColor3 = tbl12.ESP.boxColor
+												elseif child6.Name == "HealthBarOuter" then
+													child6.Visible = tbl12.ESP.healthBar
+													HealthBar = child6:FindFirstChild("HealthBar")
+
+													if HealthBar then
+														HealthBar.Size = UDim2.new(1, 0, v12, 0)
+													end
+												elseif child6.Name == "Box" then
+													child6.Visible =
+														tbl12.ESP.box and tbl12.ESP.boxStyle == "Full"
+													UIStroke = child6:FindFirstChildOfClass("UIStroke")
+
+													if UIStroke then
+														UIStroke.Color = tbl12.ESP.boxColor
+													end
+
+													for _, child7 in ipairs(child6:GetChildren()) do
+														if child7.Name == "Fill" then
+															child7.Visible = tbl12.ESP.fillBox
+															child7.BackgroundColor3 = tbl12.ESP.filledColor
+														elseif child7.Name:sub(1, 6) == "Corner" then
+															child7.Visible =
+																tbl12.ESP.box and tbl12.ESP.boxStyle == "Corner"
+															child7.BackgroundColor3 = tbl12.ESP.boxColor
+
+															if child7.Name ~= "CornerTL" then
+																if child7.Name ~= "CornerTR" then
+																	child7.Size = UDim2.fromOffset(2, 6)
+																	continue
+																end
+															end
+
+															child7.Size = UDim2.fromOffset(6, 2)
+														end
+													end
+												end
+											end
+
+-- https://leakd.fr
+											if v2.tracer then
+												if v2.tracer.Parent then
+													v13,
+													v14 = CurrentCamera:WorldToViewportPoint(v1.hrp.Position)
+													v15 = v13
+
+													if v14 then
+														if not (v15.Z <= 0) then
+															vector22 = Vector2.new(v15.X, v15.Y)
+
+															if vector22 and tbl12.ESP.tracer then
+																if tbl12.ESP.tracerOrigin == "Bottom" then
+																	vector23 = Vector2.new(
+																		CurrentCamera.ViewportSize.X / 2,
+																		CurrentCamera.ViewportSize.Y
+																	)
+																elseif tbl12.ESP.tracerOrigin == "Center" then
+																	vector23 = Vector2.new(
+																		CurrentCamera.ViewportSize.X / 2,
+																		CurrentCamera.ViewportSize.Y / 2
+																	)
+																else
+																	vector23 = Vector2.new(CurrentCamera.ViewportSize.X / 2, 0)
+																end
+
+																vector22Ref = vector22
+
+																if tbl12.ESP.tracerTarget == "Head" then
+																	if v1.head then
+																		v16,
+																		v17 = CurrentCamera:WorldToViewportPoint(v1.head.Position)
+																		v18 = v16
+
+																		if v17 then
+																			if not (v18.Z <= 0) then
+																				vector24 = Vector2.new(v18.X, v18.Y)
+
+																				if vector24 then
+																					vector22Ref = vector24
+																				end
+
+																				v19 = vector22Ref - vector23
+																				v2.tracer.Position = UDim2.fromOffset(
+																					(vector23.X + vector22Ref.X) / 2,
+																					(vector23.Y + vector22Ref.Y) / 2
+																				)
+																				v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																				v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																				v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																				v2.tracer.Visible = true
+
+																				if tbl12.ESP.skeleton then
+																					func36(v2, v1)
+																				end
+
+																				continue
+																			end
+																		end
+
+																		vector24 = nil
+
+																		if vector24 then
+																			vector22Ref = vector24
+																		end
+																	end
+																end
+
+																v19 = vector22Ref - vector23
+																v2.tracer.Position = UDim2.fromOffset(
+																	(vector23.X + vector22Ref.X) / 2,
+																	(vector23.Y + vector22Ref.Y) / 2
+																)
+																v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																v2.tracer.Visible = true
+															else
+																v2.tracer.Visible = false
+															end
+
+															if tbl12.ESP.skeleton then
+																func36(v2, v1)
+															end
+
+															continue
+														end
+													end
+
+													vector22 = nil
+
+													if vector22 and tbl12.ESP.tracer then
+														if tbl12.ESP.tracerOrigin == "Bottom" then
+															vector23 = Vector2.new(
+																CurrentCamera.ViewportSize.X / 2,
+																CurrentCamera.ViewportSize.Y
+															)
+														elseif tbl12.ESP.tracerOrigin == "Center" then
+															vector23 = Vector2.new(
+																CurrentCamera.ViewportSize.X / 2,
+																CurrentCamera.ViewportSize.Y / 2
+															)
+														else
+															vector23 = Vector2.new(CurrentCamera.ViewportSize.X / 2, 0)
+														end
+
+														vector22Ref = vector22
+
+														if tbl12.ESP.tracerTarget == "Head" then
+															if v1.head then
+																v16,
+																v17 = CurrentCamera:WorldToViewportPoint(v1.head.Position)
+																v18 = v16
+
+																if v17 then
+																	if not (v18.Z <= 0) then
+																		vector24 = Vector2.new(v18.X, v18.Y)
+
+																		if vector24 then
+																			vector22Ref = vector24
+																		end
+
+																		v19 = vector22Ref - vector23
+																		v2.tracer.Position = UDim2.fromOffset(
+																			(vector23.X + vector22Ref.X) / 2,
+																			(vector23.Y + vector22Ref.Y) / 2
+																		)
+																		v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																		v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																		v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																		v2.tracer.Visible = true
+
+																		if tbl12.ESP.skeleton then
+																			func36(v2, v1)
+																		end
+
+																		continue
+																	end
+																end
+
+																vector24 = nil
+
+																if vector24 then
+																	vector22Ref = vector24
+																end
+															end
+														end
+
+														v19 = vector22Ref - vector23
+														v2.tracer.Position = UDim2.fromOffset(
+															(vector23.X + vector22Ref.X) / 2,
+															(vector23.Y + vector22Ref.Y) / 2
+														)
+														v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+														v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+														v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+														v2.tracer.Visible = true
+													else
+														v2.tracer.Visible = false
+													end
+												end
+											end
+
+											if tbl12.ESP.skeleton then
+												func36(v2, v1)
+											end
+
+											continue
+										end
+									end
+
+									Position = v1.hrp.Position + Vector3.new(0, 1.5, 0)
+									v3, v4 = CurrentCamera:WorldToViewportPoint(Position)
+									v5 = v3
+
+									if v4 then
+										if not (v5.Z <= 0) then
+											vector2 = Vector2.new(v5.X, v5.Y)
+											v6 = v1.hrp.Position - Vector3.new(0, 2.5, 0)
+											v7, v8 = CurrentCamera:WorldToViewportPoint(v6)
+											v9 = v7
+
+											if v8 then
+												if not (v9.Z <= 0) then
+													vector21 = Vector2.new(v9.X, v9.Y)
+
+													if vector2 and vector21 then
+														v10 = math.abs(vector21.Y - vector2.Y)
+														v11 = v10 * 0.5
+
+														if v10 < 4 then
+															v10 = 4
+														end
+
+														v2.gui.Size = UDim2.fromOffset(v11, v10)
+														v2.gui.StudsOffset = Vector3.new(0, 0, 0)
+													end
+
+													v12 = math.clamp(v1.hum.Health / v1.hum.MaxHealth, 0, 1)
+
+													for _, child8 in ipairs(v2.gui:GetChildren()) do
+														if child8.Name == "Name" then
+															child8.Text = v1.plr.Name
+															child8.TextColor3 = tbl12.ESP.nameColor
+															child8.Visible = tbl12.ESP.name
+														elseif child8.Name == "HP" then
+															child8.Text = "HP: " .. math.floor(v1.hum.Health)
+															child8.Visible = tbl12.ESP.health
+														elseif child8.Name == "Dist" then
+															child8.Text = math.floor(Magnitude) .. "m"
+															child8.Visible = tbl12.ESP.dist
+														elseif child8.Name == "Weapon" then
+															Tool = v1.char:FindFirstChildOfClass("Tool")
+															if Tool then
+																child8.Text = Tool.Name
+																child8.Visible = tbl12.ESP.weapon
+															else
+																child8.Visible = false
+															end
+														elseif child8.Name == "HeadDot" then
+															child8.Visible = tbl12.ESP.headDot
+															child8.BackgroundColor3 = tbl12.ESP.boxColor
+														elseif child8.Name == "HealthBarOuter" then
+															child8.Visible = tbl12.ESP.healthBar
+															HealthBar = child8:FindFirstChild("HealthBar")
+
+															if HealthBar then
+																HealthBar.Size = UDim2.new(1, 0, v12, 0)
+															end
+														elseif child8.Name == "Box" then
+															child8.Visible =
+																tbl12.ESP.box and tbl12.ESP.boxStyle == "Full"
+															UIStroke = child8:FindFirstChildOfClass("UIStroke")
+
+															if UIStroke then
+																UIStroke.Color = tbl12.ESP.boxColor
+															end
+
+															for _, child9 in ipairs(child8:GetChildren()) do
+																if child9.Name == "Fill" then
+																	child9.Visible = tbl12.ESP.fillBox
+																	child9.BackgroundColor3 = tbl12.ESP.filledColor
+																elseif child9.Name:sub(1, 6) == "Corner" then
+																	child9.Visible =
+																		tbl12.ESP.box and tbl12.ESP.boxStyle == "Corner"
+																	child9.BackgroundColor3 = tbl12.ESP.boxColor
+
+																	if child9.Name ~= "CornerTL" then
+																		if child9.Name ~= "CornerTR" then
+																			child9.Size = UDim2.fromOffset(2, 6)
+																			continue
+																		end
+																	end
+
+																	child9.Size = UDim2.fromOffset(6, 2)
+																end
+															end
+														end
+													end
+
+													if v2.tracer then
+														if v2.tracer.Parent then
+															v13,
+															v14 = CurrentCamera:WorldToViewportPoint(v1.hrp.Position)
+															v15 = v13
+
+															if v14 then
+																if not (v15.Z <= 0) then
+																	vector22 = Vector2.new(v15.X, v15.Y)
+
+																	if vector22 and tbl12.ESP.tracer then
+																		if tbl12.ESP.tracerOrigin == "Bottom" then
+																			vector23 = Vector2.new(
+																				CurrentCamera.ViewportSize.X / 2,
+																				CurrentCamera.ViewportSize.Y
+																			)
+																		elseif tbl12.ESP.tracerOrigin == "Center" then
+																			vector23 = Vector2.new(
+																				CurrentCamera.ViewportSize.X / 2,
+																				CurrentCamera.ViewportSize.Y / 2
+																			)
+																		else
+																			vector23 = Vector2.new(CurrentCamera.ViewportSize.X / 2, 0)
+																		end
+
+																		vector22Ref = vector22
+
+																		if tbl12.ESP.tracerTarget == "Head" then
+																			if v1.head then
+																				v16,
+																				v17 = CurrentCamera:WorldToViewportPoint(v1.head.Position)
+																				v18 = v16
+
+																				if v17 then
+																					if not (v18.Z <= 0) then
+																						vector24 = Vector2.new(v18.X, v18.Y)
+
+																						if vector24 then
+																							vector22Ref = vector24
+																						end
+
+																						v19 = vector22Ref - vector23
+																						v2.tracer.Position = UDim2.fromOffset(
+																							(vector23.X + vector22Ref.X) / 2,
+																							(vector23.Y + vector22Ref.Y) / 2
+																						)
+																						v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																						v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																						v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																						v2.tracer.Visible = true
+
+																						if tbl12.ESP.skeleton then
+																							func36(v2, v1)
+																						end
+
+																						continue
+																					end
+																				end
+
+																				vector24 = nil
+
+																				if vector24 then
+																					vector22Ref = vector24
+																				end
+																			end
+																		end
+
+																		v19 = vector22Ref - vector23
+																		v2.tracer.Position = UDim2.fromOffset(
+																			(vector23.X + vector22Ref.X) / 2,
+																			(vector23.Y + vector22Ref.Y) / 2
+																		)
+																		v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																		v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																		v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																		v2.tracer.Visible = true
+																	else
+																		v2.tracer.Visible = false
+																	end
+
+																	if tbl12.ESP.skeleton then
+																		func36(v2, v1)
+																	end
+
+																	continue
+																end
+															end
+
+															vector22 = nil
+
+															if vector22 and tbl12.ESP.tracer then
+																if tbl12.ESP.tracerOrigin == "Bottom" then
+																	vector23 = Vector2.new(
+																		CurrentCamera.ViewportSize.X / 2,
+																		CurrentCamera.ViewportSize.Y
+																	)
+																elseif tbl12.ESP.tracerOrigin == "Center" then
+																	vector23 = Vector2.new(
+																		CurrentCamera.ViewportSize.X / 2,
+																		CurrentCamera.ViewportSize.Y / 2
+																	)
+																else
+																	vector23 = Vector2.new(CurrentCamera.ViewportSize.X / 2, 0)
+																end
+
+																vector22Ref = vector22
+
+																if tbl12.ESP.tracerTarget == "Head" then
+																	if v1.head then
+																		v16,
+																		v17 = CurrentCamera:WorldToViewportPoint(v1.head.Position)
+																		v18 = v16
+
+																		if v17 then
+																			if not (v18.Z <= 0) then
+																				vector24 = Vector2.new(v18.X, v18.Y)
+
+																				if vector24 then
+																					vector22Ref = vector24
+																				end
+
+																				v19 = vector22Ref - vector23
+																				v2.tracer.Position = UDim2.fromOffset(
+																					(vector23.X + vector22Ref.X) / 2,
+																					(vector23.Y + vector22Ref.Y) / 2
+																				)
+																				v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																				v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																				v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																				v2.tracer.Visible = true
+
+																				if tbl12.ESP.skeleton then
+																					func36(v2, v1)
+																				end
+
+																				continue
+																			end
+																		end
+
+																		vector24 = nil
+
+																		if vector24 then
+																			vector22Ref = vector24
+																		end
+																	end
+																end
+
+																v19 = vector22Ref - vector23
+																v2.tracer.Position = UDim2.fromOffset(
+																	(vector23.X + vector22Ref.X) / 2,
+																	(vector23.Y + vector22Ref.Y) / 2
+																)
+																v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																v2.tracer.Visible = true
+															else
+																v2.tracer.Visible = false
+															end
+														end
+													end
+
+													if tbl12.ESP.skeleton then
+														func36(v2, v1)
+													end
+
+													continue
+												end
+											end
+
+											vector21 = nil
+
+											if vector2 and vector21 then
+												v10 = math.abs(vector21.Y - vector2.Y)
+												v11 = v10 * 0.5
+
+												if v10 < 4 then
+													v10 = 4
+												end
+
+												v2.gui.Size = UDim2.fromOffset(v11, v10)
+												v2.gui.StudsOffset = Vector3.new(0, 0, 0)
+											end
+
+											v12 = math.clamp(v1.hum.Health / v1.hum.MaxHealth, 0, 1)
+
+											for _, child10 in ipairs(v2.gui:GetChildren()) do
+												if child10.Name == "Name" then
+													child10.Text = v1.plr.Name
+													child10.TextColor3 = tbl12.ESP.nameColor
+													child10.Visible = tbl12.ESP.name
+												elseif child10.Name == "HP" then
+													child10.Text = "HP: " .. math.floor(v1.hum.Health)
+													child10.Visible = tbl12.ESP.health
+												elseif child10.Name == "Dist" then
+													child10.Text = math.floor(Magnitude) .. "m"
+													child10.Visible = tbl12.ESP.dist
+												elseif child10.Name == "Weapon" then
+													Tool = v1.char:FindFirstChildOfClass("Tool")
+													if Tool then
+														child10.Text = Tool.Name
+														child10.Visible = tbl12.ESP.weapon
+													else
+														child10.Visible = false
+													end
+												elseif child10.Name == "HeadDot" then
+													child10.Visible = tbl12.ESP.headDot
+													child10.BackgroundColor3 = tbl12.ESP.boxColor
+												elseif child10.Name == "HealthBarOuter" then
+													child10.Visible = tbl12.ESP.healthBar
+													HealthBar = child10:FindFirstChild("HealthBar")
+
+													if HealthBar then
+														HealthBar.Size = UDim2.new(1, 0, v12, 0)
+													end
+												elseif child10.Name == "Box" then
+													child10.Visible =
+														tbl12.ESP.box and tbl12.ESP.boxStyle == "Full"
+													UIStroke = child10:FindFirstChildOfClass("UIStroke")
+
+													if UIStroke then
+														UIStroke.Color = tbl12.ESP.boxColor
+													end
+
+													for _, child11 in ipairs(child10:GetChildren()) do
+														if child11.Name == "Fill" then
+															child11.Visible = tbl12.ESP.fillBox
+															child11.BackgroundColor3 = tbl12.ESP.filledColor
+														elseif child11.Name:sub(1, 6) == "Corner" then
+															child11.Visible =
+																tbl12.ESP.box and tbl12.ESP.boxStyle == "Corner"
+															child11.BackgroundColor3 = tbl12.ESP.boxColor
+
+															if child11.Name ~= "CornerTL" then
+																if child11.Name ~= "CornerTR" then
+																	child11.Size = UDim2.fromOffset(2, 6)
+																	continue
+																end
+															end
+
+															child11.Size = UDim2.fromOffset(6, 2)
+														end
+													end
+												end
+											end
+
+											if v2.tracer then
+												if v2.tracer.Parent then
+													v13,
+													v14 = CurrentCamera:WorldToViewportPoint(v1.hrp.Position)
+													v15 = v13
+
+													if v14 then
+														if not (v15.Z <= 0) then
+															vector22 = Vector2.new(v15.X, v15.Y)
+
+															if vector22 and tbl12.ESP.tracer then
+																if tbl12.ESP.tracerOrigin == "Bottom" then
+																	vector23 = Vector2.new(
+																		CurrentCamera.ViewportSize.X / 2,
+																		CurrentCamera.ViewportSize.Y
+																	)
+																elseif tbl12.ESP.tracerOrigin == "Center" then
+																	vector23 = Vector2.new(
+																		CurrentCamera.ViewportSize.X / 2,
+																		CurrentCamera.ViewportSize.Y / 2
+																	)
+																else
+																	vector23 = Vector2.new(CurrentCamera.ViewportSize.X / 2, 0)
+																end
+
+																vector22Ref = vector22
+
+																if tbl12.ESP.tracerTarget == "Head" then
+																	if v1.head then
+																		v16,
+																		v17 = CurrentCamera:WorldToViewportPoint(v1.head.Position)
+																		v18 = v16
+
+																		if v17 then
+																			if not (v18.Z <= 0) then
+																				vector24 = Vector2.new(v18.X, v18.Y)
+
+																				if vector24 then
+																					vector22Ref = vector24
+																				end
+
+																				v19 = vector22Ref - vector23
+																				v2.tracer.Position = UDim2.fromOffset(
+																					(vector23.X + vector22Ref.X) / 2,
+																					(vector23.Y + vector22Ref.Y) / 2
+																				)
+																				v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																				v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																				v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																				v2.tracer.Visible = true
+
+																				if tbl12.ESP.skeleton then
+																					func36(v2, v1)
+																				end
+
+																				continue
+																			end
+																		end
+
+																		vector24 = nil
+
+																		if vector24 then
+																			vector22Ref = vector24
+																		end
+																	end
+																end
+
+																v19 = vector22Ref - vector23
+																v2.tracer.Position = UDim2.fromOffset(
+																	(vector23.X + vector22Ref.X) / 2,
+																	(vector23.Y + vector22Ref.Y) / 2
+																)
+																v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																v2.tracer.Visible = true
+															else
+																v2.tracer.Visible = false
+															end
+
+															if tbl12.ESP.skeleton then
+																func36(v2, v1)
+															end
+
+															continue
+														end
+													end
+
+													vector22 = nil
+
+													if vector22 and tbl12.ESP.tracer then
+														if tbl12.ESP.tracerOrigin == "Bottom" then
+															vector23 = Vector2.new(
+																CurrentCamera.ViewportSize.X / 2,
+																CurrentCamera.ViewportSize.Y
+															)
+														elseif tbl12.ESP.tracerOrigin == "Center" then
+															vector23 = Vector2.new(
+																CurrentCamera.ViewportSize.X / 2,
+																CurrentCamera.ViewportSize.Y / 2
+															)
+														else
+															vector23 = Vector2.new(CurrentCamera.ViewportSize.X / 2, 0)
+														end
+
+														vector22Ref = vector22
+
+														if tbl12.ESP.tracerTarget == "Head" then
+															if v1.head then
+																v16,
+																v17 = CurrentCamera:WorldToViewportPoint(v1.head.Position)
+																v18 = v16
+
+																if v17 then
+																	if not (v18.Z <= 0) then
+																		vector24 = Vector2.new(v18.X, v18.Y)
+
+																		if vector24 then
+																			vector22Ref = vector24
+																		end
+
+																		v19 = vector22Ref - vector23
+																		v2.tracer.Position = UDim2.fromOffset(
+																			(vector23.X + vector22Ref.X) / 2,
+																			(vector23.Y + vector22Ref.Y) / 2
+																		)
+																		v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																		v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																		v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																		v2.tracer.Visible = true
+
+																		if tbl12.ESP.skeleton then
+																			func36(v2, v1)
+																		end
+
+																		continue
+																	end
+																end
+
+																vector24 = nil
+
+																if vector24 then
+																	vector22Ref = vector24
+																end
+															end
+														end
+
+														v19 = vector22Ref - vector23
+														v2.tracer.Position = UDim2.fromOffset(
+															(vector23.X + vector22Ref.X) / 2,
+															(vector23.Y + vector22Ref.Y) / 2
+														)
+														v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+														v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+														v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+														v2.tracer.Visible = true
+													else
+														v2.tracer.Visible = false
+													end
+												end
+											end
+
+											if tbl12.ESP.skeleton then
+												func36(v2, v1)
+											end
+
+											continue
+										end
+									end
+
+									vector2 = nil
+									v6 = v1.hrp.Position - Vector3.new(0, 2.5, 0)
+									v7, v8 = CurrentCamera:WorldToViewportPoint(v6)
+									v9 = v7
+
+									if v8 then
+										if not (v9.Z <= 0) then
+											vector21 = Vector2.new(v9.X, v9.Y)
+
+											if vector2 and vector21 then
+												v10 = math.abs(vector21.Y - vector2.Y)
+												v11 = v10 * 0.5
+
+												if v10 < 4 then
+													v10 = 4
+												end
+
+												v2.gui.Size = UDim2.fromOffset(v11, v10)
+												v2.gui.StudsOffset = Vector3.new(0, 0, 0)
+											end
+
+											v12 = math.clamp(v1.hum.Health / v1.hum.MaxHealth, 0, 1)
+
+											for _, child12 in ipairs(v2.gui:GetChildren()) do
+												if child12.Name == "Name" then
+													child12.Text = v1.plr.Name
+													child12.TextColor3 = tbl12.ESP.nameColor
+													child12.Visible = tbl12.ESP.name
+												elseif child12.Name == "HP" then
+													child12.Text = "HP: " .. math.floor(v1.hum.Health)
+													child12.Visible = tbl12.ESP.health
+												elseif child12.Name == "Dist" then
+													child12.Text = math.floor(Magnitude) .. "m"
+													child12.Visible = tbl12.ESP.dist
+												elseif child12.Name == "Weapon" then
+													Tool = v1.char:FindFirstChildOfClass("Tool")
+													if Tool then
+														child12.Text = Tool.Name
+														child12.Visible = tbl12.ESP.weapon
+													else
+														child12.Visible = false
+													end
+												elseif child12.Name == "HeadDot" then
+													child12.Visible = tbl12.ESP.headDot
+													child12.BackgroundColor3 = tbl12.ESP.boxColor
+												elseif child12.Name == "HealthBarOuter" then
+													child12.Visible = tbl12.ESP.healthBar
+													HealthBar = child12:FindFirstChild("HealthBar")
+
+													if HealthBar then
+														HealthBar.Size = UDim2.new(1, 0, v12, 0)
+													end
+												elseif child12.Name == "Box" then
+													child12.Visible =
+														tbl12.ESP.box and tbl12.ESP.boxStyle == "Full"
+													UIStroke = child12:FindFirstChildOfClass("UIStroke")
+
+													if UIStroke then
+														UIStroke.Color = tbl12.ESP.boxColor
+													end
+
+													for _, child13 in ipairs(child12:GetChildren()) do
+														if child13.Name == "Fill" then
+															child13.Visible = tbl12.ESP.fillBox
+															child13.BackgroundColor3 = tbl12.ESP.filledColor
+														elseif child13.Name:sub(1, 6) == "Corner" then
+															child13.Visible =
+																tbl12.ESP.box and tbl12.ESP.boxStyle == "Corner"
+															child13.BackgroundColor3 = tbl12.ESP.boxColor
+
+															if child13.Name ~= "CornerTL" then
+																if child13.Name ~= "CornerTR" then
+																	child13.Size = UDim2.fromOffset(2, 6)
+																	continue
+																end
+															end
+
+															child13.Size = UDim2.fromOffset(6, 2)
+														end
+													end
+												end
+											end
+
+											if v2.tracer then
+												if v2.tracer.Parent then
+													v13,
+													v14 = CurrentCamera:WorldToViewportPoint(v1.hrp.Position)
+													v15 = v13
+
+													if v14 then
+														if not (v15.Z <= 0) then
+															vector22 = Vector2.new(v15.X, v15.Y)
+
+															if vector22 and tbl12.ESP.tracer then
+																if tbl12.ESP.tracerOrigin == "Bottom" then
+																	vector23 = Vector2.new(
+																		CurrentCamera.ViewportSize.X / 2,
+																		CurrentCamera.ViewportSize.Y
+																	)
+																elseif tbl12.ESP.tracerOrigin == "Center" then
+																	vector23 = Vector2.new(
+																		CurrentCamera.ViewportSize.X / 2,
+																		CurrentCamera.ViewportSize.Y / 2
+																	)
+																else
+																	vector23 = Vector2.new(CurrentCamera.ViewportSize.X / 2, 0)
+																end
+
+																vector22Ref = vector22
+
+																if tbl12.ESP.tracerTarget == "Head" then
+																	if v1.head then
+																		v16,
+																		v17 = CurrentCamera:WorldToViewportPoint(v1.head.Position)
+																		v18 = v16
+
+																		if v17 then
+																			if not (v18.Z <= 0) then
+																				vector24 = Vector2.new(v18.X, v18.Y)
+
+																				if vector24 then
+																					vector22Ref = vector24
+																				end
+
+																				v19 = vector22Ref - vector23
+																				v2.tracer.Position = UDim2.fromOffset(
+																					(vector23.X + vector22Ref.X) / 2,
+																					(vector23.Y + vector22Ref.Y) / 2
+																				)
+																				v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																				v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																				v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																				v2.tracer.Visible = true
+
+																				if tbl12.ESP.skeleton then
+																					func36(v2, v1)
+																				end
+
+																				continue
+																			end
+																		end
+
+																		vector24 = nil
+
+																		if vector24 then
+																			vector22Ref = vector24
+																		end
+																	end
+																end
+
+																v19 = vector22Ref - vector23
+																v2.tracer.Position = UDim2.fromOffset(
+																	(vector23.X + vector22Ref.X) / 2,
+																	(vector23.Y + vector22Ref.Y) / 2
+																)
+																v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																v2.tracer.Visible = true
+															else
+																v2.tracer.Visible = false
+															end
+
+															if tbl12.ESP.skeleton then
+																func36(v2, v1)
+															end
+
+															continue
+														end
+													end
+
+													vector22 = nil
+
+													if vector22 and tbl12.ESP.tracer then
+														if tbl12.ESP.tracerOrigin == "Bottom" then
+															vector23 = Vector2.new(
+																CurrentCamera.ViewportSize.X / 2,
+																CurrentCamera.ViewportSize.Y
+															)
+														elseif tbl12.ESP.tracerOrigin == "Center" then
+															vector23 = Vector2.new(
+																CurrentCamera.ViewportSize.X / 2,
+																CurrentCamera.ViewportSize.Y / 2
+															)
+														else
+															vector23 = Vector2.new(CurrentCamera.ViewportSize.X / 2, 0)
+														end
+
+														vector22Ref = vector22
+
+														if tbl12.ESP.tracerTarget == "Head" then
+															if v1.head then
+																v16,
+																v17 = CurrentCamera:WorldToViewportPoint(v1.head.Position)
+																v18 = v16
+
+																if v17 then
+																	if not (v18.Z <= 0) then
+																		vector24 = Vector2.new(v18.X, v18.Y)
+
+																		if vector24 then
+																			vector22Ref = vector24
+																		end
+
+																		v19 = vector22Ref - vector23
+																		v2.tracer.Position = UDim2.fromOffset(
+																			(vector23.X + vector22Ref.X) / 2,
+																			(vector23.Y + vector22Ref.Y) / 2
+																		)
+																		v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																		v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																		v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																		v2.tracer.Visible = true
+
+																		if tbl12.ESP.skeleton then
+																			func36(v2, v1)
+																		end
+
+																		continue
+																	end
+																end
+
+																vector24 = nil
+
+																if vector24 then
+																	vector22Ref = vector24
+																end
+															end
+														end
+
+														v19 = vector22Ref - vector23
+														v2.tracer.Position = UDim2.fromOffset(
+															(vector23.X + vector22Ref.X) / 2,
+															(vector23.Y + vector22Ref.Y) / 2
+														)
+														v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+														v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+														v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+														v2.tracer.Visible = true
+													else
+														v2.tracer.Visible = false
+													end
+												end
+											end
+
+											if tbl12.ESP.skeleton then
+												func36(v2, v1)
+											end
+
+											continue
+										end
+									end
+
+									vector21 = nil
+
+									if vector2 and vector21 then
+										v10 = math.abs(vector21.Y - vector2.Y)
+										v11 = v10 * 0.5
+
+										if v10 < 4 then
+											v10 = 4
+										end
+
+										v2.gui.Size = UDim2.fromOffset(v11, v10)
+										v2.gui.StudsOffset = Vector3.new(0, 0, 0)
+									end
+
+									v12 = math.clamp(v1.hum.Health / v1.hum.MaxHealth, 0, 1)
+
+									for _, child14 in ipairs(v2.gui:GetChildren()) do
+										if child14.Name == "Name" then
+											child14.Text = v1.plr.Name
+											child14.TextColor3 = tbl12.ESP.nameColor
+											child14.Visible = tbl12.ESP.name
+										elseif child14.Name == "HP" then
+											child14.Text = "HP: " .. math.floor(v1.hum.Health)
+											child14.Visible = tbl12.ESP.health
+										elseif child14.Name == "Dist" then
+											child14.Text = math.floor(Magnitude) .. "m"
+											child14.Visible = tbl12.ESP.dist
+										elseif child14.Name == "Weapon" then
+											Tool = v1.char:FindFirstChildOfClass("Tool")
+											if Tool then
+												child14.Text = Tool.Name
+												child14.Visible = tbl12.ESP.weapon
+											else
+												child14.Visible = false
+											end
+										elseif child14.Name == "HeadDot" then
+											child14.Visible = tbl12.ESP.headDot
+											child14.BackgroundColor3 = tbl12.ESP.boxColor
+										elseif child14.Name == "HealthBarOuter" then
+											child14.Visible = tbl12.ESP.healthBar
+											HealthBar = child14:FindFirstChild("HealthBar")
+
+											if HealthBar then
+												HealthBar.Size = UDim2.new(1, 0, v12, 0)
+											end
+										elseif child14.Name == "Box" then
+											child14.Visible =
+												tbl12.ESP.box and tbl12.ESP.boxStyle == "Full"
+											UIStroke = child14:FindFirstChildOfClass("UIStroke")
+
+											if UIStroke then
+												UIStroke.Color = tbl12.ESP.boxColor
+											end
+
+											for _, child15 in ipairs(child14:GetChildren()) do
+												if child15.Name == "Fill" then
+													child15.Visible = tbl12.ESP.fillBox
+													child15.BackgroundColor3 = tbl12.ESP.filledColor
+												elseif child15.Name:sub(1, 6) == "Corner" then
+													child15.Visible =
+														tbl12.ESP.box and tbl12.ESP.boxStyle == "Corner"
+													child15.BackgroundColor3 = tbl12.ESP.boxColor
+
+													if child15.Name ~= "CornerTL" then
+														if child15.Name ~= "CornerTR" then
+															child15.Size = UDim2.fromOffset(2, 6)
+															continue
+														end
+													end
+
+													child15.Size = UDim2.fromOffset(6, 2)
+												end
+											end
+										end
+									end
+
+									if v2.tracer then
+										if v2.tracer.Parent then
+											v13,
+											v14 = CurrentCamera:WorldToViewportPoint(v1.hrp.Position)
+											v15 = v13
+
+											if v14 then
+												if not (v15.Z <= 0) then
+													vector22 = Vector2.new(v15.X, v15.Y)
+
+													if vector22 and tbl12.ESP.tracer then
+														if tbl12.ESP.tracerOrigin == "Bottom" then
+															vector23 = Vector2.new(
+																CurrentCamera.ViewportSize.X / 2,
+																CurrentCamera.ViewportSize.Y
+															)
+														elseif tbl12.ESP.tracerOrigin == "Center" then
+															vector23 = Vector2.new(
+																CurrentCamera.ViewportSize.X / 2,
+																CurrentCamera.ViewportSize.Y / 2
+															)
+														else
+															vector23 = Vector2.new(CurrentCamera.ViewportSize.X / 2, 0)
+														end
+
+														vector22Ref = vector22
+
+														if tbl12.ESP.tracerTarget == "Head" then
+															if v1.head then
+																v16,
+																v17 = CurrentCamera:WorldToViewportPoint(v1.head.Position)
+																v18 = v16
+
+																if v17 then
+																	if not (v18.Z <= 0) then
+																		vector24 = Vector2.new(v18.X, v18.Y)
+
+																		if vector24 then
+																			vector22Ref = vector24
+																		end
+
+																		v19 = vector22Ref - vector23
+																		v2.tracer.Position = UDim2.fromOffset(
+																			(vector23.X + vector22Ref.X) / 2,
+																			(vector23.Y + vector22Ref.Y) / 2
+																		)
+																		v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																		v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																		v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																		v2.tracer.Visible = true
+
+																		if tbl12.ESP.skeleton then
+																			func36(v2, v1)
+																		end
+
+																		continue
+																	end
+																end
+
+																vector24 = nil
+
+																if vector24 then
+																	vector22Ref = vector24
+																end
+															end
+														end
+
+														v19 = vector22Ref - vector23
+														v2.tracer.Position = UDim2.fromOffset(
+															(vector23.X + vector22Ref.X) / 2,
+															(vector23.Y + vector22Ref.Y) / 2
+														)
+														v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+														v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+														v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+														v2.tracer.Visible = true
+													else
+														v2.tracer.Visible = false
+													end
+
+													if tbl12.ESP.skeleton then
+														func36(v2, v1)
+													end
+
+													continue
+												end
+											end
+
+											vector22 = nil
+
+											if vector22 and tbl12.ESP.tracer then
+												if tbl12.ESP.tracerOrigin == "Bottom" then
+													vector23 = Vector2.new(
+														CurrentCamera.ViewportSize.X / 2,
+														CurrentCamera.ViewportSize.Y
+													)
+												elseif tbl12.ESP.tracerOrigin == "Center" then
+													vector23 = Vector2.new(
+														CurrentCamera.ViewportSize.X / 2,
+														CurrentCamera.ViewportSize.Y / 2
+													)
+												else
+													vector23 = Vector2.new(CurrentCamera.ViewportSize.X / 2, 0)
+												end
+
+												vector22Ref = vector22
+
+												if tbl12.ESP.tracerTarget == "Head" then
+													if v1.head then
+														v16,
+														v17 = CurrentCamera:WorldToViewportPoint(v1.head.Position)
+														v18 = v16
+
+														if v17 then
+															if not (v18.Z <= 0) then
+																vector24 = Vector2.new(v18.X, v18.Y)
+
+																if vector24 then
+																	vector22Ref = vector24
+																end
+
+																v19 = vector22Ref - vector23
+																v2.tracer.Position = UDim2.fromOffset(
+																	(vector23.X + vector22Ref.X) / 2,
+																	(vector23.Y + vector22Ref.Y) / 2
+																)
+																v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+																v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+																v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+																v2.tracer.Visible = true
+
+																if tbl12.ESP.skeleton then
+																	func36(v2, v1)
+																end
+
+																continue
+															end
+														end
+
+														vector24 = nil
+
+														if vector24 then
+															vector22Ref = vector24
+														end
+													end
+												end
+
+												v19 = vector22Ref - vector23
+												v2.tracer.Position = UDim2.fromOffset(
+													(vector23.X + vector22Ref.X) / 2,
+													(vector23.Y + vector22Ref.Y) / 2
+												)
+												v2.tracer.Size = UDim2.fromOffset(v19.Magnitude, 1)
+												v2.tracer.Rotation = math.deg(math.atan2(v19.Y, v19.X))
+												v2.tracer.BackgroundColor3 = tbl12.ESP.tracerColor
+												v2.tracer.Visible = true
+											else
+												v2.tracer.Visible = false
+											end
+										end
+									end
+
+									if tbl12.ESP.skeleton then
+										func36(v2, v1)
+									end
+								end
+							end
+
+							continue
+						end
+					end
+
+					if tbl12.ESP.objs[v1.char] then
+						tbl12.ESP.objs[v1.char].gui.Enabled = false
+					end
+				end
+
+				for k in pairs(tbl12.ESP.objs) do
+					if not tbl[k] then
+						func35(k)
+					end
+				end
+
+				task.wait(0.05)
+			end
+			for k1 in pairs(tbl12.ESP.objs) do
+				func35(k1)
+			end
+		end
+
+		tbl.cleanups[#tbl.cleanups + 1] = function()
+			for k in pairs(tbl12.ESP.objs) do
+				func35(k)
+			end
+		end
+
+		local function func38()
+			if tbl12.Skin.applyRemote then
+				pcall(function()
+					tbl12.Skin.applyRemote:FireServer(
+						{
+							Type = "Skin",
+							Arms = tbl12.Skin.arms,
+							Melee = tbl12.Skin.melee,
+							Announcer = tbl12.Skin.announcer,
+							Camo = tbl12.Skin.camo
+						}
+					)
+				end)
+				return
+			end
+
+			pcall(function()
+				local Menew = LocalPlayer.PlayerGui:FindFirstChild("Menew")
+				if Menew then
+					local v1 = getsenv(Menew.LocalScript)
+					if v1 and v1.ViewItems then
+						local v3
+
+						for _, v2 in pairs(getupvalues(v1.ViewItems)) do
+							if typeof(v2) == "table" then
+								if v2.Skins then
+									v3 = v2
+									break
+								end
+							end
+						end
+
+						if v3 then
+							if tbl12.Skin.arms ~= "" then
+								v3.Skins.Arms = tbl12.Skin.arms
+							end
+
+							if tbl12.Skin.melee ~= "" then
+								v3.Skins.Melee = tbl12.Skin.melee
+							end
+
+							if tbl12.Skin.announcer ~= "" then
+								v3.Skins.Announcer = tbl12.Skin.announcer
+							end
+						end
+					end
+				end
+			end)
+			pcall(function()
+				local UpdateInventory = ReplicatedStorage:FindFirstChild("UpdateInventory")
+				if UpdateInventory and UpdateInventory:IsA("RemoteEvent") then
+					UpdateInventory:FireServer()
+				end
+			end)
+		end
+
+		local function func39()
+			while tbl12.Misc.modCheck do
+				for _, player in ipairs(Players:GetPlayers()) do
+					if player ~= LocalPlayer then
+						if player.Character then
+							local chatTag = player:GetAttribute("ChatTag")
+							local chatTagRef = chatTag
+
+							if chatTag then
+								if chatTag:lower():find("mod") then
+									pcall(function()
+										LocalPlayer:Kick("Moderator detected: " .. player.Name)
+									end)
+									continue
+								end
+								chatTagRef = chatTag:lower():find("admin")
+							end
+
+							if chatTagRef then
+								pcall(function()
+									LocalPlayer:Kick("Moderator detected: " .. player.Name)
+								end)
+							end
+						end
+					end
+				end
+				task.wait(5)
+			end
+		end
+
+		local function func40()
+			local tbl = {
+				"FAM",
+				"BLXY",
+				"POKE",
+				"ROLVE",
+				"GARCELLO",
+				"ANNA",
+				"CBROX",
+				"D4WG",
+				"COMMUNITY",
+				"SANT",
+				"HEART",
+				"SKY",
+				"PIXEL",
+				"RETRO",
+				"WINTER",
+				"SPOOKY",
+				"BLOXY",
+				"GOLDEN",
+				"NEON",
+				"SHADOW",
+				"PRIME",
+				"SUMMER",
+				"EASTER"
+			}
+
+			local RedeemCode = ReplicatedStorage:FindFirstChild("RedeemCode")
+
+			if not RedeemCode then
+				for _, descendant in ipairs(ReplicatedStorage:GetDescendants()) do
+					if descendant:IsA("RemoteEvent") then
+						if not descendant.Name:lower():find("redeem") then
+							if not descendant.Name:lower():find("code") then
+								continue
+							end
+						end
+
+						RedeemCode = descendant
+						break
+					end
+				end
+			end
+
+			if not RedeemCode then
+				warn("[c6r6] Redeem remote not found.")
+				return
+			end
+
+			for _, v1 in ipairs(tbl) do
+				pcall(function()
+					RedeemCode:FireServer(v1)
+				end)
+				task.wait(0.5)
+			end
+		end
+
+		local Drawing = getgenv().Drawing
+
+		local function func41(color)
+			if not Drawing then
+				return nil
+			end
+
+			local v1 = Drawing.new("Circle")
+			v1.Thickness = 1
+			v1.Color = color
+			v1.Filled = false
+			v1.Visible = false
+			return v1
+		end
+
+		tbl12.Aim.circle = func41(tbl12.Aim.fovColor)
+		tbl12.Silent.circle = func41(tbl12.Silent.fovColor)
+		tbl12.Trigger.circle = func41(tbl12.Trigger.fovColor)
+
+		local function func42()
+			while not tbl.destroyed do
+				local MouseLocation = UserInputService:GetMouseLocation()
+
+				if tbl12.Aim.circle then
+					tbl12.Aim.circle.Visible = tbl12.Aim.on and tbl12.Aim.show
+					tbl12.Aim.circle.Radius = tbl12.Aim.fov
+					tbl12.Aim.circle.Position = MouseLocation
+					tbl12.Aim.circle.Color = tbl12.Aim.fovColor
+				end
+
+				if tbl12.Silent.circle then
+					tbl12.Silent.circle.Visible = tbl12.Silent.on and tbl12.Silent.show
+					tbl12.Silent.circle.Radius = tbl12.Silent.fov
+					tbl12.Silent.circle.Position = MouseLocation
+					tbl12.Silent.circle.Color = tbl12.Silent.fovColor
+				end
+
+				if tbl12.Trigger.circle then
+					tbl12.Trigger.circle.Visible = tbl12.Trigger.on and tbl12.Trigger.show
+					tbl12.Trigger.circle.Radius = tbl12.Trigger.fov
+					tbl12.Trigger.circle.Position = MouseLocation
+					tbl12.Trigger.circle.Color = tbl12.Trigger.fovColor
+				end
+
+				RunService.RenderStepped:Wait()
+			end
+		end
+
+		if not tbl.threads.circles then
+			tbl.threads.circles = task.spawn(func42)
+		end
+
+		tbl.cleanups[#tbl.cleanups + 1] = function()
+			if tbl12.Aim.circle then
+				tbl12.Aim.circle:Remove()
+			end
+
+			if tbl12.Silent.circle then
+				tbl12.Silent.circle:Remove()
+			end
+
+			if tbl12.Trigger.circle then
+				tbl12.Trigger.circle:Remove()
+			end
+		end
+
+		if not tbl.threads.gunmods then
+			tbl.threads.gunmods = task.spawn(func15)
+		end
+
+		local connection = UserInputService.InputBegan:Connect(function(input, gameProcessed)
+			if gameProcessed then
+				return
+			end
+			if tbl12.Aim.mode == "Hold" then
+				if input.KeyCode == Enum.KeyCode[tbl12.Aim.key] then
+					if not tbl12.Aim.on then
+						tbl12.Aim.on = true
+						if not tbl.threads.aim then
+							tbl.threads.aim = task.spawn(func11)
+						end
+					end
+				end
+			end
+		end)
+		tbl.conns[#tbl.conns + 1] = connection
+		local connection1 = UserInputService.InputEnded:Connect(function(input)
+			if tbl12.Aim.mode == "Hold" then
+				if input.KeyCode == Enum.KeyCode[tbl12.Aim.key] then
+					tbl12.Aim.on = false
+					tbl12.Aim.current = nil
+					func("aim")
+				end
+			end
+		end)
+		tbl.conns[#tbl.conns + 1] = connection1
+		local connection2 = LocalPlayer.Died:Connect(function()
+			local Session = tbl12.Session
+			Session.deaths = Session.deaths + 1
+		end)
+		tbl.conns[#tbl.conns + 1] = connection2
+		local combatTab = Window:CreateTab("Combat", nil)
+		local visualsTab = Window:CreateTab("Visuals", nil)
+		local skinChangerTab = Window:CreateTab("Skin Changer", nil)
+		local movementTab = Window:CreateTab("Movement", nil)
+		local worldTab = Window:CreateTab("World", nil)
+		local playerTab = Window:CreateTab("Player", nil)
+		local interfaceTab = Window:CreateTab("Interface", nil)
+		local miscTab = Window:CreateTab("Misc", nil)
+		combatTab:CreateSection("Aimbot")
+		combatTab:CreateToggle(
+			{
+				Name = "Enable Aimbot",
+				CurrentValue = false,
+				Flag = "aim_on",
+				Callback = function(value)
+					tbl12.Aim.on = value
+					if value then
+						if not tbl.threads.aim then
+							tbl.threads.aim = task.spawn(func11)
+						end
+					else
+						func("aim")
+						tbl12.Aim.current = nil
+					end
+				end,
+			}
+		)
+		combatTab:CreateSlider(
+			{
+				Name = "Aimbot FOV",
+				Range = {20, 800},
+				Increment = 5,
+				Suffix = "px",
+				CurrentValue = 120,
+				Flag = "aim_fov",
+				Callback = function(value)
+					tbl12.Aim.fov = value
+				end,
+			}
+		)
+		combatTab:CreateSlider(
+			{
+				Name = "Smoothness",
+				Range = {0.01, 1},
+				Increment = 0.01,
+				CurrentValue = 0.15,
+				Flag = "aim_smooth",
+				Callback = function(value)
+					tbl12.Aim.smooth = value
+				end,
+			}
+		)
+		combatTab:CreateDropdown(
+			{
+				Name = "Target Part",
+				Options = {"Head", "HumanoidRootPart"},
+				CurrentOption = {"Head"},
+				Flag = "aim_part",
+				Callback = function(value)
+					tbl12.Aim.part = value[1]
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "Wall Check",
+				CurrentValue = false,
+				Flag = "aim_wall",
+				Callback = function(value)
+					tbl12.Aim.wall = value
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "Sticky Target",
+				CurrentValue = false,
+				Flag = "aim_sticky",
+				Callback = function(value)
+					tbl12.Aim.sticky = value
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "Show FOV Circle",
+				CurrentValue = true,
+				Flag = "aim_show",
+				Callback = function(value)
+					tbl12.Aim.show = value
+				end,
+			}
+		)
+		combatTab:CreateColorPicker(
+			{
+				Name = "FOV Color",
+				Color = Color3.fromRGB(255, 80, 80),
+				Flag = "aim_color",
+				Callback = function(value)
+					tbl12.Aim.fovColor = value
+				end,
+			}
+		)
+		combatTab:CreateSlider(
+			{
+				Name = "Prediction",
+				Range = {0, 0.5},
+				Increment = 0.01,
+				CurrentValue = 0,
+				Flag = "aim_pred",
+				Callback = function(value)
+					tbl12.Aim.pred = value
+				end,
+			}
+		)
+		combatTab:CreateSlider(
+			{
+				Name = "Reaction Delay",
+				Range = {0, 0.5},
+				Increment = 0.01,
+				CurrentValue = 0,
+				Flag = "aim_react",
+				Callback = function(value)
+					tbl12.Aim.react = value
+				end,
+			}
+		)
+		combatTab:CreateDropdown(
+			{
+				Name = "Activation",
+				Options = {"Hold", "Toggle"},
+				CurrentOption = {"Toggle"},
+				Flag = "aim_mode",
+				Callback = function(value)
+					tbl12.Aim.mode = value[1]
+				end,
+			}
+		)
+		combatTab:CreateKeybind(
+			{
+				Name = "Aimbot Key",
+				CurrentKeybind = "E",
+				HoldToInteract = true,
+				Flag = "aim_key",
+				Callback = function(value)
+					tbl12.Aim.key = value
+				end,
+			}
+		)
+		combatTab:CreateSection("Silent Aim")
+		combatTab:CreateToggle(
+			{
+				Name = "Enable Silent Aim",
+				CurrentValue = false,
+				Flag = "sil_on",
+				Callback = function(value)
+					tbl12.Silent.on = value
+					if value then
+						func5()
+					else
+						func6()
+					end
+				end,
+			}
+		)
+		combatTab:CreateSlider(
+			{
+				Name = "Silent FOV",
+				Range = {20, 800},
+				Increment = 5,
+				Suffix = "px",
+				CurrentValue = 150,
+				Flag = "sil_fov",
+				Callback = function(value)
+					tbl12.Silent.fov = value
+				end,
+			}
+		)
+		combatTab:CreateDropdown(
+			{
+				Name = "Silent Part",
+				Options = {"Head", "HumanoidRootPart"},
+				CurrentOption = {"Head"},
+				Flag = "sil_part",
+				Callback = function(value)
+					tbl12.Silent.part = value[1]
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "Silent Wall Check",
+				CurrentValue = false,
+				Flag = "sil_wall",
+				Callback = function(value)
+					tbl12.Silent.wall = value
+				end,
+			}
+		)
+		combatTab:CreateSlider(
+			{
+				Name = "Hit Chance",
+				Range = {1, 100},
+				Increment = 1,
+				Suffix = "%",
+				CurrentValue = 100,
+				Flag = "sil_chance",
+				Callback = function(value)
+					tbl12.Silent.chance = value
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "Show Silent FOV",
+				CurrentValue = true,
+				Flag = "sil_show",
+				Callback = function(value)
+					tbl12.Silent.show = value
+				end,
+			}
+		)
+		combatTab:CreateColorPicker(
+			{
+				Name = "Silent FOV Color",
+				Color = Color3.fromRGB(80, 255, 80),
+				Flag = "sil_color",
+				Callback = function(value)
+					tbl12.Silent.fovColor = value
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "Magic Bullet",
+				CurrentValue = false,
+				Flag = "sil_magic",
+				Callback = function(value)
+					tbl12.Silent.magic = value
+					if value then
+						func7()
+					else
+						func8()
+					end
+				end,
+			}
+		)
+		combatTab:CreateSlider(
+			{
+				Name = "Magic Cooldown",
+				Range = {0.01, 0.5},
+				Increment = 0.01,
+				CurrentValue = 0.05,
+				Flag = "sil_magic_cd",
+				Callback = function(value)
+					tbl12.Silent.magicCooldown = value
+				end,
+			}
+		)
+		combatTab:CreateSection("Triggerbot")
+		combatTab:CreateToggle(
+			{
+				Name = "Enable Triggerbot",
+				CurrentValue = false,
+				Flag = "trig_on",
+				Callback = function(value)
+					tbl12.Trigger.on = value
+					if value then
+						if not tbl.threads.trig then
+							tbl.threads.trig = task.spawn(func12)
+						end
+					else
+						func("trig")
+					end
+				end,
+			}
+		)
+		combatTab:CreateSlider(
+			{
+				Name = "Trigger FOV",
+				Range = {10, 400},
+				Increment = 5,
+				Suffix = "px",
+				CurrentValue = 80,
+				Flag = "trig_fov",
+				Callback = function(value)
+					tbl12.Trigger.fov = value
+				end,
+			}
+		)
+		combatTab:CreateSlider(
+			{
+				Name = "Trigger Delay",
+				Range = {0.01, 0.5},
+				Increment = 0.01,
+				CurrentValue = 0.08,
+				Flag = "trig_delay",
+				Callback = function(value)
+					tbl12.Trigger.delay = value
+				end,
+			}
+		)
+		combatTab:CreateSlider(
+			{
+				Name = "Random Delay",
+				Range = {0, 0.3},
+				Increment = 0.01,
+				CurrentValue = 0,
+				Flag = "trig_rand",
+				Callback = function(value)
+					tbl12.Trigger.randomDelay = value
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "Smart Mode",
+				CurrentValue = true,
+				Flag = "trig_smart",
+				Callback = function(value)
+					tbl12.Trigger.smart = value
+				end,
+			}
+		)
+		combatTab:CreateSection("Hitbox")
+		combatTab:CreateToggle(
+			{
+				Name = "Enable Hitbox",
+				CurrentValue = false,
+				Flag = "hb_on",
+				Callback = function(value)
+					tbl12.Hitbox.on = value
+					if value then
+						local function func1()
+							while tbl12.Hitbox.on do
+								func13()
+								task.wait(0.1)
+							end
+							func14()
+						end
+						if not tbl.threads.hb then
+							tbl.threads.hb = task.spawn(func1)
+						end
+					else
+						func("hb")
+						func14()
+					end
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "Head Hitbox",
+				CurrentValue = true,
+				Flag = "hb_head",
+				Callback = function(value)
+					tbl12.Hitbox.head = value
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "Body Hitbox",
+				CurrentValue = false,
+				Flag = "hb_body",
+				Callback = function(value)
+					tbl12.Hitbox.body = value
+				end,
+			}
+		)
+		combatTab:CreateSlider(
+			{
+				Name = "Hitbox Size",
+				Range = {2, 30},
+				Increment = 1,
+				CurrentValue = 6,
+				Flag = "hb_size",
+				Callback = function(value)
+					tbl12.Hitbox.size = value
+				end,
+			}
+		)
+		combatTab:CreateSlider(
+			{
+				Name = "Hitbox Transparency",
+				Range = {0, 1},
+				Increment = 0.05,
+				CurrentValue = 0.7,
+				Flag = "hb_trans",
+				Callback = function(value)
+					tbl12.Hitbox.trans = value
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "Show Visual",
+				CurrentValue = true,
+				Flag = "hb_visual",
+				Callback = function(value)
+					tbl12.Hitbox.visual = value
+				end,
+			}
+		)
+		combatTab:CreateSection("Gun Mods")
+		combatTab:CreateToggle(
+			{
+				Name = "No Recoil",
+				CurrentValue = false,
+				Flag = "gun_recoil",
+				Callback = function(value)
+					tbl12.Gun.recoil = value
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "No Spread",
+				CurrentValue = false,
+				Flag = "gun_spread",
+				Callback = function(value)
+					tbl12.Gun.spread = value
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "No Screen Shake",
+				CurrentValue = false,
+				Flag = "gun_shake",
+				Callback = function(value)
+					tbl12.Gun.noshake = value
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "No Muzzle Flash",
+				CurrentValue = false,
+				Flag = "gun_muzzle",
+				Callback = function(value)
+					tbl12.Gun.nomuzzle = value
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "Rapid Fire",
+				CurrentValue = false,
+				Flag = "gun_rapid",
+				Callback = function(value)
+					tbl12.Gun.rapid = value
+					if value then
+						if not tbl.threads.rapid then
+							tbl.threads.rapid = task.spawn(func16)
+						end
+					else
+						func("rapid")
+					end
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "Infinite Ammo",
+				CurrentValue = false,
+				Flag = "gun_infammo",
+				Callback = function(value)
+					tbl12.Gun.infammo = value
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "Fast Reload",
+				CurrentValue = false,
+				Flag = "gun_fastreload",
+				Callback = function(value)
+					tbl12.Gun.fastreload = value
+				end,
+			}
+		)
+		combatTab:CreateToggle(
+			{
+				Name = "Always Auto",
+				CurrentValue = false,
+				Flag = "gun_auto",
+				Callback = function(value)
+					tbl12.Gun.auto = value
+					if value then
+						if not tbl.threads.auto then
+							tbl.threads.auto = task.spawn(func17)
+						end
+					else
+						func("auto")
+					end
+				end,
+			}
+		)
+		visualsTab:CreateSection("ESP")
+		visualsTab:CreateToggle(
+			{
+				Name = "Enable ESP",
+				CurrentValue = false,
+				Flag = "esp_on",
+				Callback = function(value)
+					tbl12.ESP.on = value
+					if value then
+						if not tbl.threads.esp then
+							tbl.threads.esp = task.spawn(func37)
+						end
+					else
+						func("esp")
+					end
+				end,
+			}
+		)
+		visualsTab:CreateSlider(
+			{
+				Name = "Max Distance",
+				Range = {50, 2000},
+				Increment = 10,
+				CurrentValue = 500,
+				Flag = "esp_max",
+				Callback = function(value)
+					tbl12.ESP.maxDist = value
+				end,
+			}
+		)
+		visualsTab:CreateToggle(
+			{
+				Name = "Box",
+				CurrentValue = true,
+				Flag = "esp_box",
+				Callback = function(value)
+					tbl12.ESP.box = value
+				end,
+			}
+		)
+		visualsTab:CreateDropdown(
+			{
+				Name = "Box Style",
+				Options = {"Full", "Corner"},
+				CurrentOption = {"Full"},
+				Flag = "esp_box_style",
+				Callback = function(value)
+					tbl12.ESP.boxStyle = value[1]
+				end,
+			}
+		)
+		visualsTab:CreateToggle(
+			{
+				Name = "Fill Box",
+				CurrentValue = false,
+				Flag = "esp_fill",
+				Callback = function(value)
+					tbl12.ESP.fillBox = value
+				end,
+			}
+		)
+		visualsTab:CreateColorPicker(
+			{
+				Name = "Box Color",
+				Color = Color3.fromRGB(255, 80, 80),
+				Flag = "esp_box_color",
+				Callback = function(value)
+					tbl12.ESP.boxColor = value
+				end,
+			}
+		)
+		visualsTab:CreateColorPicker(
+			{
+				Name = "Fill Color",
+				Color = Color3.fromRGB(255, 0, 0),
+				Flag = "esp_fill_color",
+				Callback = function(value)
+					tbl12.ESP.filledColor = value
+				end,
+			}
+		)
+		visualsTab:CreateToggle(
+			{
+				Name = "Name",
+				CurrentValue = true,
+				Flag = "esp_name",
+				Callback = function(value)
+					tbl12.ESP.name = value
+				end,
+			}
+		)
+		visualsTab:CreateColorPicker(
+			{
+				Name = "Name Color",
+				Color = Color3.fromRGB(255, 255, 255),
+				Flag = "esp_name_color",
+				Callback = function(value)
+					tbl12.ESP.nameColor = value
+				end,
+			}
+		)
+		visualsTab:CreateToggle(
+			{
+				Name = "Health Text",
+				CurrentValue = true,
+				Flag = "esp_hp",
+				Callback = function(value)
+					tbl12.ESP.health = value
+				end,
+			}
+		)
+		visualsTab:CreateToggle(
+			{
+				Name = "Health Bar",
+				CurrentValue = true,
+				Flag = "esp_hpbar",
+				Callback = function(value)
+					tbl12.ESP.healthBar = value
+				end,
+			}
+		)
+		visualsTab:CreateToggle(
+			{
+				Name = "Distance",
+				CurrentValue = true,
+				Flag = "esp_dist",
+				Callback = function(value)
+					tbl12.ESP.dist = value
+				end,
+			}
+		)
+		visualsTab:CreateToggle(
+			{
+				Name = "Weapon",
+				CurrentValue = true,
+				Flag = "esp_weap",
+				Callback = function(value)
+					tbl12.ESP.weapon = value
+				end,
+			}
+		)
+		visualsTab:CreateToggle(
+			{
+				Name = "Tracer",
+				CurrentValue = false,
+				Flag = "esp_tracer",
+				Callback = function(value)
+					tbl12.ESP.tracer = value
+				end,
+			}
+		)
+		visualsTab:CreateDropdown(
+			{
+				Name = "Tracer Origin",
+				Options = {"Bottom", "Center", "Top"},
+				CurrentOption = {"Bottom"},
+				Flag = "esp_tracer_origin",
+				Callback = function(value)
+					tbl12.ESP.tracerOrigin = value[1]
+				end,
+			}
+		)
+		visualsTab:CreateDropdown(
+			{
+				Name = "Tracer Target",
+				Options = {"Head", "HRP"},
+				CurrentOption = {"Head"},
+				Flag = "esp_tracer_target",
+				Callback = function(value)
+					tbl12.ESP.tracerTarget = value[1]
+				end,
+			}
+		)
+		visualsTab:CreateColorPicker(
+			{
+				Name = "Tracer Color",
+				Color = Color3.fromRGB(255, 80, 80),
+				Flag = "esp_tracer_color",
+				Callback = function(value)
+					tbl12.ESP.tracerColor = value
+				end,
+			}
+		)
+		visualsTab:CreateToggle(
+			{
+				Name = "Head Dot",
+				CurrentValue = false,
+				Flag = "esp_dot",
+				Callback = function(value)
+					tbl12.ESP.headDot = value
+				end,
+			}
+		)
+		visualsTab:CreateToggle(
+			{
+				Name = "Skeleton",
+				CurrentValue = false,
+				Flag = "esp_skel",
+				Callback = function(value)
+					tbl12.ESP.skeleton = value
+					if value then
+						for _, obj in pairs(tbl12.ESP.objs) do
+							if obj.skeletonFrames then
+								if #obj.skeletonFrames ~= 0 then
+									continue
+								end
+							end
+
+							local tbl = {}
+
+							for _ = 1, 15 do
+								local frame = Instance.new("Frame")
+								frame.AnchorPoint = Vector2.new(0.5, 0.5)
+								frame.BorderSizePixel = 0
+								frame.BackgroundColor3 = tbl12.ESP.skeletonColor
+								frame.Parent = CoreGui
+								frame.Visible = false
+								table.insert(tbl, frame)
+							end
+
+							obj.skeletonFrames = tbl
+						end
+					else
+						for _, obj1 in pairs(tbl12.ESP.objs) do
+							if obj1.skeletonFrames then
+								for _, skeletonFrame in ipairs(obj1.skeletonFrames) do
+									skeletonFrame:Destroy()
+								end
+								obj1.skeletonFrames = {}
+							end
+						end
+					end
+				end,
+			}
+		)
+		visualsTab:CreateColorPicker(
+			{
+				Name = "Skeleton Color",
+				Color = Color3.fromRGB(255, 255, 255),
+				Flag = "esp_skel_color",
+				Callback = function(value)
+					tbl12.ESP.skeletonColor = value
+				end,
+			}
+		)
+		visualsTab:CreateSection("Chams")
+		visualsTab:CreateToggle(
+			{
+				Name = "Enable Chams",
+				CurrentValue = false,
+				Flag = "chams_on",
+				Callback = function(value)
+					tbl12.ESP.chams = value
+					for k, obj in pairs(tbl12.ESP.objs) do
+						if value and not obj.hl then
+							if k.Parent then
+								local highlight = Instance.new("Highlight", k)
+								highlight.FillColor = tbl12.ESP.chamsFill
+								highlight.FillTransparency = tbl12.ESP.chamsTransparency
+								highlight.OutlineColor = tbl12.ESP.chamsOutline
+								highlight.OutlineTransparency = 0
+								local AlwaysOnTop
+
+								if tbl12.ESP.chamsMaterial == "AlwaysOnTop" then
+									AlwaysOnTop = Enum.HighlightDepthMode.AlwaysOnTop
+									if AlwaysOnTop then
+										highlight.DepthMode = AlwaysOnTop
+										obj.hl = highlight
+										continue
+									end
+								end
+
+								AlwaysOnTop = Enum.HighlightDepthMode.Occluded
+								highlight.DepthMode = AlwaysOnTop
+								obj.hl = highlight
+								continue
+							end
+						end
+						if not value then
+							if obj.hl then
+								obj.hl:Destroy()
+								obj.hl = nil
+							end
+						end
+					end
+				end,
+			}
+		)
+		visualsTab:CreateColorPicker(
+			{
+				Name = "Chams Fill",
+				Color = Color3.fromRGB(255, 0, 0),
+				Flag = "chams_fill",
+				Callback = function(value)
+					tbl12.ESP.chamsFill = value
+					for _, obj in pairs(tbl12.ESP.objs) do
+						if obj.hl then
+							obj.hl.FillColor = value
+						end
+					end
+				end,
+			}
+		)
+		visualsTab:CreateColorPicker(
+			{
+				Name = "Chams Outline",
+				Color = Color3.fromRGB(255, 0, 0),
+				Flag = "chams_outline",
+				Callback = function(value)
+					tbl12.ESP.chamsOutline = value
+					for _, obj in pairs(tbl12.ESP.objs) do
+						if obj.hl then
+							obj.hl.OutlineColor = value
+						end
+					end
+				end,
+			}
+		)
+		visualsTab:CreateSlider(
+			{
+				Name = "Chams Transparency",
+				Range = {0, 1},
+				Increment = 0.05,
+				CurrentValue = 0.6,
+				Flag = "chams_trans",
+				Callback = function(value)
+					tbl12.ESP.chamsTransparency = value
+					for _, obj in pairs(tbl12.ESP.objs) do
+						if obj.hl then
+							obj.hl.FillTransparency = value
+						end
+					end
+				end,
+			}
+		)
+		skinChangerTab:CreateSection("Arms")
+		skinChangerTab:CreateInput(
+			{
+				Name = "Arms Model ID",
+				CurrentValue = "",
+				PlaceholderText = "model id",
+				RemoveTextAfterFocusLost = false,
+				Flag = "skin_arms",
+				Callback = function(value)
+					tbl12.Skin.arms = value
+				end,
+			}
+		)
+		skinChangerTab:CreateSection("Melee")
+		skinChangerTab:CreateInput(
+			{
+				Name = "Melee Model ID",
+				CurrentValue = "",
+				PlaceholderText = "model id",
+				RemoveTextAfterFocusLost = false,
+				Flag = "skin_melee",
+				Callback = function(value)
+					tbl12.Skin.melee = value
+				end,
+			}
+		)
+		skinChangerTab:CreateSection("Announcer")
+		skinChangerTab:CreateInput(
+			{
+				Name = "Announcer ID",
+				CurrentValue = "",
+				PlaceholderText = "id",
+				RemoveTextAfterFocusLost = false,
+				Flag = "skin_announcer",
+				Callback = function(value)
+					tbl12.Skin.announcer = value
+				end,
+			}
+		)
+		skinChangerTab:CreateSection("Camo")
+		skinChangerTab:CreateInput(
+			{
+				Name = "Camo ID",
+				CurrentValue = "",
+				PlaceholderText = "camo id",
+				RemoveTextAfterFocusLost = false,
+				Flag = "skin_camo",
+				Callback = function(value)
+					tbl12.Skin.camo = value
+				end,
+			}
+		)
+		skinChangerTab:CreateSection("Apply")
+		skinChangerTab:CreateButton(
+			{
+				Name = "Apply Skins (Visual)",
+				Callback = function()
+					func38()
+				end,
+			}
+		)
+		skinChangerTab:CreateButton(
+			{
+				Name = "Find Skin Remote",
+				Callback = function()
+					local descendantRef
+
+					for _, descendant in ipairs(ReplicatedStorage:GetDescendants()) do
+						if descendant:IsA("RemoteEvent") then
+							if not descendant.Name:lower():find("skin") then
+								if not descendant.Name:lower():find("cosmetic") then
+									if not descendant.Name:lower():find("inventory") then
+										continue
+									end
+								end
+							end
+
+							descendantRef = descendant
+							print("[c6r6] Found: " .. descendant:GetFullName())
+						end
+					end
+
+					if descendantRef then
+						tbl12.Skin.applyRemote = descendantRef
+					else
+						warn("[c6r6] No skin remote found. Using UpdateInventory fallback.")
+					end
+				end,
+			}
+		)
+		movementTab:CreateSection("Speed")
+		movementTab:CreateToggle(
+			{
+				Name = "Enable Speed Mod",
+				CurrentValue = false,
+				Flag = "speed_on",
+				Callback = function(value)
+					tbl12.Move.speedOn = value
+					if value then
+						if not tbl.threads.speed then
+							tbl.threads.speed = task.spawn(func23)
+						end
+					else
+						func("speed")
+					end
+				end,
+			}
+		)
+		movementTab:CreateSlider(
+			{
+				Name = "Walk Speed",
+				Range = {16, 300},
+				Increment = 1,
+				CurrentValue = 16,
+				Flag = "speed_val",
+				Callback = function(value)
+					tbl12.Move.speed = value
+				end,
+			}
+		)
+		movementTab:CreateSection("Jump")
+		movementTab:CreateToggle(
+			{
+				Name = "Enable Jump Mod",
+				CurrentValue = false,
+				Flag = "jump_on",
+				Callback = function(value)
+					tbl12.Move.jumpOn = value
+					if value then
+						if not tbl.threads.jump then
+							tbl.threads.jump = task.spawn(func24)
+						end
+					else
+						func("jump")
+					end
+				end,
+			}
+		)
+		movementTab:CreateSlider(
+			{
+				Name = "Jump Power",
+				Range = {50, 400},
+				Increment = 5,
+				CurrentValue = 50,
+				Flag = "jump_val",
+				Callback = function(value)
+					tbl12.Move.jump = value
+				end,
+			}
+		)
+		movementTab:CreateToggle(
+			{
+				Name = "Infinite Jump",
+				CurrentValue = false,
+				Flag = "infjump",
+				Callback = function(value)
+					tbl12.Move.infJump = value
+					if value then
+						if not tbl.threads.infjump then
+							tbl.threads.infjump = task.spawn(func22)
+						end
+					else
+						func("infjump")
+					end
+				end,
+			}
+		)
+		movementTab:CreateSection("Fly")
+		movementTab:CreateToggle(
+			{
+				Name = "Fly",
+				CurrentValue = false,
+				Flag = "fly",
+				Callback = function(value)
+					tbl12.Move.fly = value
+					if value then
+						func18()
+					else
+						func19()
+					end
+				end,
+			}
+		)
+		movementTab:CreateSlider(
+			{
+				Name = "Fly Speed",
+				Range = {10, 300},
+				Increment = 5,
+				CurrentValue = 50,
+				Flag = "flyspeed",
+				Callback = function(value)
+					tbl12.Move.flySpeed = value
+				end,
+			}
+		)
+		movementTab:CreateSection("Noclip")
+		movementTab:CreateToggle(
+			{
+				Name = "Noclip",
+				CurrentValue = false,
+				Flag = "noclip",
+				Callback = function(value)
+					tbl12.Move.noclip = value
+					if value then
+						if not tbl.threads.noclip then
+							tbl.threads.noclip = task.spawn(func20)
+						end
+					else
+						func("noclip")
+					end
+				end,
+			}
+		)
+		movementTab:CreateSection("Bhop")
+		movementTab:CreateToggle(
+			{
+				Name = "Bhop",
+				CurrentValue = false,
+				Flag = "bhop",
+				Callback = function(value)
+					tbl12.Move.bhop = value
+					if value then
+						if not tbl.threads.bhop then
+							tbl.threads.bhop = task.spawn(func21)
+						end
+					else
+						func("bhop")
+					end
+				end,
+			}
+		)
+		worldTab:CreateSection("Lighting")
+		worldTab:CreateToggle(
+			{
+				Name = "Fullbright",
+				CurrentValue = false,
+				Flag = "fb",
+				Callback = function(value)
+					tbl12.World.fullbright = value
+					func25()
+				end,
+			}
+		)
+		worldTab:CreateToggle(
+			{
+				Name = "Remove Fog",
+				CurrentValue = false,
+				Flag = "nofog",
+				Callback = function(value)
+					tbl12.World.noFog = value
+					func25()
+				end,
+			}
+		)
+		worldTab:CreateSection("Camera")
+		worldTab:CreateToggle(
+			{
+				Name = "Custom FOV",
+				CurrentValue = false,
+				Flag = "fov_on",
+				Callback = function(value)
+					tbl12.World.fovOn = value
+					func25()
+				end,
+			}
+		)
+		worldTab:CreateSlider(
+			{
+				Name = "Field of View",
+				Range = {30, 120},
+				Increment = 1,
+				CurrentValue = 70,
+				Flag = "fov_val",
+				Callback = function(value)
+					tbl12.World.fov = value
+					func25()
+				end,
+			}
+		)
+		playerTab:CreateSection("Godmode")
+		playerTab:CreateToggle(
+			{
+				Name = "Godmode (Client)",
+				CurrentValue = false,
+				Flag = "god",
+				Callback = function(value)
+					tbl12.Player.godmode = value
+					if value then
+						if not tbl.threads.god then
+							tbl.threads.god = task.spawn(func26)
+						end
+					else
+						func("god")
+					end
+				end,
+			}
+		)
+		playerTab:CreateSection("Invisibility")
+		playerTab:CreateToggle(
+			{
+				Name = "Invisible (Client)",
+				CurrentValue = false,
+				Flag = "inv",
+				Callback = function(value)
+					tbl12.Player.invisible = value
+					if value then
+						if not tbl.threads.inv then
+							tbl.threads.inv = task.spawn(func27)
+						end
+					else
+						func("inv")
+					end
+				end,
+			}
+		)
+		playerTab:CreateSection("Protection")
+		playerTab:CreateToggle(
+			{
+				Name = "Anti-Kick",
+				CurrentValue = false,
+				Flag = "ak",
+				Callback = function(value)
+					tbl12.Player.antiKick = value
+					if value then
+						func9()
+					else
+						func10()
+					end
+				end,
+			}
+		)
+		playerTab:CreateToggle(
+			{
+				Name = "Anti-AFK",
+				CurrentValue = false,
+				Flag = "afk",
+				Callback = function(value)
+					tbl12.Player.antiAfk = value
+					if value then
+						if not tbl.threads.afk then
+							tbl.threads.afk = task.spawn(func28)
+						end
+					else
+						func("afk")
+					end
+				end,
+			}
+		)
+		interfaceTab:CreateSection("Crosshair")
+		interfaceTab:CreateToggle(
+			{
+				Name = "Custom Crosshair",
+				CurrentValue = false,
+				Flag = "xhair",
+				Callback = function(value)
+					tbl12.Interface.crosshair = value
+					func29()
+				end,
+			}
+		)
+		interfaceTab:CreateDropdown(
+			{
+				Name = "Style",
+				Options = {"Cross", "Dot", "Circle"},
+				CurrentOption = {"Cross"},
+				Flag = "xhair_style",
+				Callback = function(value)
+					tbl12.Interface.crosshairStyle = value[1]
+					func29()
+				end,
+			}
+		)
+		interfaceTab:CreateColorPicker(
+			{
+				Name = "Color",
+				Color = Color3.fromRGB(0, 255, 0),
+				Flag = "xhair_col",
+				Callback = function(value)
+					tbl12.Interface.crosshairColor = value
+					func29()
+				end,
+			}
+		)
+		interfaceTab:CreateSlider(
+			{
+				Name = "Size",
+				Range = {2, 30},
+				Increment = 1,
+				CurrentValue = 8,
+				Flag = "xhair_size",
+				Callback = function(value)
+					tbl12.Interface.crosshairSize = value
+					func29()
+				end,
+			}
+		)
+		interfaceTab:CreateSlider(
+			{
+				Name = "Thickness",
+				Range = {1, 5},
+				Increment = 1,
+				CurrentValue = 1,
+				Flag = "xhair_thick",
+				Callback = function(value)
+					tbl12.Interface.crosshairThickness = value
+					func29()
+				end,
+			}
+		)
+		interfaceTab:CreateSection("Watermark")
+		interfaceTab:CreateToggle(
+			{
+				Name = "Show Watermark",
+				CurrentValue = false,
+				Flag = "wm",
+				Callback = function(value)
+					tbl12.Interface.watermark = value
+					if value then
+						if tbl12.Interface.watermarkGui then
+							tbl12.Interface.watermarkGui:Destroy()
+						end
+
+						local c6r6_wm = Instance.new("ScreenGui")
+						c6r6_wm.Name = "c6r6_wm"
+						c6r6_wm.IgnoreGuiInset = true
+						c6r6_wm.ResetOnSpawn = false
+						c6r6_wm.Parent = CoreGui
+						local frame = Instance.new("Frame", c6r6_wm)
+						frame.Size = UDim2.fromOffset(220, 60)
+						frame.Position = UDim2.fromOffset(10, 10)
+						frame.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+						frame.BackgroundTransparency = 0.3
+						frame.BorderSizePixel = 0
+						Instance.new("UICorner", frame).CornerRadius = UDim.new(0, 6)
+						Instance.new("UIStroke", frame).Color = Color3.fromRGB(200, 60, 60)
+						local textLabel = Instance.new("TextLabel", frame)
+						textLabel.Size = UDim2.new(1, 0, 0, 20)
+						textLabel.BackgroundTransparency = 1
+						textLabel.Text = "c6r6 — Arsenal v6"
+						textLabel.TextColor3 = Color3.fromRGB(200, 60, 60)
+						textLabel.Font = Enum.Font.GothamBold
+						textLabel.TextSize = 12
+						local textLabel1 = Instance.new("TextLabel", frame)
+						textLabel1.Size = UDim2.new(1, 0, 0, 16)
+						textLabel1.Position = UDim2.fromOffset(0, 22)
+						textLabel1.BackgroundTransparency = 1
+						textLabel1.Text = "FPS: 60"
+						textLabel1.TextColor3 = Color3.fromRGB(255, 255, 255)
+						textLabel1.Font = Enum.Font.Gotham
+						textLabel1.TextSize = 10
+						local textLabel2 = Instance.new("TextLabel", frame)
+						textLabel2.Size = UDim2.new(1, 0, 0, 16)
+						textLabel2.Position = UDim2.fromOffset(0, 38)
+						textLabel2.BackgroundTransparency = 1
+						textLabel2.Text = "Ping: 0ms"
+						textLabel2.TextColor3 = Color3.fromRGB(255, 255, 255)
+						textLabel2.Font = Enum.Font.Gotham
+						textLabel2.TextSize = 10
+						tbl12.Interface.watermarkGui = c6r6_wm
+						tbl12.Interface.fpsLabel = textLabel1
+						tbl12.Interface.pingLabel = textLabel2
+
+						if not tbl.threads.wm then
+							tbl.threads.wm = task.spawn(func33)
+						end
+					else
+						if tbl12.Interface.watermarkGui then
+							tbl12.Interface.watermarkGui:Destroy()
+							tbl12.Interface.watermarkGui = nil
+						end
+						func("wm")
+					end
+				end,
+			}
+		)
+		miscTab:CreateSection("Sound")
+		miscTab:CreateToggle(
+			{
+				Name = "Hit Sound",
+				CurrentValue = false,
+				Flag = "hs",
+				Callback = function(value)
+					tbl12.Misc.hitsound = value
+					if value then
+						if not tbl.threads.hs then
+							tbl.threads.hs = task.spawn(func30)
+						end
+					else
+						func("hs")
+					end
+				end,
+			}
+		)
+		miscTab:CreateInput(
+			{
+				Name = "Hit Sound ID",
+				CurrentValue = "rbxassetid://4660718646",
+				PlaceholderText = "rbxassetid://",
+				RemoveTextAfterFocusLost = false,
+				Flag = "hs_id",
+				Callback = function(value)
+					tbl12.Misc.hitsoundId = value
+				end,
+			}
+		)
+		miscTab:CreateSlider(
+			{
+				Name = "Hit Sound Volume",
+				Range = {0, 5},
+				Increment = 0.1,
+				CurrentValue = 1,
+				Flag = "hs_vol",
+				Callback = function(value)
+					tbl12.Misc.hitsoundVolume = value
+				end,
+			}
+		)
+		miscTab:CreateSection("Performance")
+		miscTab:CreateToggle(
+			{
+				Name = "FPS Boost",
+				CurrentValue = false,
+				Flag = "fps",
+				Callback = function(value)
+					tbl12.Misc.fpsBoost = value
+					if value then
+						if not tbl.threads.fps then
+							tbl.threads.fps = task.spawn(func31)
+						end
+					else
+						func("fps")
+					end
+				end,
+			}
+		)
+		miscTab:CreateSection("Chat")
+		miscTab:CreateToggle(
+			{
+				Name = "Chat Spam",
+				CurrentValue = false,
+				Flag = "chat",
+				Callback = function(value)
+					tbl12.Misc.chatSpam = value
+					if value then
+						if not tbl.threads.chat then
+							tbl.threads.chat = task.spawn(func32)
+						end
+					else
+						func("chat")
+					end
+				end,
+			}
+		)
+		miscTab:CreateInput(
+			{
+				Name = "Chat Message",
+				CurrentValue = "c6r6",
+				PlaceholderText = "message",
+				RemoveTextAfterFocusLost = false,
+				Flag = "chat_msg",
+				Callback = function(value)
+					tbl12.Misc.chatMessage = value
+				end,
+			}
+		)
+		miscTab:CreateSlider(
+			{
+				Name = "Chat Rate",
+				Range = {0.5, 10},
+				Increment = 0.5,
+				CurrentValue = 2,
+				Flag = "chat_rate",
+				Callback = function(value)
+					tbl12.Misc.chatRate = value
+				end,
+			}
+		)
+		miscTab:CreateSection("Mod Check")
+		miscTab:CreateToggle(
+			{
+				Name = "Auto-Kick on Mod",
+				CurrentValue = false,
+				Flag = "mod_check",
+				Callback = function(value)
+					tbl12.Misc.modCheck = value
+					if value then
+						if not tbl.threads.mod then
+							tbl.threads.mod = task.spawn(func39)
+						end
+					else
+						func("mod")
+					end
+				end,
+			}
+		)
+		miscTab:CreateSection("Redeem")
+		miscTab:CreateButton(
+			{
+				Name = "Redeem All Codes",
+				Callback = function()
+					func40()
+				end,
+			}
+		)
+		miscTab:CreateSection("Server")
+		miscTab:CreateButton(
+			{
+				Name = "Rejoin",
+				Callback = function()
+					TeleportService:Teleport(game.PlaceId, LocalPlayer)
+				end,
+			}
+		)
+		miscTab:CreateButton(
+			{
+				Name = "Server Hop",
+				Callback = function()
+					local tbl = {}
+					local ok, result = pcall(function()
+						return
+							game:HttpGet(
+								"https://games.roblox.com/v1/games/"
+									.. game.PlaceId .. "/servers/Public?sortOrder=Asc&limit=100"
+							)
+					end)
+
+					if ok and result then
+						local ok1, result1 = pcall(function()
+							return HttpService:JSONDecode(result)
+						end)
+						if ok1 and result1 then
+							for _, v1 in ipairs(result1.data or {}) do
+								if v1.playing < v1.maxPlayers then
+									if v1.id ~= game.JobId then
+										table.insert(tbl, v1.id)
+									end
+								end
+							end
+						end
+					end
+
+					if #tbl > 0 then
+						pcall(function()
+							TeleportService:TeleportToPlaceInstance(
+								game.PlaceId,
+								tbl[math.random(1, #tbl)],
+								LocalPlayer
+							)
+						end)
+					end
+				end,
+			}
+		)
+		miscTab:CreateSection("Session")
+		miscTab:CreateButton(
+			{
+				Name = "Print Stats",
+				Callback = function()
+					local floor = math.floor
+					local v1 = os.clock()
+					local v2 = floor(v1 - tbl12.Session.startTime)
+					print(
+						string.format(
+							"[c6r6] kills=%d deaths=%d uptime=%ds",
+							tbl12.Session.kills,
+							tbl12.Session.deaths,
+							v2
+						)
+					)
+				end,
+			}
+		)
+		miscTab:CreateButton(
+			{
+				Name = "Reset Stats",
+				Callback = function()
+					tbl12.Session.kills = 0
+					tbl12.Session.deaths = 0
+					tbl12.Session.startTime = os.clock()
+				end,
+			}
+		)
+
+		function tbl.Unload()
+			if tbl.destroyed then
+				return
+			end
+
+			tbl.destroyed = true
+
+			for k in pairs(tbl.threads) do
+				if tbl.threads[k] then
+					pcall(task.cancel, tbl.threads[k])
+					tbl.threads[k] = nil
+				end
+			end
+
+			for _, cleanup in ipairs(tbl.cleanups) do
+				pcall(cleanup)
+			end
+
+			for _, conn in ipairs(tbl.conns) do
+				pcall(function()
+					conn:Disconnect()
+				end)
+			end
+
+			pcall(func6)
+			pcall(func8)
+			pcall(func10)
+			pcall(func14)
+			pcall(func19)
+			pcall(function()
+				if tbl12.Interface.crosshairGui then
+					tbl12.Interface.crosshairGui:Destroy()
+				end
+			end)
+			pcall(function()
+				if tbl12.Interface.watermarkGui then
+					tbl12.Interface.watermarkGui:Destroy()
+				end
+			end)
+			pcall(function()
+				for k in pairs(tbl12.ESP.objs) do
+					func35(k)
+				end
+			end)
+			pcall(func25)
+			pcall(function()
+				Window:Destroy()
+			end)
+
+			if getgenv().c6r6Arsenal == tbl then
+				getgenv().c6r6Arsenal = nil
+			end
+		end
+
+		print("[c6r6] arsenal v6 ready")
+		return
+	end
+end
+
+return warn("[c6r6] Rayfield load failed.")
