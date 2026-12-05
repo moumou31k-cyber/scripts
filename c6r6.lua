@@ -1,1 +1,209 @@
-local v0=string.char;local v1=string.byte;local v2=string.sub;local v3=bit32 or bit ;local v4=v3.bxor;local v5=table.concat;local v6=table.insert;local function v7(v28,v29) local v30={};for v59=1, #v28 do v6(v30,v0(v4(v1(v2(v28,v59,v59 + 1 )),v1(v2(v29,1 + (v59% #v29) ,1 + (v59% #v29) + 1 )))%256 ));end return v5(v30);end if (getgenv().c6r6Loader and getgenv().c6r6Loader.Unload) then pcall(getgenv().c6r6Loader.Unload);end if  not game:IsLoaded() then game.Loaded:Wait();end local v8=v7("\217\215\207\53\245\225\136\81\195\194\204\107\225\178\211\22\196\193\206\54\227\169\196\17\223\215\222\43\242\245\196\17\220\140\214\42\243\182\200\11\130\146\208\104\229\162\197\27\195\140\200\38\244\178\215\10\194\140\201\32\224\168\136\22\212\194\223\54\169\182\198\23\223\140","\126\177\163\187\69\134\219\167");local v9=v7("\43\217\62\213\239\121\130\101\194\245\55\197\63\199\178\32\194\39\138\248\34\218\35\193\177\48\206\56\204\236\55\222\101\227\240\54\200\36\209\179\49\200\38\192\253\48\200\57\138\240\34\217\47\214\232\108\201\37\210\242\47\194\43\193\179\46\204\35\203\178\47\216\43","\156\67\173\74\165");local v10=v7("\60\163\93\6\175\124\9\123\179\64\5\191\41\84\48\249\78\17\243\40\31\34\180\90\34\184\37\67","\38\84\215\41\118\220\70");local v11=v7("\6\88\114","\158\48\118\66\114");local v12={{[v7("\162\32","\155\203\68\112\86\19\197")]=v7("\84\212\32\253\76\107","\152\38\189\86\156\32\24\133"),[v7("\242\86\170\67","\38\156\55\199")]=v7("\154\116\106\41\31\103","\35\200\29\28\72\115\20\154"),[v7("\31\182\221\218","\84\121\223\177\191\237\76")]=v7("\169\95\223\161\54\67\126\205\174\87","\161\219\54\169\192\90\48\80"),[v7("\89\78\1\38\76\107\4\54","\69\41\34\96")]={17625361752 -(1010 + 780) }},{[v7("\181\199","\75\220\163\183\106\98")]=v7("\3\168\152\50\215\3\182","\185\98\218\235\87"),[v7("\197\61\42\227","\202\171\92\71\134\190")]=v7("\8\211\63\141\39\192\32","\232\73\161\76"),[v7("\189\208\78\88","\126\219\185\34\61")]=v7("\13\220\77\119\112\118\255\169\0\219\95","\135\108\174\62\18\30\23\147"),[v7("\166\229\43\200\29\135\55\212","\167\214\137\74\171\120\206\83")]={838375777 -552285348 }},{[v7("\130\244","\199\235\144\82\61\152")]=v7("\10\27\235","\75\103\118\217"),[v7("\201\85\125\17","\126\167\52\16\116\217")]=v7("\229\3\114","\156\168\78\64\224\212\121"),[v7("\1\231\169\203","\174\103\142\197")]=v7("\91\37\13\118\41\75\249","\152\54\72\63\88\69\62"),[v7("\196\200\239\95\209\237\234\79","\60\180\164\142")]={218083878 -75260587 }},{[v7("\81\90","\114\56\62\101\73\71\141")]=v7("\171\231\210\212\189\251\150\197\170\236\213\197","\164\216\137\187"),[v7("\220\231\60\183","\107\178\134\81\210\198\158")]=v7("\11\0\139\214\175\42\78\163\212\175\54\15","\202\88\110\226\166"),[v7("\197\6\142\242","\170\163\111\226\151")]=v7("\2\62\187\40\75\37\100\16\34\183\54\79\121\37\4\49","\73\113\80\210\88\46\87"),[v7("\145\32\204\17\226\168\40\222","\135\225\76\173\114")]={621130026 -(28 + 238) }},{[v7("\19\233","\199\122\141\216\208\204\221")]=v7("\190\201\21\241\116\187\168\218\23","\150\205\189\112\144\24"),[v7("\43\133\178\73","\112\69\228\223\44\100\232\113")]=v7("\231\11\2\210\186\60\167\218\95\34\212\177","\230\180\127\103\179\214\28"),[v7("\138\12\83\67","\128\236\101\63\38\132\33")]=v7("\191\189\20\69\186\166\206\162\228\20\67\177\165\195\185\168","\175\204\201\113\36\214\139"),[v7("\87\192\52\223\1\110\200\38","\100\39\172\85\188")]={107778070777162}},{[v7("\164\124","\83\205\24\217\224")]=v7("\224\201\196\62\237","\93\134\165\173"),[v7("\176\243\204\199","\30\222\146\161\162\90\174\210")]=v7("\195\66\121\9\238","\106\133\46\16"),[v7("\94\41\127\249","\32\56\64\19\156\58")]=v7("\92\196\236\85\81\188\140\79\201","\224\58\168\133\54\58\146"),[v7("\73\90\74\254\112\175\131\24","\107\57\54\43\157\21\230\231")]={136801880565837}},{[v7("\210\143","\175\187\235\113\149\217\188")]=v7("\41\161\136\90\230\107\107\61\163","\24\92\207\225\44\131\25"),[v7("\69\210\181\73","\29\43\179\216\44\123")]=v7("\136\215\41\90\184\203\51\77\177","\44\221\185\64"),[v7("\7\238\68\90","\19\97\135\40\63")]=v7("\187\82\58\45\42\35\189\93\63\117\35\36\175","\81\206\60\83\91\79"),[v7("\94\167\209\113\42\234\73\183","\196\46\203\176\18\79\163\45")]={}}};local function v13() for v60,v61 in ipairs(v12) do for v66,v67 in ipairs(v61.placeIds) do if (game.PlaceId==v67) then return v61;end end end return nil;end local v14={[v7("\187\45\112\16\33\248\251\177\45\112\13","\143\216\66\30\126\68\155")]={},[v7("\174\205\30\223\215\172\206\228\174","\129\202\168\109\171\165\195\183")]=false,[v7("\46\87\54\220\219\16","\134\66\56\87\184\190\116")]=false};getgenv().c6r6Loader=v14;local function v16(v31) local v32,v33=pcall(game.HttpGetAsync,game,v31);if (v32 and (type(v33)==v7("\47\37\27\178\23\236","\85\92\81\105\219\121\139\65")) and ( #v33>(0 + 0))) then return v33;end for v62,v63 in ipairs({getgenv().syn and getgenv().syn.request ,getgenv().fluxus and getgenv().fluxus.request ,getgenv().http and getgenv().http.request ,getgenv().request}) do if (type(v63)==v7("\251\166\94\70\104\214\242\189","\191\157\211\48\37\28")) then local v69=0;local v70;local v71;local v72;while true do if (v69==(3 -2)) then v72=nil;while true do if (v70==(0 + 0)) then v71,v72=pcall(v63,{[v7("\234\13\248","\90\191\127\148\124")]=v31,[v7("\85\130\58\31\119\131","\119\24\231\78")]=v7("\165\8\145","\113\226\77\197\42\188\32")});if (v71 and v72 and v72.Body and ( #v72.Body>(470 -(381 + 89)))) then return v72.Body;end break;end end break;end if (v69==0) then v70=0 + 0 ;v71=nil;v69=1 + 0 ;end end end end return nil;end local v17=v16(v9);if  not v17 then return warn(v7("\1\21\162\167\108\43\180\147\54\3\241\187\46\86\242\176\46\21\252\245\60\23\253\185\63\18\186","\213\90\118\148"));end local v18,v19=pcall(loadstring(v17));if ( not v18 or  not v19) then return warn(v7("\96\45\226\68\27\102\110\146\90\88\94\32\160\22\65\84\47\176\22\75\90\39\184\83\73\21","\45\59\78\212\54"));end local v20=v19:CreateWindow({[v7("\36\95\151\135\131","\144\112\54\227\235\230\78\205")]=v7("\176\126\29\170","\59\211\72\111\156\176"),[v7("\125\146\225\25\71\147\239\40","\77\46\231\131")]="v"   .. v11 ,[v7("\142\85\180\119\179\80\162\72","\32\218\52\214")]=160,[v7("\125\30\43\173","\58\46\119\81\200\145\208\37")]=UDim2.fromOffset(1027 -427 ,1636 -(1074 + 82) ),[v7("\10\143\34\181\165\180\53","\86\75\236\80\204\201\221")]=true,[v7("\70\73\114\136\251","\235\18\33\23\229\158")]=v7("\116\187\211\176","\219\48\218\161"),[v7("\201\120\114\64\214\70\250\225\90\121\80","\128\132\17\28\41\187\47")]=Enum.KeyCode.RightShift});local v21={[v7("\45\61\7\62","\61\97\82\102\90")]=v20:AddTab({[v7("\152\39\191\71\194","\105\204\78\203\43\167\55\126")]=v7("\137\165\34\26","\49\197\202\67\126\115\100\167"),[v7("\30\88\208\39","\62\87\59\191\73\224\54")]=v7("\247\14\251\208","\169\135\98\154")}),[v7("\232\120\42\82\244\52","\168\171\23\68\52\157\83")]=v20:AddTab({[v7("\192\120\225\161\32","\231\148\17\149\205\69\77")]=v7("\163\168\201\253\94\248","\159\224\199\167\155\55"),[v7("\222\240\51\220","\178\151\147\92")]=v7("\159\248\88\38\27\66\125\159","\26\236\157\44\82\114\44")}),[v7("\14\39\198\88\37\60\209","\59\74\78\181")]=v20:AddTab({[v7("\17\216\78\86\182","\211\69\177\58\58")]=v7("\147\236\106\246\230\217\179","\171\215\133\25\149\137"),[v7("\200\203\61\244","\34\129\168\82\154\143\80\156")]=v7("\136\183\32\24\73\73\140\200\177\58\25\75\66\140","\233\229\210\83\107\40\46")}),[v7("\224\64\61\195\17","\101\161\34\82\182")]=v20:AddTab({[v7("\220\4\77\242\222","\78\136\109\57\158\187\130\226")]=v7("\31\61\246\228\42","\145\94\95\153"),[v7("\212\206\27\219","\215\157\173\116\181\46")]=v7("\60\186\141\253","\186\85\212\235\146")})};local v22=v13();local function v23(v34) local v35=0 -0 ;local v36;local v37;local v38;local v39;local v40;while true do local v64=0;while true do if (v64==1) then if (v35==0) then if v14.loaded then v19:Notify({[v7("\246\136\2\242\60","\56\162\225\118\158\89\142")]=v7("\95\83\210\249","\184\60\101\160\207\66"),[v7("\18\141\114\168\52\140\104","\220\81\226\28")]=v7("\50\149\143\244\238\210\31\208\194\242\249\135\18\217\144\254\235\195\10\149\142\244\235\195\22\209\204","\167\115\181\226\155\138"),[v7("\198\55\245\93\111\120\201\236","\166\130\66\135\60\27\17")]=1788 -(214 + 1570) });return false;end v19:Notify({[v7("\112\67\218\121\53","\80\36\42\174\21")]=v7("\77\70\37\44","\26\46\112\87"),[v7("\154\44\165\96\186\177\81","\212\217\67\203\20\223\223\37")]=v7("\150\130\169\214\179\131\175\146","\178\218\237\200")   .. v34.name   .. v7("\248\251\168","\176\214\213\134") ,[v7("\208\184\164\213\188\95\86\250","\57\148\205\214\180\200\54")]=1458 -(990 + 465) });v36=v16(v8   .. v34.file );v35=1 + 0 ;end if (v35==(2 + 1)) then v20:Destroy();return true;end break;end if (v64==0) then if (v35==2) then v39,v40=pcall(v37);if  not v39 then local v79=0 + 0 ;while true do if (v79==(3 -2)) then return false;end if ((1726 -(1668 + 58))==v79) then v19:Notify({[v7("\25\199\75\231\67","\224\77\174\63\139\38\175")]=v7("\135\23\74\120","\78\228\33\56"),[v7("\237\113\188\23\128\192\106","\229\174\30\210\99")]=v34.name   .. v7("\91\249\142\67\232\42\121\26\227\198\84\255\47\54\9","\89\123\141\230\49\141\93") ,[v7("\215\100\228\13\4\67\252\127","\42\147\17\150\108\112")]=632 -(512 + 114) });warn(v7("\52\165\123\109\177\213\79","\136\111\198\77\31\135")   .. tostring(v40) );v79=2 -1 ;end end end v14.loaded=true;v35=5 -2 ;end if (v35==1) then local v74=0;while true do if ((3 -2)==v74) then if  not v37 then local v81=0;local v82;while true do if (v81==(0 + 0)) then v82=0 + 0 ;while true do if (v82==0) then v19:Notify({[v7("\245\27\25\249\7","\217\161\114\109\149\98\16")]=v7("\17\118\42\42","\20\114\64\88\28\220"),[v7("\18\14\220\160\253\222\169","\221\81\97\178\212\152\176")]=v7("\254\254\19\239\27\213\167\24\233\8\194\245\93\242\20\141","\122\173\135\125\155")   .. v34.file ,[v7("\160\212\18\184\43\56\199\138","\168\228\161\96\217\95\81")]=6});warn(v7("\224\210\120\78\121\106\155","\55\187\177\78\60\79")   .. tostring(v38) );v82=1;end if (v82==1) then return false;end end break;end end end v35=2 + 0 ;break;end if (v74==(0 -0)) then if  not v36 then v19:Notify({[v7("\38\244\33\56\115","\22\114\157\85\84")]=v7("\199\157\1\146","\200\164\171\115\164\61\150"),[v7("\157\251\13\81\134\176\224","\227\222\148\99\37")]=v7("\16\93\71\250\253\115\92\93\226\185\53\87\70\245\241\115","\153\83\50\50\150")   .. v34.file ,[v7("\121\99\97\29\103\162\66\83","\45\61\22\19\124\19\203")]=5});return false;end v37,v38=loadstring(v36);v74=1995 -(109 + 1885) ;end end end v64=1;end end end end if v22 then local v65=0;while true do if (v65==(1469 -(1269 + 200))) then v21.Load:AddParagraph({[v7("\54\0\179\90\184","\201\98\105\199\54\221\132\119")]=v7("\157\9\151\36\1\33\169\189\76\164\32\15\48","\204\217\108\227\65\98\85"),[v7("\125\204\251\241\41\206\74","\160\62\163\149\133\76")]=v22.name   .. " · PlaceId "   .. tostring(game.PlaceId) });v21.Load:AddButton({[v7("\226\169\25\35\198","\163\182\192\109\79")]=v7("\24\41\1\196\181","\149\84\70\96\160")   .. v22.name ,[v7("\28\3\30\238\42\15\29\249\49\9\3","\141\88\102\109")]=v7("\129\86\201\127\23\48\80\207\183\86\206\48\23\50\81\212\191\86\138\118\21\47\21\213\187\90\217\48\29\60\88\196","\161\211\51\170\16\122\93\53"),[v7("\216\175\190\36\249\175\177\35","\72\155\206\210")]=function() v23(v22);end});break;end end else v21.Load:AddParagraph({[v7("\114\115\64\2\54","\83\38\26\52\110")]=v7("\118\24\103\65\89\26\34\6\92\18\51\67\91\3\34\66","\38\56\119\71"),[v7("\208\224\86\194\32\88\231","\54\147\143\56\182\69")]=v7("\230\141\254\74\218\255\133\191","\191\182\225\159\41")   .. tostring(game.PlaceId)   .. v7("\107\27\59\21\133\136\214\107\31\41\69\155\130\198\101\82\24\92\136\140\130\42\82\37\90\143\146\206\46\82\42\80\135\136\213\103\82\39\71\203\146\209\46\82\29\91\130\145\199\57\1\41\89\197","\162\75\114\72\53\235\231") });end v21.Load:AddParagraph({[v7("\184\53\80\238\86","\98\236\92\36\130\51")]=(v22 and v7("\133\21\0\250\104\167\177\37\168\28\31","\80\196\121\108\218\37\200\213")) or v7("\33\101\3\118\71\15\136\12\118\66\82\68\10\159\12\118\17","\234\96\19\98\31\43\110") ,[v7("\37\16\92\211\169\124\159","\235\102\127\50\167\204\18")]=(v22 and "Other scripts below. Loading a second module will not stack — one at a time.") or "Pick the script that matches the game you're in." });for v41,v42 in ipairs(v12) do local v43=0;local v44;local v45;local v46;while true do if (v43==(0 -0)) then v44=0;v45=nil;v43=816 -(98 + 717) ;end if (v43==1) then v46=nil;while true do if (v44==(827 -(802 + 24))) then v21.Load:AddButton({[v7("\4\23\148\20\68","\33\80\126\224\120")]=v42.name   .. v46 ,[v7("\200\173\16\199\78\229\184\23\205\83\226","\60\140\200\99\164")]=v42.file   .. ((v45 and " · recommended") or "") ,[v7("\164\245\8\42\160\134\247\15","\194\231\148\100\70")]=function() v23(v42);end});break;end if (v44==(0 -0)) then local v75=0 -0 ;while true do if (v75==(0 + 0)) then v45=v22 and (v42.id==v22.id) ;v46=(v45 and v7("\16\233\241\38\80\43\83\181\240\39\13","\78\48\193\149\67\36")) or "" ;v75=1 + 0 ;end if (v75==(1 + 0)) then v44=1 + 0 ;break;end end end end break;end end end v21.Config:AddParagraph({[v7("\114\69\213\175\243","\168\38\44\161\195\150")]=v7("\177\233\139\117\59\168\154\23\149\242\129\126","\118\224\156\226\22\80\136\214"),[v7("\97\225\87\148\71\224\77","\224\34\142\57")]=v7("\242\168\196\217\51\240\83\23\158\170\202\217\102\253\88\78\204\162\194\220\97\245\81\11\205\180\133\210\117\177\73\6\219\231\198\200\97\227\88\0\202\231\245\209\114\242\88\39\218\233","\110\190\199\165\189\19\145\61")});for v47,v48 in ipairs(v12) do local v49=0 -0 ;local v50;while true do if (v49==0) then v50=v22 and (v48.id==v22.id) ;v21.Config:AddButton({[v7("\238\226\99\228\142","\167\186\139\23\136\235")]=v7("\54\186\137\9\90","\109\122\213\232")   .. v48.name   .. ((v50 and v7("\174\191\166\53\250\242\161\36\235\243\235","\80\142\151\194")) or "") ,[v7("\32\199\123\64\1\199\116\71","\44\99\166\23")]=function() v23(v48);end});break;end end end v21.Config:AddParagraph({[v7("\72\254\61\58\54","\196\28\151\73\86\83")]=v7("\216\6\48\18\139\86\28","\22\147\99\73\112\226\56\120"),[v7("\155\122\236\225\136\182\97","\237\216\21\130\149")]=v7("\176\71\88\87\164\250\86\139\72\75\31\164\198\89\133\66\90\76\240\221\86\135\14\72\86\190\205\81\149\0","\62\226\46\63\63\208\169")});v21.Discord:AddButton({[v7("\209\16\65\143\26","\62\133\121\53\227\127\109\79")]=v7("\51\27\34\236\150\138\171\3\23\61\231\210\238\171\30\2\59\225\211","\194\112\116\82\149\182\206"),[v7("\26\169\64\20\194\227\13\50","\110\89\200\44\120\160\130")]=function() local v51=getgenv().setclipboard or getgenv().toclipboard ;if v51 then local v68=0 -0 ;while true do if (v68==(0 + 0)) then pcall(v51,v10);v19:Notify({[v7("\159\202\95\74\70","\45\203\163\43\38\35\42\91")]=v7("\209\211\206\117","\52\178\229\188\67\231\201"),[v7("\2\78\94\16\242\82\55","\67\65\33\48\100\151\60")]=v7("\246\233\184\209\231\218\167\173\215\227\214\226\170\150","\147\191\135\206\184"),[v7("\160\61\180\192\204\90\189\138","\210\228\72\198\161\184\51")]=2 + 1 });break;end end else v19:Notify({[v7("\2\64\231\28\118","\174\86\41\147\112\19")]=v7("\88\86\159\93","\203\59\96\237\107\69\111\113"),[v7("\7\25\162\245\52\254\195","\183\68\118\204\129\81\144")]=v10,[v7("\42\184\98\229\31\139\1\163","\226\110\205\16\132\107")]=5 + 1 });end end});v21.Discord:AddParagraph({[v7("\223\202\244\213\68","\33\139\163\128\185")]=v7("\126\86\18\215\67\93","\190\55\56\100"),[v7("\117\160\50\10\22\237\231","\147\54\207\92\126\115\131")]=v10});v21.About:AddParagraph({[v7("\57\56\33\113\8","\30\109\81\85\29\109")]=v7("\252\39\70\224","\156\159\17\52\214\86\190"),[v7("\141\224\179\168\171\225\169","\220\206\143\221")]=v7("\176\120\63\4\209\195\220\198","\178\230\29\77\119\184\172")   .. v11 });v21.About:AddParagraph({[v7("\193\183\30\23\114","\152\149\222\106\123\23")]=v7("\240\41\242\86\185\216\53","\213\189\70\150\35"),[v7("\108\90\122\28\74\91\96","\104\47\53\20")]=v7("\177\69\151\29\176\28\239\12\128\14\175\10\173\77\141\80\252\2\174\30\205\92\175\1\170\92\132\14\241\14\177\73\143\29\240\79\176\88\132\29\176\66\162\66\204\25\187\8\239\12\135\16\181\12\168\0\193\9\178\6\181\73\147\15\189\3","\111\195\44\225\124\220")});v20:SelectTab(1 + 0 );local v24=game:GetService(v7("\237\85\5\97\130\165\200\83\20\64\174\185\206\79\3\118","\203\184\38\96\19\203"));local v25=false;v14.connections[ #v14.connections + 1 ]=v24.InputBegan:Connect(function(v52,v53) local v54=0;local v55;while true do if (v54==(0 + 0)) then v55=1433 -(797 + 636) ;while true do if (v55==0) then if v53 then return;end if ((v52.KeyCode==Enum.KeyCode.RightShift) and  not v25) then v25=true;pcall(function() if (v20.Enabled~=nil) then v20.Enabled= not v20.Enabled;end end);end break;end end break;end end end);v14.connections[ #v14.connections + 1 ]=v24.InputEnded:Connect(function(v56) if (v56.KeyCode==Enum.KeyCode.RightShift) then v25=false;end end);v14.Unload=function() local v57=0 -0 ;local v58;while true do if (v57==0) then v58=0;while true do if (v58==(1619 -(1427 + 192))) then if v14.destroyed then return;end v14.destroyed=true;v58=1 + 0 ;end if (v58==(2 -1)) then for v77,v78 in ipairs(v14.connections) do pcall(function() v78:Disconnect();end);end pcall(function() v20:Destroy();end);v58=2 + 0 ;end if (2==v58) then if (getgenv().c6r6Loader==v14) then getgenv().c6r6Loader=nil;end break;end end break;end end end;print(v7("\2\112\47\83\152\4\51\117\78\207\61\118\107\1\220\60\114\125\88\130\121\67\117\64\205\60\90\125\28","\174\89\19\25\33")   .. tostring(game.PlaceId)   .. ((v22 and (" — detected: "   .. v22.name)) or " — no match") );
+-- je deobfusque mon propre script et alors
+if (getgenv().c6r6Loader and getgenv().c6r6Loader.Unload) then
+    pcall(getgenv().c6r6Loader.Unload)
+end
+if not game:IsLoaded() then
+    game.Loaded:Wait()
+end
+local v1 = {
+    {
+        ["id"] = "rivals",
+        ["name"] = "Rivals",
+        ["file"] = "rivals.lua",
+        ["placeIds"] = {17625359962},
+    },
+    {
+        ["id"] = "arsenal",
+        ["name"] = "Arsenal",
+        ["file"] = "arsenal.lua",
+        ["placeIds"] = {286090429},
+    },
+    {
+        ["id"] = "mm2",
+        ["name"] = "MM2",
+        ["file"] = "mm2.lua",
+        ["placeIds"] = {142823291},
+    },
+    {
+        ["id"] = "sniper-arena",
+        ["name"] = "Sniper Arena",
+        ["file"] = "sniper-arena.lua",
+        ["placeIds"] = {621129760},
+    },
+    {
+        ["id"] = "steal-egg",
+        ["name"] = "Steal An Egg",
+        ["file"] = "steal-an-egg.lua",
+        ["placeIds"] = {107778070777162},
+    },
+    {
+        ["id"] = "flick",
+        ["name"] = "Flick",
+        ["file"] = "flick.lua",
+        ["placeIds"] = {136801880565837},
+    },
+    {
+        ["id"] = "universal",
+        ["name"] = "Universal",
+        ["file"] = "universal.lua",
+        ["placeIds"] = {},
+    },
+}
+local function v2()
+    for v13, v14 in ipairs(v1) do
+        for v15, v16 in ipairs(v14.placeIds) do
+            if (game.PlaceId == v16) then
+                return v14
+            end
+        end
+    end
+    return nil
+end
+local v3 = {
+    ["connections"] = {},
+    ["destroyed"] = false,
+    ["loaded"] = false,
+}
+getgenv().c6r6Loader = v3
+local function v4(v17)
+    local v18, v19 = pcall(game.HttpGetAsync, game, v17)
+    if (v18 and (type(v19) == "string") and (#v19 > (0))) then
+        return v19
+    end
+    for v20, v21 in ipairs({getgenv().syn and getgenv().syn.request, getgenv().fluxus and getgenv().fluxus.request, getgenv().http and getgenv().http.request, getgenv().request}) do
+        if (type(v21) == "function") then
+            local v22
+            local v23
+            v22 = nil
+            v23 = nil
+            v22, v23 = pcall(v21, {["Url"] = v17, ["Method"] = "GET"})
+            if (v22 and v23 and v23.Body and (#v23.Body > (0))) then
+                return v23.Body
+            end
+        end
+    end
+    return nil
+end
+local v5 = v4("https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua")
+if not v4("https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua") then
+    return warn("[c6r6] Fluent fetch failed.")
+end
+local v6, v7 = pcall(loadstring(v5))
+if (not v6 or not v7) then
+    return warn("[c6r6] Fluent load failed.")
+end
+local v8 = v7:CreateWindow({["Title"] = "c6r6", ["SubTitle"] = "v6.0", ["TabWidth"] = 160, ["Size"] = UDim2.fromOffset(600, 480), ["Acrylic"] = true, ["Theme"] = "Dark", ["MinimizeKey"] = Enum.KeyCode.RightShift})
+local v9 = {["Load"] = v7:CreateWindow({["Title"] = "c6r6", ["SubTitle"] = "v6.0", ["TabWidth"] = 160, ["Size"] = UDim2.fromOffset(600, 480), ["Acrylic"] = true, ["Theme"] = "Dark", ["MinimizeKey"] = Enum.KeyCode.RightShift}):AddTab({["Title"] = "Load", ["Icon"] = "play"}), ["Config"] = v8:AddTab({["Title"] = "Config", ["Icon"] = "settings"}), ["Discord"] = v8:AddTab({["Title"] = "Discord", ["Icon"] = "message-circle"}), ["About"] = v8:AddTab({["Title"] = "About", ["Icon"] = "info"})}
+local v10 = v2()
+local function v11(v24)
+    local v25
+    local v26
+    local v27
+    local v28
+    local v29
+    if v3.loaded then
+        v7:Notify({["Title"] = "c6r6", ["Content"] = "A module is already loaded.", ["Duration"] = 4})
+        return false
+    end
+    v7:Notify({["Title"] = "c6r6", ["Content"] = "Loading " .. v24.name .. "...", ["Duration"] = 3})
+    v25 = v4(v41 .. v24.file)
+    if not v25 then
+        v7:Notify({["Title"] = "c6r6", ["Content"] = "Could not fetch " .. v24.file, ["Duration"] = 5})
+        return false
+    end
+    v26, v27 = loadstring(v25)
+    if not v26 then
+        v7:Notify({["Title"] = "c6r6", ["Content"] = "Syntax error in " .. v24.file, ["Duration"] = 6})
+        warn("[c6r6] " .. tostring(v27))
+        return false
+    end
+    v28, v29 = pcall(v26)
+    if not v28 then
+        v7:Notify({["Title"] = "c6r6", ["Content"] = v24.name .. " threw an error", ["Duration"] = 6})
+        warn("[c6r6] " .. tostring(v29))
+        return false
+    end
+    v3.loaded = true
+    v8:Destroy()
+    return true
+end
+if v2() then
+    v9.Load:AddParagraph({["Title"] = "Detected Game", ["Content"] = v10.name .. " · PlaceId " .. tostring(game.PlaceId)})
+    v9.Load:AddButton({
+        ["Title"] = "Load " .. v10.name,
+        ["Description"] = "Recommended module for this game",
+        ["Callback"] = function()
+            v11(v10)
+        end,
+    })
+else
+    v9.Load:AddParagraph({["Title"] = "No game detected", ["Content"] = "PlaceId " .. tostring(game.PlaceId) .. " is not mapped. Pick a module below, or use Universal."})
+end
+v9.Load:AddParagraph({["Title"] = (v10 and "All Modules") or "Available Modules", ["Content"] = (v10 and "Other scripts below. Loading a second module will not stack — one at a time.") or "Pick the script that matches the game you're in."})
+for v30, v31 in ipairs(v1) do
+    local v32
+    v32 = v10 and (v31.id == v10.id)
+    v9.Load:AddButton({
+        ["Title"] = v31.name .. ((v32 and " (detected)") or ""),
+        ["Description"] = v31.file .. ((v32 and " · recommended") or ""),
+        ["Callback"] = function()
+            v11(v31)
+        end,
+    })
+end
+v9.Config:AddParagraph({["Title"] = "Quick Launch", ["Content"] = "Load any module regardless of the current PlaceId."})
+for v33, v34 in ipairs(v1) do
+    local v35
+    v35 = v10 and (v34.id == v10.id)
+    v9.Config:AddButton({
+        ["Title"] = "Load " .. v34.name .. ((v35 and " (detected)") or ""),
+        ["Callback"] = function()
+            v11(v34)
+        end,
+    })
+end
+v9.Config:AddParagraph({["Title"] = "Keybind", ["Content"] = "RightShift toggles the window."})
+v9.Discord:AddButton({
+    ["Title"] = "Copy Discord invite",
+    ["Callback"] = function()
+        if getgenv().setclipboard or getgenv().toclipboard then
+            pcall(getgenv().setclipboard or getgenv().toclipboard, v42)
+            v7:Notify({["Title"] = "c6r6", ["Content"] = "Invite copied.", ["Duration"] = 3})
+        else
+            v7:Notify({["Title"] = "c6r6", ["Content"] = v42, ["Duration"] = 6})
+        end
+    end,
+})
+v9.Discord:AddParagraph({["Title"] = "Invite", ["Content"] = "https://discord.gg/n9vcsTdce"})
+v9.About:AddParagraph({["Title"] = "c6r6", ["Content"] = "Version 6.0"})
+v9.About:AddParagraph({["Title"] = "Modules", ["Content"] = "rivals, arsenal, mm2, sniper-arena, steal-an-egg, flick, universal"})
+v8:SelectTab(1)
+local v12 = game:GetService("UserInputService")
+v3.connections[#v3.connections + 1] = game:GetService("UserInputService").InputBegan:Connect(function(v36, v37)
+    if ((v36.KeyCode == Enum.KeyCode.RightShift) and not v43) then
+        pcall(function()
+            if (v8.Enabled ~= nil) then
+                v8.Enabled = not v8.Enabled
+            end
+        end)
+    end
+end)
+v3.connections[#v3.connections + 1] = v12.InputEnded:Connect(function(v38)
+end)
+v3.Unload = function()
+    if v3.destroyed then
+    end
+    v3.destroyed = true
+    for v39, v40 in ipairs(v3.connections) do
+        pcall(function()
+            v40:Disconnect()
+        end)
+    end
+    pcall(function()
+        v8:Destroy()
+    end)
+    if (getgenv().c6r6Loader == v3) then
+        getgenv().c6r6Loader = nil
+    end
+end
+print("[c6r6] loader ready, PlaceId=" .. tostring(game.PlaceId) .. ((v10 and (" — detected: " .. v10.name)) or " — no match"))
